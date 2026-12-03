@@ -1443,6 +1443,298 @@
 			(embedded_fonts no)
 		)
 	)
+	(rectangle
+		(start 15.24 16.51)
+		(end 139.7 66.04)
+		(stroke
+			(width 0.2)
+			(type dash)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "64d75e82-388f-419b-8394-eb55d97a307b")
+	)
+	(text "PSU INPUT & LOGIC SUPPLIES"
+		(exclude_from_sim no)
+		(at 17.78 21.59 0)
+		(effects
+			(font
+				(size 2 2)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "ff9f04b1-f3f2-48fa-a798-a37d47980fe9")
+	)
+	(junction
+		(at 60.96 30.48)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "26a4a128-b4a0-4bc8-934d-103d1b5ecbf4")
+	)
+	(junction
+		(at 91.44 55.88)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "33c339b7-c78f-4b96-a192-bbe86158774d")
+	)
+	(junction
+		(at 33.02 30.48)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3de3957b-7b9f-42ef-9f1d-05ad94b96bb1")
+	)
+	(junction
+		(at 124.46 45.72)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5408df05-83b8-4561-b1f1-dff7de8044ab")
+	)
+	(junction
+		(at 60.96 45.72)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5bd91777-d469-48a9-a16b-80ba1d617695")
+	)
+	(junction
+		(at 38.1 30.48)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5e38b732-53ac-4e40-9cde-0791320006f8")
+	)
+	(junction
+		(at 91.44 45.72)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "697a490c-913c-48cf-aafd-31237bc780c1")
+	)
+	(junction
+		(at 55.88 45.72)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "97c22baf-87f4-47b5-a0be-329ccaa0e1a9")
+	)
+	(junction
+		(at 109.22 55.88)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9ae922fc-58df-4ac0-acb2-01de748e4eb8")
+	)
+	(junction
+		(at 40.64 30.48)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a8e66c5f-9459-4998-bcaa-3c177575205d")
+	)
+	(junction
+		(at 43.18 55.88)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d5c14821-a729-433a-a4b9-d880466584b1")
+	)
+	(junction
+		(at 60.96 55.88)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d681e20d-c7ba-44f6-9e67-743a71adec74")
+	)
+	(junction
+		(at 76.2 55.88)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f44e3a1d-e53e-4849-b7d9-747a1defbd22")
+	)
+	(wire
+		(pts
+			(xy 40.64 30.48) (xy 40.64 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0aaf9d98-7872-404a-80d3-80b0fd06434d")
+	)
+	(wire
+		(pts
+			(xy 52.07 45.72) (xy 68.58 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2d29b3a9-d800-43ca-9f3e-d41718437dab")
+	)
+	(wire
+		(pts
+			(xy 76.2 53.34) (xy 76.2 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3c9fbbe6-705d-4326-94c7-255404648547")
+	)
+	(wire
+		(pts
+			(xy 91.44 50.8) (xy 91.44 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4816ce4f-4a05-4d27-b85e-ee425b4b6250")
+	)
+	(wire
+		(pts
+			(xy 40.64 45.72) (xy 44.45 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6905f0fb-59b6-4bb8-8839-80fbe5ff8a47")
+	)
+	(wire
+		(pts
+			(xy 109.22 53.34) (xy 109.22 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6e74da7d-6e39-4179-91ba-f7fd452f339e")
+	)
+	(wire
+		(pts
+			(xy 52.07 30.48) (xy 66.04 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "767cf6fd-9dd0-465e-8ac2-d392fc2b78a0")
+	)
+	(wire
+		(pts
+			(xy 60.96 30.48) (xy 60.96 27.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7e368350-0292-470e-946a-f55de44e2bdf")
+	)
+	(wire
+		(pts
+			(xy 60.96 50.8) (xy 60.96 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "968f6edc-5856-4703-a395-d27863ba76fa")
+	)
+	(wire
+		(pts
+			(xy 30.48 55.88) (xy 124.46 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "97b37910-8fb9-493b-af00-62959864b990")
+	)
+	(wire
+		(pts
+			(xy 38.1 30.48) (xy 38.1 27.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "982dd381-460c-4855-95c7-654da88a209d")
+	)
+	(wire
+		(pts
+			(xy 124.46 55.88) (xy 124.46 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a01cc9a4-feff-4331-8d63-b0115afa344a")
+	)
+	(wire
+		(pts
+			(xy 27.94 30.48) (xy 44.45 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a2593de4-4524-4762-91dc-ab548e709c98")
+	)
+	(wire
+		(pts
+			(xy 27.94 33.02) (xy 30.48 33.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d1e59d1d-9ff9-4942-8846-41c10d9ad2a3")
+	)
+	(wire
+		(pts
+			(xy 30.48 33.02) (xy 30.48 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "db012522-7210-46de-9c15-04870e47441b")
+	)
+	(wire
+		(pts
+			(xy 91.44 43.18) (xy 91.44 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "defc9e2f-5709-412c-a1b3-6818bbb65ffb")
+	)
+	(wire
+		(pts
+			(xy 116.84 45.72) (xy 124.46 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e0638f0b-07bd-4bcd-a60a-d965fd1d7bc6")
+	)
+	(wire
+		(pts
+			(xy 124.46 43.18) (xy 124.46 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f003a4b8-3b8a-45a2-a8e5-83cbdf68096f")
+	)
+	(wire
+		(pts
+			(xy 83.82 45.72) (xy 101.6 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f1481223-882d-4e06-95be-d0071aa0067f")
+	)
 	(symbol
 		(lib_name "Device:C_Small")
 		(lib_id "Device:C_Small")
