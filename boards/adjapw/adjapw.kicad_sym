@@ -548,7 +548,7 @@
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
 		(property "Reference" "U"
-			(at -7.62 6.985 0)
+			(at -7.62 9.525 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -559,7 +559,7 @@
 			)
 		)
 		(property "Value" "AD5270BRMZ-20"
-			(at 1.27 6.985 0)
+			(at 1.27 9.525 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -626,8 +626,8 @@
 		)
 		(symbol "AD5270BRMZ-20_0_1"
 			(rectangle
-				(start -7.62 5.08)
-				(end 7.62 -7.62)
+				(start -7.62 7.62)
+				(end 7.62 -10.16)
 				(stroke
 					(width 0.254)
 					(type default)
@@ -747,7 +747,7 @@
 				)
 			)
 			(pin power_in line
-				(at 0 7.62 270)
+				(at 0 10.16 270)
 				(length 2.54)
 				(name "VDD"
 					(effects
@@ -765,7 +765,7 @@
 				)
 			)
 			(pin open_collector line
-				(at 5.08 7.62 270)
+				(at 5.08 10.16 270)
 				(length 2.54)
 				(name "SDO"
 					(effects
@@ -783,7 +783,7 @@
 				)
 			)
 			(pin power_in line
-				(at 0 -10.16 90)
+				(at 0 -12.7 90)
 				(length 2.54)
 				(name "GND"
 					(effects
@@ -801,7 +801,7 @@
 				)
 			)
 			(pin power_in line
-				(at 2.54 -10.16 90)
+				(at 2.54 -12.7 90)
 				(length 2.54)
 				(name "VSS"
 					(effects
