@@ -13728,17 +13728,6 @@
 		)
 		(uuid "308022b2-dc32-47bd-abb5-1d5a1258b5ea")
 	)
-	(text "VOUT fixed 12 V: FB to VDDA through 49.9k selects the internal 12 V divider (1 %). fsw = 400 kHz (RT 54.9k).\nDropout: duty extends to about 99 %, so +12V follows VPSU minus I x R once VPSU is below about 12.4 V.\nCurrent limit: 60 mV / 2.5 mR = 24 A typ (19.6 A min), hiccup on sustained overload.\nEN: on above 10.1 V, off below 9.1 V (R14/R15 and the 10 uA hysteresis). MCU pulls BUCK_EN low to disable.\nPFM/SYNC = VDDA: diode emulation, no reverse current into VPSU. CNFG 29.4k: single phase, no spread spectrum.\nVCCX = GND: VOUT is above 5 V and cannot be used as the bias supply.\nC10-C13: 10 uF 25 V X7R 1210.  C21-C24: 22 uF 25 V X7R 1210.  C9, C25: 220 uF 25 V polymer.\nL1: 2.2 uH, Isat >= 30 A, DCR <= 3 mR.  Q1/Q2: 30 V logic-level FETs, <= 3 mR at 4.5 V.  R21: 2 W, Kelvin sensed.\nR17/C17/C18 are starting values: confirm with TI's LM5148 calculator and on the bench."
-		(exclude_from_sim no)
-		(at 140.97 203.2 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left top)
-		)
-		(uuid "7c55cdb6-d7fb-40bb-ad56-5d98f0623481")
-	)
 	(text "NOTES / OPEN ITEMS"
 		(exclude_from_sim no)
 		(at 16.51 237.49 0)
@@ -13750,17 +13739,6 @@
 			(justify left bottom)
 		)
 		(uuid "90452c7d-6a93-4ccc-87e8-90b8d527c1b8")
-	)
-	(text "PA0 = PSU output, 47k/10k (5.7:1, 18.8 V full scale)\nPA1 = 2.500 V reference, corrects for 3V3 tolerance\nPA2 = 12 V aux output, same divider\nPA4/PA5/PA7 = SPI1 to the digipot through U6\nPC16/PC17 = I2C1 remap, target to the host (3.3 V)\nPC18/PC19 = SWDIO/SWCLK (WCH-LinkE), PB3 = UART TX\nPB0 = BUCK_EN: open-drain low disables the 12 V rail\nPA3 = BUCK_PG, high when 12 V is in regulation\nJ3.1 = 3V3 out for reference only, do not back-feed\nVerify the I2C1 remap in the CH32X035 ref. manual."
-		(exclude_from_sim no)
-		(at 337.82 74.93 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left top)
-		)
-		(uuid "a20bfd50-d1cb-4704-ae24-f3cb15bf74ae")
 	)
 	(text "12 V / 15 A AUXILIARY BUCK (LM5148)"
 		(exclude_from_sim no)
@@ -13786,28 +13764,6 @@
 		)
 		(uuid "c8505a87-3ed1-4a7c-b4cf-8efbaf1302e5")
 	)
-	(text "U7 is a floating 2-terminal rheostat across the APW3 pot pads (J5): R = code/256 x 1 k plus about 50 R wiper.\nIt powers up at midscale. A is tied to W so only the W-B section is in circuit.\nEverything on +5V_ISO / GND_ISO is isolated by PS1 and U6, so the pot can sit at any potential in the PSU\nfeedback network. R23/R24 hold terminal B at mid-rail: either wire polarity works while V(pot) < about 2.5 V.\nR22 + D2 clamp the unregulated DC/DC output (it rises when lightly loaded) inside U7's 5.5 V limit.\nR25 (not fitted): optional fixed resistor across the pot, bounds the resistance if this side is unpowered.\nAD8400 end-to-end tolerance is +/-30 %: firmware should close the loop on VSENSE_PSU.\nU6 EN1/EN2 float high (internal pull-ups). Unused input IND is tied to GND_ISO.\nJ5 wires are in the PSU feedback loop: short, twisted, against the chassis. No copper under PS1/U6 gap."
-		(exclude_from_sim no)
-		(at 274.32 226.06 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left top)
-		)
-		(uuid "e0336c4d-0153-4a2e-9af9-1716da5f558f")
-	)
-	(text "1. NOT VERIFIED: where the APW3 trim pot sits in the feedback divider, and the voltage across it and current through it.\n   Measure both on a real APW3 before first power-up and check them against the AD8400 terminal ratings.\n2. NOT VERIFIED: what the APW3 does with an open pot. With this board unpowered (start-up, F2 open) the digipot is\n   high impedance. The reference project (SynthexBTC/APW3-Module) warns that a detached pot wire can damage the PSU.\n   Decide whether R25 is needed and its value once item 1 is measured.\n3. 12 V output current is still TBD. R21, L1, Q1/Q2, F1 and the capacitors are sized for 15 A continuous.\n4. No footprints chosen yet for J1-J5, F1, L1, C9, C25, PS1. Connector types depend on how the board mounts in the PSU.\n5. Part choices to confirm: U6 ISO7741 (any 3-forward-channel isolator with default-high outputs works), Q1/Q2, L1.\n6. I2C address, register map and the regulation loop are firmware and are not defined here.\n7. No ESD protection on the J3 host connector yet (100 R series resistors only)."
-		(exclude_from_sim no)
-		(at 16.51 240.03 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left top)
-		)
-		(uuid "e20d8627-ae3a-4ba8-b551-3261f39c3505")
-	)
 	(text "PSU INPUT & LOGIC SUPPLIES"
 		(exclude_from_sim no)
 		(at 16.51 22.86 0)
@@ -13819,6 +13775,66 @@
 			(justify left bottom)
 		)
 		(uuid "fd34a882-e308-41a4-be62-03bb5428e314")
+	)
+	(text_box "1. NOT VERIFIED: where the APW3 trim pot sits in the feedback divider, and the voltage across it and current through it. Measure both on a real APW3 before first power-up and check them against the AD8400 terminal ratings.\n2. NOT VERIFIED: what the APW3 does with an open pot. With this board unpowered (start-up, F2 open) the digipot is high impedance. The reference project (SynthexBTC/APW3-Module) warns that a detached pot wire can damage the PSU. Decide whether R25 is needed, and its value, once item 1 is measured.\n3. 12 V output current is still TBD. R21, L1, Q1/Q2, F1 and the capacitors are sized for 15 A continuous.\n4. No footprints chosen yet for J1-J5, F1, L1, C9, C25, PS1. Connector types depend on how the board mounts in the PSU.\n5. Part choices to confirm: U6 ISO7741 (any 3-forward-channel isolator with default-high outputs works), Q1/Q2, L1.\n6. I2C address, register map and the regulation loop are firmware and are not defined here.\n7. No ESD protection on the J3 host connector yet (100 R series resistors only)."
+		(exclude_from_sim no)
+		(at 15.24 238.76 0)
+		(size 251.46 22.86)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width -0.0001)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "26732e69-8f2a-4544-8c09-543b51dbf8ae")
+	)
+	(text_box "U7 is a floating 2-terminal rheostat across the APW3 pot pads (J5): R = code/256 x 1 k plus about 50 R wiper.\nIt powers up at midscale. A is tied to W so only the W-B section is in circuit.\nEverything on +5V_ISO / GND_ISO is isolated by PS1 and U6, so the pot can sit at any potential in the PSU\nfeedback network. R23/R24 hold terminal B at mid-rail: either wire polarity works while V(pot) < about 2.5 V.\nR22 + D2 clamp the unregulated DC/DC output (it rises when lightly loaded) inside U7's 5.5 V limit.\nR25 (not fitted): optional fixed resistor across the pot, bounds the resistance if this side is unpowered.\nAD8400 end-to-end tolerance is +/-30 %: firmware should close the loop on VSENSE_PSU.\nU6 EN1/EN2 float high (internal pull-ups). Unused input IND is tied to GND_ISO.\nJ5 wires are in the PSU feedback loop: short, twisted, against the chassis. No copper under PS1/U6 gap."
+		(exclude_from_sim no)
+		(at 273.05 224.79 0)
+		(size 130.81 22.86)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width -0.0001)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "4e13e858-040c-4227-b589-e85b3a262dea")
+	)
+	(text_box "VOUT fixed 12 V: FB to VDDA through 49.9k selects the internal 12 V divider (1 %). fsw = 400 kHz (RT 54.9k).\nDropout: duty extends to about 99 %, so +12V follows VPSU minus I x R once VPSU is below about 12.4 V.\nCurrent limit: 60 mV / 2.5 mR = 24 A typ (19.6 A min), hiccup on sustained overload.\nEN: on above 10.1 V, off below 9.1 V (R14/R15 and the 10 uA hysteresis). MCU pulls BUCK_EN low to disable.\nPFM/SYNC = VDDA: diode emulation, no reverse current into VPSU. CNFG 29.4k: single phase, no spread spectrum.\nVCCX = GND: VOUT is above 5 V and cannot be used as the bias supply.\nC10-C13: 10 uF 25 V X7R 1210.  C21-C24: 22 uF 25 V X7R 1210.  C9, C25: 220 uF 25 V polymer.\nL1: 2.2 uH, Isat >= 30 A, DCR <= 3 mR.  Q1/Q2: 30 V logic-level FETs, <= 3 mR at 4.5 V.  R21: 2 W, Kelvin sensed.\nR17/C17/C18 are starting values: confirm with TI's LM5148 calculator and on the bench."
+		(exclude_from_sim no)
+		(at 140.97 201.93 0)
+		(size 124.46 22.86)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width -0.0001)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "770b3d0d-9c9a-47db-9054-68d9cec3e566")
 	)
 	(text_box "J1: APW3 output (12-14 V) and return, wired to the PSU output bus. Connector type TBD.\nF1 (25 A, type TBD) protects the buck stage only.\nF2 feeds the logic separately, so the MCU and digipot stay powered (and keep the PSU setpoint) if F1 opens.\n78M05: 14 V in, about 60 mA load -> about 0.55 W. Give the TO-252 tab copper.\n+5V: isolated DC/DC (PS1) and the 3.3 V LDO.\n+3V3: MCU, 2.5 V reference, isolator logic side, I2C pull-ups."
 		(exclude_from_sim no)
@@ -13840,6 +13856,26 @@
 			(justify left top)
 		)
 		(uuid "b9362ae6-0397-41ea-aae3-8f5895080507")
+	)
+	(text_box "PA0 = PSU output, 47k/10k (5.7:1, 18.8 V full scale)\nPA1 = 2.500 V reference, corrects for 3V3 tolerance\nPA2 = 12 V aux output, same divider\nPA4/PA5/PA7 = SPI1 to the digipot through U6\nPC16/PC17 = I2C1 remap, target to the host (3.3 V)\nPC18/PC19 = SWDIO/SWCLK (WCH-LinkE), PB3 = UART TX\nPB0 = BUCK_EN: open-drain low disables the 12 V rail\nPA3 = BUCK_PG, high when 12 V is in regulation\nJ3.1 = 3V3 out for reference only, do not back-feed\nVerify the I2C1 remap in the CH32X035 ref. manual."
+		(exclude_from_sim no)
+		(at 336.55 73.66 0)
+		(size 67.31 24.13)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width -0.0001)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "ed496b8f-d636-4076-90af-d2b1ad26f55a")
 	)
 	(junction
 		(at 226.06 175.26)
