@@ -17296,7 +17296,7 @@
 		(uuid "5a01d9b1-f600-43bc-a584-71465629f58c")
 	)
 	(label "POT_LO"
-		(at 377.19 190.5 180)
+		(at 375.92 190.5 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -18204,7 +18204,7 @@
 		(dnp no)
 		(uuid "0f528823-7fbd-48ee-8858-64a62c2822c8")
 		(property "Reference" "R25"
-			(at 381 186.944 0)
+			(at 381.508 186.944 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18215,7 +18215,7 @@
 			)
 		)
 		(property "Value" "4.7k"
-			(at 381 188.976 0)
+			(at 381.508 188.722 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
