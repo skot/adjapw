@@ -10929,7 +10929,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "adjapw:AD8400ARZ1"
+		(symbol "adjapw:AD5270BRMZ-20"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -10946,7 +10946,7 @@
 					(justify left)
 				)
 			)
-			(property "Value" "AD8400ARZ1"
+			(property "Value" "AD5270BRMZ-20"
 				(at 1.27 6.985 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -10957,7 +10957,7 @@
 					(justify left)
 				)
 			)
-			(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+			(property "Footprint" "Package_SO:MSOP-10_3x3mm_P0.5mm"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -10968,7 +10968,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://www.analog.com/media/en/technical-documentation/data-sheets/AD8400_8402_8403.pdf"
+			(property "Datasheet" "https://www.analog.com/media/en/technical-documentation/data-sheets/AD5270_5271.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -10979,7 +10979,7 @@
 					)
 				)
 			)
-			(property "Description" "Single 256-position digital potentiometer, 1 kOhm, SPI, 2.7-5.5 V, powers up at midscale, SOIC-8"
+			(property "Description" "1024-position digital rheostat, 20 kOhm, SPI, 50-TP wiper memory, 2.7-5.5 V, MSOP-10"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -10990,7 +10990,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "digital potentiometer digipot SPI 1k"
+			(property "ki_keywords" "digital rheostat potentiometer digipot SPI 20k"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -11001,7 +11001,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "SOIC*3.9x4.9mm*P1.27mm*"
+			(property "ki_fp_filters" "MSOP*3x3mm*P0.5mm*"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -11012,10 +11012,10 @@
 					)
 				)
 			)
-			(symbol "AD8400ARZ1_0_1"
+			(symbol "AD5270BRMZ-20_0_1"
 				(rectangle
 					(start -7.62 5.08)
-					(end 7.62 -5.08)
+					(end 7.62 -7.62)
 					(stroke
 						(width 0.254)
 						(type default)
@@ -11025,97 +11025,7 @@
 					)
 				)
 			)
-			(symbol "AD8400ARZ1_1_1"
-				(pin passive line
-					(at 10.16 -2.54 180)
-					(length 2.54)
-					(name "B"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 0 -7.62 90)
-					(length 2.54)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -10.16 2.54 0)
-					(length 2.54)
-					(name "~{CS}"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -10.16 -2.54 0)
-					(length 2.54)
-					(name "SDI"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -10.16 0 0)
-					(length 2.54)
-					(name "CLK"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
+			(symbol "AD5270BRMZ-20_1_1"
 				(pin power_in line
 					(at 0 7.62 270)
 					(length 2.54)
@@ -11126,25 +11036,7 @@
 							)
 						)
 					)
-					(number "6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 10.16 0 180)
-					(length 2.54)
-					(name "W"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "7"
+					(number "1"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -11162,7 +11054,151 @@
 							)
 						)
 					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 10.16 -2.54 180)
+					(length 2.54)
+					(name "W"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 2.54 -10.16 90)
+					(length 2.54)
+					(name "VSS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -10.16 -5.08 0)
+					(length 2.54)
+					(name "EXT_CAP"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 -10.16 90)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin open_collector line
+					(at 5.08 7.62 270)
+					(length 2.54)
+					(name "SDO"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -10.16 -2.54 0)
+					(length 2.54)
+					(name "DIN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
 					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -10.16 0 0)
+					(length 2.54)
+					(name "SCLK"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -10.16 2.54 0)
+					(length 2.54)
+					(name "~{SYNC}"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "10"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -14322,12 +14358,6 @@
 		(uuid "dc4731eb-8ce8-4b7a-8c98-9bfd6d20de05")
 	)
 	(junction
-		(at 373.38 185.42)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "de873100-d956-4f01-9383-34612eaaff4a")
-	)
-	(junction
 		(at 383.54 185.42)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -14536,17 +14566,6 @@
 	)
 	(wire
 		(pts
-			(xy 368.3 187.96) (xy 373.38 187.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-			(color 230 115 0 1)
-		)
-		(uuid "10291858-6164-4678-86b8-6545cee73975")
-	)
-	(wire
-		(pts
 			(xy 132.08 58.42) (xy 132.08 53.34)
 		)
 		(stroke
@@ -14638,17 +14657,6 @@
 	)
 	(wire
 		(pts
-			(xy 373.38 187.96) (xy 373.38 185.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-			(color 230 115 0 1)
-		)
-		(uuid "1baefb63-1784-4475-9f89-f9f2c7631dcd")
-	)
-	(wire
-		(pts
 			(xy 205.74 175.26) (xy 205.74 177.8)
 		)
 		(stroke
@@ -14656,16 +14664,6 @@
 			(type default)
 		)
 		(uuid "1c5f2406-1c90-43ed-ad53-efa83ff00a13")
-	)
-	(wire
-		(pts
-			(xy 358.14 195.58) (xy 358.14 198.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "209361ad-161b-4dc9-9528-8f04ed67baa2")
 	)
 	(wire
 		(pts
@@ -16790,16 +16788,6 @@
 		)
 		(uuid "49ae8b20-4880-4de0-bd41-e18fd0eb6e94")
 	)
-	(label "POT_W"
-		(at 382.27 185.42 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "49c776fd-bf30-4c39-93ca-40893f665818")
-	)
 	(label "VREF_2V5"
 		(at 250.19 53.34 180)
 		(effects
@@ -16909,16 +16897,6 @@
 			(justify right bottom)
 		)
 		(uuid "da01b43a-658a-4680-9490-737787b310dc")
-	)
-	(label "POT_B"
-		(at 377.19 190.5 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "e586e64b-2dd6-41e2-85a2-daaba8914e48")
 	)
 	(label "SWCLK"
 		(at 318.77 86.36 180)
@@ -22624,127 +22602,6 @@
 		)
 	)
 	(symbol
-		(lib_id "adjapw:AD8400ARZ1")
-		(at 358.14 187.96 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "833b7273-b92e-4a0b-8078-2111ef76040f")
-		(property "Reference" "U7"
-			(at 350.52 180.975 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "AD8400ARZ1"
-			(at 359.41 180.975 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
-			(at 358.14 187.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.analog.com/media/en/technical-documentation/data-sheets/AD8400_8402_8403.pdf"
-			(at 358.14 187.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Single 256-position digital potentiometer, 1 kOhm, SPI, 2.7-5.5 V, powers up at midscale, SOIC-8"
-			(at 358.14 187.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "AD8400ARZ1-REEL"
-			(at 358.14 187.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C652768"
-			(at 358.14 187.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "81a79763-c164-42a3-82ac-c13866e30b31")
-		)
-		(pin "2"
-			(uuid "ebcded9a-3927-4198-beaa-eaa0a739bcda")
-		)
-		(pin "3"
-			(uuid "7ecbf0b3-1fba-4921-94ee-98408f878485")
-		)
-		(pin "4"
-			(uuid "58565b02-d273-4b69-bba3-da122c602aa2")
-		)
-		(pin "5"
-			(uuid "ff78298b-a9cd-4ad8-8aef-11d0e3a5beec")
-		)
-		(pin "6"
-			(uuid "cb24b508-3e31-41a8-8ec5-9752eb66344d")
-		)
-		(pin "7"
-			(uuid "b4ecf6c0-1ae1-444b-ad0f-6f31c52ac2d0")
-		)
-		(pin "8"
-			(uuid "6301dc2d-1578-4edf-ac84-1e9b56d9c5bd")
-		)
-		(instances
-			(project "adjapw"
-				(path "/f17b32de-191a-4886-ba58-0b95e9d28fe4"
-					(reference "U7")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_name "+5V_1")
 		(lib_id "power:+5V")
 		(at 279.4 132.08 0)
@@ -25364,7 +25221,7 @@
 	)
 	(symbol
 		(lib_id "power:GNDA")
-		(at 358.14 198.12 0)
+		(at 358.14 203.2 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -25374,7 +25231,7 @@
 		(dnp no)
 		(uuid "d03305a0-834f-4612-adc9-b512db02ca44")
 		(property "Reference" "#PWR42"
-			(at 358.14 204.47 0)
+			(at 358.14 209.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25385,7 +25242,7 @@
 			)
 		)
 		(property "Value" "GND_ISO"
-			(at 358.14 201.93 0)
+			(at 358.14 207.01 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -25395,7 +25252,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 358.14 198.12 0)
+			(at 358.14 203.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25406,7 +25263,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 358.14 198.12 0)
+			(at 358.14 203.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25417,7 +25274,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDA\" , analog ground"
-			(at 358.14 198.12 0)
+			(at 358.14 203.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27298,6 +27155,124 @@
 			(project "adjapw"
 				(path "/f17b32de-191a-4886-ba58-0b95e9d28fe4"
 					(reference "R23")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_name "adjapw:AD5270BRMZ-20")
+		(lib_id "adjapw:AD5270BRMZ-20")
+		(at 386.08 170.18 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f76fd922-52cc-4363-8344-7c69d624ad55")
+		(property "Reference" "U7"
+			(at 378.46 163.195 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "AD5270BRMZ-20"
+			(at 387.35 163.195 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_SO:MSOP-10_3x3mm_P0.5mm"
+			(at 386.08 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.analog.com/media/en/technical-documentation/data-sheets/AD5270_5271.pdf"
+			(at 386.08 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "1024-position digital rheostat, 20 kOhm, SPI, 50-TP wiper memory, 2.7-5.5 V, MSOP-10"
+			(at 386.08 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "AD5270BRMZ-20-RL7"
+			(at 386.08 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+		)
+		(property "LCSC" "C578161"
+			(at 386.08 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+		)
+		(pin "1"
+			(uuid "4835f7ef-3690-4093-ab21-67b698f36db3")
+		)
+		(pin "2"
+			(uuid "56829390-0899-4476-b964-4f2516fbaba0")
+		)
+		(pin "3"
+			(uuid "ea922e4d-62ad-4694-9eb9-05c054586191")
+		)
+		(pin "4"
+			(uuid "0cbc08b5-8aad-42b6-95c5-989475e5d677")
+		)
+		(pin "5"
+			(uuid "9198846a-647c-4348-97b6-e183236f9b0c")
+		)
+		(pin "6"
+			(uuid "845a4618-ab3c-4b4f-9fc9-d7b66e14b318")
+		)
+		(pin "7"
+			(uuid "b4f7e0f8-ee7d-40dd-8616-5c501b392765")
+		)
+		(pin "8"
+			(uuid "f4fc0e3b-badf-4cb6-afd7-1ce5ed4bf6db")
+		)
+		(pin "9"
+			(uuid "a6ca5617-efbe-46d3-8891-6acf69bd18c0")
+		)
+		(pin "10"
+			(uuid "3d60f245-8d7d-4ba4-8048-c38ac1f29a65")
+		)
+		(instances
+			(project "adjapw"
+				(path "/f17b32de-191a-4886-ba58-0b95e9d28fe4"
+					(reference "U7")
 					(unit 1)
 				)
 			)
