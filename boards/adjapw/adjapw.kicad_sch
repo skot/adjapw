@@ -2406,7 +2406,7 @@
 		(dnp no)
 		(uuid "6ba545c5-33bd-403c-b146-3e2112be1e51")
 		(property "Reference" "F1"
-			(at 48.26 27.94 0)
+			(at 48.26 27.94 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2416,7 +2416,7 @@
 			)
 		)
 		(property "Value" "25A"
-			(at 48.26 33.02 0)
+			(at 48.26 33.02 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3037,7 +3037,7 @@
 		(dnp no)
 		(uuid "f6709ea6-cebc-40bf-82f3-fa06ccf049e2")
 		(property "Reference" "F2"
-			(at 48.26 43.18 0)
+			(at 48.26 43.18 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3047,7 +3047,7 @@
 			)
 		)
 		(property "Value" "500mA"
-			(at 48.26 48.26 0)
+			(at 48.26 48.26 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
