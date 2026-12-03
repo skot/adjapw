@@ -14717,6 +14717,12 @@
 		(uuid "ba543fe8-37cd-4fa0-af34-f7dc25a0daeb")
 	)
 	(junction
+		(at 358.14 162.56)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "bc9f1f27-fcda-4681-be12-4c22c6bd8a35")
+	)
+	(junction
 		(at 50.8 213.36)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -14793,6 +14799,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e2bdeed5-a373-4aef-b7e0-dd5d83f1c4ea")
+	)
+	(junction
+		(at 358.14 200.66)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e6f0b1ee-63b2-4d73-99ef-c232f539e46f")
 	)
 	(junction
 		(at 63.5 213.36)
@@ -14920,6 +14932,16 @@
 	)
 	(wire
 		(pts
+			(xy 363.22 172.72) (xy 363.22 177.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "01099a25-fd9e-44b5-8933-52aaa705bb48")
+	)
+	(wire
+		(pts
 			(xy 40.64 45.72) (xy 44.45 45.72)
 		)
 		(stroke
@@ -14927,6 +14949,16 @@
 			(type default)
 		)
 		(uuid "015ee6d9-6709-4de9-a0d1-f2d4a99577d7")
+	)
+	(wire
+		(pts
+			(xy 360.68 200.66) (xy 358.14 200.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0184f412-d5ae-4ef5-ba90-ce342c06ac3b")
 	)
 	(wire
 		(pts
@@ -15631,6 +15663,16 @@
 			(type default)
 		)
 		(uuid "5a98bb74-0105-472f-8112-e8f65eecf1db")
+	)
+	(wire
+		(pts
+			(xy 358.14 177.8) (xy 358.14 160.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5b9cf2d6-23da-43a4-9dfb-0fce585e4ed6")
 	)
 	(wire
 		(pts
@@ -16561,6 +16603,16 @@
 			(type default)
 		)
 		(uuid "be04e28d-dc91-48c3-a027-97f82d1a8bb9")
+	)
+	(wire
+		(pts
+			(xy 358.14 200.66) (xy 358.14 203.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "be2c75c9-0afb-4fc5-9433-be66ad6c9402")
 	)
 	(wire
 		(pts
@@ -25071,7 +25123,7 @@
 			)
 		)
 		(property "Value" "AD5270BRMZ-20"
-			(at 359.41 178.435 0)
+			(at 362.458 199.644 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
