@@ -13796,6 +13796,26 @@
 		)
 		(uuid "26732e69-8f2a-4544-8c09-543b51dbf8ae")
 	)
+	(text_box "PA0 = PSU output, 47k/10k (5.7:1, 18.8 V full scale)\nPA1 = 2.500 V reference (internal VREFINT is only +/-3 %)\nPA2 = 12 V aux output, same divider\nPA4/PA5/PA7 = SPI1 to the digipot through U6\nPC16/PC17 = I2C1 SCL/SDA, AFIO remap 2, 3.3 V target\nPC18/PC19 = SWDIO/SWCLK (WCH-LinkE), PB3 = UART TX\nPB0 = BUCK_EN: open-drain low disables the 12 V rail\nPA3 = BUCK_PG, high when 12 V is in regulation\nJ3.1 = 3V3 out for reference only, do not back-feed\nSourcing: I2C is absent on old chip lots (lot number\nwith 0 as 5th digit from the end), datasheet V1.7 note 3."
+		(exclude_from_sim no)
+		(at 336.55 73.66 0)
+		(size 67.31 24.13)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width -0.0001)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "2cd3ce2c-f8a8-4b36-9a1b-08a39a3edaec")
+	)
 	(text_box "U7 is a floating 2-terminal rheostat across the APW3 pot pads (J5): R = code/256 x 1 k plus about 50 R wiper.\nIt powers up at midscale. A is tied to W so only the W-B section is in circuit.\nEverything on +5V_ISO / GND_ISO is isolated by PS1 and U6, so the pot can sit at any potential in the PSU\nfeedback network. R23/R24 hold terminal B at mid-rail: either wire polarity works while V(pot) < about 2.5 V.\nR22 + D2 clamp the unregulated DC/DC output (it rises when lightly loaded) inside U7's 5.5 V limit.\nR25 (not fitted): optional fixed resistor across the pot, bounds the resistance if this side is unpowered.\nAD8400 end-to-end tolerance is +/-30 %: firmware should close the loop on VSENSE_PSU.\nU6 EN1/EN2 float high (internal pull-ups). Unused input IND is tied to GND_ISO.\nJ5 wires are in the PSU feedback loop: short, twisted, against the chassis. No copper under PS1/U6 gap."
 		(exclude_from_sim no)
 		(at 273.05 224.79 0)
@@ -13856,26 +13876,6 @@
 			(justify left top)
 		)
 		(uuid "b9362ae6-0397-41ea-aae3-8f5895080507")
-	)
-	(text_box "PA0 = PSU output, 47k/10k (5.7:1, 18.8 V full scale)\nPA1 = 2.500 V reference, corrects for 3V3 tolerance\nPA2 = 12 V aux output, same divider\nPA4/PA5/PA7 = SPI1 to the digipot through U6\nPC16/PC17 = I2C1 remap, target to the host (3.3 V)\nPC18/PC19 = SWDIO/SWCLK (WCH-LinkE), PB3 = UART TX\nPB0 = BUCK_EN: open-drain low disables the 12 V rail\nPA3 = BUCK_PG, high when 12 V is in regulation\nJ3.1 = 3V3 out for reference only, do not back-feed\nVerify the I2C1 remap in the CH32X035 ref. manual."
-		(exclude_from_sim no)
-		(at 336.55 73.66 0)
-		(size 67.31 24.13)
-		(margins 0.9525 0.9525 0.9525 0.9525)
-		(stroke
-			(width -0.0001)
-			(type solid)
-		)
-		(fill
-			(type none)
-		)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left top)
-		)
-		(uuid "ed496b8f-d636-4076-90af-d2b1ad26f55a")
 	)
 	(junction
 		(at 226.06 175.26)
@@ -17343,6 +17343,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "104d3ccb-98e5-442c-9cbc-8793ca51e0c7")
@@ -18107,7 +18112,6 @@
 		)
 	)
 	(symbol
-		(lib_name "adjapw:ISO7741DW")
 		(lib_id "adjapw:ISO7741DW")
 		(at 317.5 190.5 0)
 		(unit 1)
@@ -18178,6 +18182,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "818ce9b6-3313-4b51-8dfa-a54cb04f94eb")
@@ -19600,6 +19609,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "19de8c60-a65b-4d3d-ae0d-45afb07cfab7")
