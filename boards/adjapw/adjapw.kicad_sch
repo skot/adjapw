@@ -17868,7 +17868,7 @@
 	(symbol
 		(lib_name "adjapw:ISO7741DW")
 		(lib_id "adjapw:ISO7741DW")
-		(at 274.32 198.12 0)
+		(at 317.5 190.5 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -17878,7 +17878,7 @@
 		(dnp no)
 		(uuid "15cf1436-b0a9-4b55-98e0-c78716b512bd")
 		(property "Reference" "U6"
-			(at 264.16 183.515 0)
+			(at 307.34 175.895 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17900,7 +17900,7 @@
 			)
 		)
 		(property "Footprint" "Package_SO:SOIC-16W_7.5x10.3mm_P1.27mm"
-			(at 274.32 198.12 0)
+			(at 317.5 190.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17911,7 +17911,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/iso7741.pdf"
-			(at 274.32 198.12 0)
+			(at 317.5 190.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17922,7 +17922,7 @@
 			)
 		)
 		(property "Description" "Quad-channel digital isolator, 3 forward / 1 reverse, 100 Mbps, default output high, 5 kVrms, SOIC-16W"
-			(at 274.32 198.12 0)
+			(at 317.5 190.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17933,7 +17933,7 @@
 			)
 		)
 		(property "MPN" "ISO7741DWR"
-			(at 274.32 198.12 0)
+			(at 317.5 190.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
