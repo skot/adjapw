@@ -13716,17 +13716,6 @@
 		)
 		(uuid "f9425c8b-3ebc-4245-b2b7-3bae591bcbc1")
 	)
-	(text "U7 is a floating 2-terminal rheostat across the APW3 pot pads (J5): R = code/256 x 1 k plus about 50 R wiper.\nIt powers up at midscale. A is tied to W so only the W-B section is in circuit.\nEverything on +5V_ISO / GND_ISO is isolated by PS1 and U6, so the pot can sit at any potential\nin the PSU feedback network. R23/R24 hold terminal B at mid-rail, so either wire polarity works\nwhile the voltage across the pot stays below about 2.5 V.\nR22 + D2 clamp the unregulated DC/DC output (it rises when lightly loaded) inside U7's 5.5 V limit.\nR25 (not fitted): optional fixed resistor across the pot, bounds the resistance if this side is unpowered.\nAD8400 end-to-end tolerance is +/-30 %: firmware should close the loop on VSENSE_PSU.\nU6 EN1/EN2 float high (internal pull-ups). Unused input IND is tied to GND_ISO.\nJ5 wires are part of the PSU feedback loop: keep them short, twisted, against the chassis.\nKeep the isolation gap under PS1 and U6 free of copper."
-		(exclude_from_sim no)
-		(at 274.32 223.52 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left top)
-		)
-		(uuid "205c869c-f70e-45e3-ad81-c60c0db99a3b")
-	)
 	(text "ISOLATED DIGITAL POT (REPLACES APW3 1 k TRIM POT)"
 		(exclude_from_sim no)
 		(at 274.32 110.49 0)
@@ -13807,6 +13796,17 @@
 			(justify left bottom)
 		)
 		(uuid "c8505a87-3ed1-4a7c-b4cf-8efbaf1302e5")
+	)
+	(text "U7 is a floating 2-terminal rheostat across the APW3 pot pads (J5): R = code/256 x 1 k plus about 50 R wiper.\nIt powers up at midscale. A is tied to W so only the W-B section is in circuit.\nEverything on +5V_ISO / GND_ISO is isolated by PS1 and U6, so the pot can sit at any potential in the PSU\nfeedback network. R23/R24 hold terminal B at mid-rail: either wire polarity works while V(pot) < about 2.5 V.\nR22 + D2 clamp the unregulated DC/DC output (it rises when lightly loaded) inside U7's 5.5 V limit.\nR25 (not fitted): optional fixed resistor across the pot, bounds the resistance if this side is unpowered.\nAD8400 end-to-end tolerance is +/-30 %: firmware should close the loop on VSENSE_PSU.\nU6 EN1/EN2 float high (internal pull-ups). Unused input IND is tied to GND_ISO.\nJ5 wires are in the PSU feedback loop: short, twisted, against the chassis. No copper under PS1/U6 gap."
+		(exclude_from_sim no)
+		(at 274.32 226.06 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "e0336c4d-0153-4a2e-9af9-1716da5f558f")
 	)
 	(text "1. NOT VERIFIED: where the APW3 trim pot sits in the feedback divider, and the voltage across it and current through it.\n   Measure both on a real APW3 before first power-up and check them against the AD8400 terminal ratings.\n2. NOT VERIFIED: what the APW3 does with an open pot. With this board unpowered (start-up, F2 open) the digipot is\n   high impedance. The reference project (SynthexBTC/APW3-Module) warns that a detached pot wire can damage the PSU.\n   Decide whether R25 is needed and its value once item 1 is measured.\n3. 12 V output current is still TBD. R21, L1, Q1/Q2, F1 and the capacitors are sized for 15 A continuous.\n4. No footprints chosen yet for J1-J5, F1, L1, C9, C25, PS1. Connector types depend on how the board mounts in the PSU.\n5. Part choices to confirm: U6 ISO7741 (any 3-forward-channel isolator with default-high outputs works), Q1/Q2, L1.\n6. I2C address, register map and the regulation loop are firmware and are not defined here.\n7. No ESD protection on the J3 host connector yet (100 R series resistors only)."
 		(exclude_from_sim no)
@@ -14444,6 +14444,7 @@
 		(stroke
 			(width 0)
 			(type default)
+			(color 204 26 26 1)
 		)
 		(uuid "04a4163f-99ab-4178-bf37-1397a047127a")
 	)
@@ -14494,6 +14495,7 @@
 		(stroke
 			(width 0)
 			(type default)
+			(color 230 115 0 1)
 		)
 		(uuid "10291858-6164-4678-86b8-6545cee73975")
 	)
@@ -14574,6 +14576,7 @@
 		(stroke
 			(width 0)
 			(type default)
+			(color 140 38 166 1)
 		)
 		(uuid "1a4ba188-deed-49a9-9b20-7a38f7ba5678")
 	)
@@ -14604,6 +14607,7 @@
 		(stroke
 			(width 0)
 			(type default)
+			(color 230 115 0 1)
 		)
 		(uuid "1baefb63-1784-4475-9f89-f9f2c7631dcd")
 	)
@@ -14634,6 +14638,7 @@
 		(stroke
 			(width 0)
 			(type default)
+			(color 26 77 217 1)
 		)
 		(uuid "20a4ffd6-cf23-4ca8-a73d-124f84cdd53b")
 	)
@@ -14704,6 +14709,7 @@
 		(stroke
 			(width 0)
 			(type default)
+			(color 0 140 140 1)
 		)
 		(uuid "2737b8a4-09bb-4eff-993a-155eb17318e0")
 	)
@@ -14724,6 +14730,7 @@
 		(stroke
 			(width 0)
 			(type default)
+			(color 204 26 26 1)
 		)
 		(uuid "2c61c88c-1b82-4ac7-87a2-30ffa54d9f0b")
 	)
@@ -14774,6 +14781,7 @@
 		(stroke
 			(width 0)
 			(type default)
+			(color 140 38 166 1)
 		)
 		(uuid "30ace311-d988-431e-9754-bb4a22782749")
 	)
@@ -14844,6 +14852,7 @@
 		(stroke
 			(width 0)
 			(type default)
+			(color 0 140 140 1)
 		)
 		(uuid "3aa84002-5293-49f2-9f78-be2554a81a7f")
 	)
@@ -14894,6 +14903,7 @@
 		(stroke
 			(width 0)
 			(type default)
+			(color 230 115 0 1)
 		)
 		(uuid "420e8559-7119-4e7f-b7b0-8801836482e0")
 	)
@@ -14914,6 +14924,7 @@
 		(stroke
 			(width 0)
 			(type default)
+			(color 26 77 217 1)
 		)
 		(uuid "45939516-7570-47b5-a6af-ed432e8ff603")
 	)
@@ -14924,6 +14935,7 @@
 		(stroke
 			(width 0)
 			(type default)
+			(color 26 77 217 1)
 		)
 		(uuid "45b04dd6-d929-417e-bf90-11fa8ae7dac7")
 	)
@@ -14934,6 +14946,7 @@
 		(stroke
 			(width 0)
 			(type default)
+			(color 140 38 166 1)
 		)
 		(uuid "45e648aa-3c67-4c0a-9b11-90ab5948a3c7")
 	)
@@ -14984,6 +14997,7 @@
 		(stroke
 			(width 0)
 			(type default)
+			(color 0 140 140 1)
 		)
 		(uuid "4b0b8a39-d3ba-409d-901b-c82093c7aa1e")
 	)
@@ -15074,6 +15088,7 @@
 		(stroke
 			(width 0)
 			(type default)
+			(color 26 77 217 1)
 		)
 		(uuid "544f3c84-ef86-4d85-a80e-8719e068b112")
 	)
@@ -15084,6 +15099,7 @@
 		(stroke
 			(width 0)
 			(type default)
+			(color 0 140 140 1)
 		)
 		(uuid "55c8f48f-cae6-4036-9d31-ef111409390a")
 	)
@@ -15224,6 +15240,7 @@
 		(stroke
 			(width 0)
 			(type default)
+			(color 204 26 26 1)
 		)
 		(uuid "64572f1b-1dbd-4c70-9e57-f9335b52fafc")
 	)
@@ -15484,6 +15501,7 @@
 		(stroke
 			(width 0)
 			(type default)
+			(color 204 26 26 1)
 		)
 		(uuid "8428288d-a2ea-4b6b-90e2-c18a553cee05")
 	)
@@ -15494,6 +15512,7 @@
 		(stroke
 			(width 0)
 			(type default)
+			(color 204 26 26 1)
 		)
 		(uuid "843ea79f-9985-4bf7-b557-2a190d1b4080")
 	)
@@ -15614,6 +15633,7 @@
 		(stroke
 			(width 0)
 			(type default)
+			(color 204 26 26 1)
 		)
 		(uuid "940cfa79-d7bd-4894-932d-e3e5a2d8c6a0")
 	)
@@ -15644,6 +15664,7 @@
 		(stroke
 			(width 0)
 			(type default)
+			(color 230 115 0 1)
 		)
 		(uuid "9550fe33-1196-485d-b626-93ffa932dbca")
 	)
@@ -15654,6 +15675,7 @@
 		(stroke
 			(width 0)
 			(type default)
+			(color 230 115 0 1)
 		)
 		(uuid "98facb7e-ee74-4eb8-acbd-538776579e52")
 	)
@@ -15664,6 +15686,7 @@
 		(stroke
 			(width 0)
 			(type default)
+			(color 140 38 166 1)
 		)
 		(uuid "99a88fda-4aaf-40cf-8cef-e1fd68975c3d")
 	)
@@ -15704,6 +15727,7 @@
 		(stroke
 			(width 0)
 			(type default)
+			(color 0 140 140 1)
 		)
 		(uuid "9d2bc3e2-3b3e-47f7-ad00-7c040b8b03f6")
 	)
@@ -15884,6 +15908,7 @@
 		(stroke
 			(width 0)
 			(type default)
+			(color 140 38 166 1)
 		)
 		(uuid "ae6f1d47-d404-4377-bdf0-b73c224c8d25")
 	)
@@ -16024,6 +16049,7 @@
 		(stroke
 			(width 0)
 			(type default)
+			(color 230 115 0 1)
 		)
 		(uuid "b8d405fb-c7b7-4f5a-a6d1-0c5f918a5509")
 	)
@@ -16134,6 +16160,7 @@
 		(stroke
 			(width 0)
 			(type default)
+			(color 204 26 26 1)
 		)
 		(uuid "c397b5ef-7529-48cc-b9e1-dcafe1750d7d")
 	)
@@ -16194,6 +16221,7 @@
 		(stroke
 			(width 0)
 			(type default)
+			(color 230 115 0 1)
 		)
 		(uuid "c912f4ca-dda7-4d32-b5bd-304bab09bd1f")
 	)
@@ -16244,6 +16272,7 @@
 		(stroke
 			(width 0)
 			(type default)
+			(color 0 140 140 1)
 		)
 		(uuid "cb32947d-6ec7-40e4-9afd-7b17db8bb19e")
 	)
@@ -16254,6 +16283,7 @@
 		(stroke
 			(width 0)
 			(type default)
+			(color 140 38 166 1)
 		)
 		(uuid "cbc8077b-ce57-423a-ab0a-d13b8ae8c25a")
 	)
@@ -16334,6 +16364,7 @@
 		(stroke
 			(width 0)
 			(type default)
+			(color 140 38 166 1)
 		)
 		(uuid "d4630242-9948-468a-a9e8-daa674284efb")
 	)
@@ -16344,6 +16375,7 @@
 		(stroke
 			(width 0)
 			(type default)
+			(color 140 38 166 1)
 		)
 		(uuid "d4dcd8ba-25a4-47a6-8ec1-85c2a7d0dd3b")
 	)
@@ -16364,6 +16396,7 @@
 		(stroke
 			(width 0)
 			(type default)
+			(color 140 38 166 1)
 		)
 		(uuid "d7be8af5-e471-42df-beba-c73ba01c49af")
 	)
@@ -16474,6 +16507,7 @@
 		(stroke
 			(width 0)
 			(type default)
+			(color 26 77 217 1)
 		)
 		(uuid "ec689f42-2b22-429a-88aa-e7b2748d3c0d")
 	)
@@ -16564,6 +16598,7 @@
 		(stroke
 			(width 0)
 			(type default)
+			(color 26 77 217 1)
 		)
 		(uuid "f8a9dcf3-a5d6-4a9e-8039-f03c04fbbab1")
 	)
@@ -16594,6 +16629,7 @@
 		(stroke
 			(width 0)
 			(type default)
+			(color 0 140 140 1)
 		)
 		(uuid "fa0af14a-943e-42ba-a10d-70a93c5c9f1a")
 	)
@@ -16634,6 +16670,7 @@
 		(stroke
 			(width 0)
 			(type default)
+			(color 204 26 26 1)
 		)
 		(uuid "fc3ad794-e9b8-4444-af89-504dd6d27aa6")
 	)
@@ -20231,25 +20268,25 @@
 		(dnp no)
 		(uuid "55d01fe0-36a2-4ade-b0fc-9df1166b048c")
 		(property "Reference" "R10"
-			(at 318.262 52.832 0)
+			(at 316.23 52.324 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(property "Value" "4.7k"
-			(at 318.262 54.356 0)
+			(at 316.23 54.356 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
