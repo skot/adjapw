@@ -15459,6 +15459,12 @@
 		(uuid "a07a1a1c-c901-4c06-8687-37906888daf6")
 	)
 	(junction
+		(at 391.16 187.96)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a24f77fb-663c-48de-8964-18421a8481e4")
+	)
+	(junction
 		(at 325.12 63.5)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -15541,6 +15547,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "cc546132-ff28-4f75-b1ee-d86a77b5098d")
+	)
+	(junction
+		(at 386.08 185.42)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "cf5b3b1c-f249-4df6-8d34-c7418c32ed2d")
 	)
 	(junction
 		(at 43.18 127)
@@ -15803,6 +15815,16 @@
 	)
 	(wire
 		(pts
+			(xy 386.08 154.94) (xy 381 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0d21caa8-1b05-4655-bc52-82257f1f9b52")
+	)
+	(wire
+		(pts
 			(xy 302.26 71.12) (xy 302.26 88.9)
 		)
 		(stroke
@@ -15850,6 +15872,16 @@
 			(type default)
 		)
 		(uuid "17330ab4-c514-4a40-bd70-44d72f3e0175")
+	)
+	(wire
+		(pts
+			(xy 388.62 190.5) (xy 391.16 190.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1735db2d-a1ab-437b-ba67-39c6abfaefcf")
 	)
 	(wire
 		(pts
@@ -16085,6 +16117,16 @@
 			(type default)
 		)
 		(uuid "32400ed7-0270-4c4e-8684-6d286f1afe30")
+	)
+	(wire
+		(pts
+			(xy 391.16 149.86) (xy 381 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "32e5ce67-37cf-4b61-bbc0-e767ffdf6735")
 	)
 	(wire
 		(pts
@@ -16557,6 +16599,16 @@
 	)
 	(wire
 		(pts
+			(xy 391.16 157.48) (xy 391.16 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6a9fb293-0692-47c6-abe7-9598bd01fad6")
+	)
+	(wire
+		(pts
 			(xy 205.74 185.42) (xy 256.54 185.42)
 		)
 		(stroke
@@ -16754,6 +16806,16 @@
 			(type default)
 		)
 		(uuid "812f6a23-b86d-48b8-8cf3-bd1d545bc722")
+	)
+	(wire
+		(pts
+			(xy 386.08 177.8) (xy 386.08 185.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "82e26c70-d377-4c4a-be23-13cac21d5d19")
 	)
 	(wire
 		(pts
@@ -17053,6 +17115,16 @@
 	)
 	(wire
 		(pts
+			(xy 391.16 152.4) (xy 391.16 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9f5145c7-558f-4021-af57-a59a4890a7a4")
+	)
+	(wire
+		(pts
 			(xy 30.48 182.88) (xy 30.48 185.42)
 		)
 		(stroke
@@ -17143,6 +17215,16 @@
 	)
 	(wire
 		(pts
+			(xy 386.08 162.56) (xy 386.08 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a6f7e68d-fc04-4aca-a4a2-b716f56615fa")
+	)
+	(wire
+		(pts
 			(xy 81.28 134.62) (xy 81.28 137.16)
 		)
 		(stroke
@@ -17150,6 +17232,16 @@
 			(type default)
 		)
 		(uuid "a9aa317b-2f33-42ef-baac-206d1c7024c1")
+	)
+	(wire
+		(pts
+			(xy 391.16 187.96) (xy 393.7 187.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "abb7d8fe-7614-4fc0-96de-1e1a7a9d5ca6")
 	)
 	(wire
 		(pts
@@ -17455,6 +17547,16 @@
 	)
 	(wire
 		(pts
+			(xy 381 154.94) (xy 381 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c37d6d69-3f7e-4a42-9421-121a425bd74c")
+	)
+	(wire
+		(pts
 			(xy 157.48 127) (xy 157.48 162.56)
 		)
 		(stroke
@@ -17567,6 +17669,16 @@
 	)
 	(wire
 		(pts
+			(xy 391.16 190.5) (xy 391.16 177.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cb52e299-41a0-4182-8d5b-d697f53b335a")
+	)
+	(wire
+		(pts
 			(xy 294.64 58.42) (xy 309.88 58.42)
 		)
 		(stroke
@@ -17667,6 +17779,16 @@
 			(type default)
 		)
 		(uuid "d5dae70d-f66f-40e1-9aa0-f2794f99ba58")
+	)
+	(wire
+		(pts
+			(xy 294.64 55.88) (xy 309.88 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d63057bd-968f-4344-ad43-73382e21a70d")
 	)
 	(wire
 		(pts
@@ -18143,6 +18265,16 @@
 		)
 		(uuid "9f365995-5829-4511-92ab-6ef73293b62b")
 	)
+	(label "POT_EN"
+		(at 381 149.86 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "a80a20f5-2afc-425e-a151-eec9ae835a25")
+	)
 	(label "BUCK_PG"
 		(at 256.54 58.42 0)
 		(effects
@@ -18172,6 +18304,16 @@
 			(justify right bottom)
 		)
 		(uuid "da01b43a-658a-4680-9490-737787b310dc")
+	)
+	(label "POT_EN"
+		(at 309.88 55.88 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "dfe41d27-0da3-4160-9e75-53187812eec2")
 	)
 	(label "SWCLK"
 		(at 318.77 86.36 180)
