@@ -14257,6 +14257,46 @@
 		)
 		(uuid "2cd3ce2c-f8a8-4b36-9a1b-08a39a3edaec")
 	)
+	(text_box "1. RANGE: the measured 0.5 mA means the stock 1 k pot only spans about 12.1-12.6 V. To reach the 12-14 V in the brief, U7 + R25 go up to 3.8 k, which runs the APW3 above what its own pot allowed. The reference project does the same, and the APW3 output capacitors are 16 V parts. Lower R25 to lower the ceiling: VOUT max = 12.08 V + 0.5 mV x R25.\n2. The 0.5 mA figure comes from an in-circuit resistance reading. Confirm it on the first unit by stepping the code and reading VSENSE_PSU before trusting the voltages on this sheet.\n3. U7 starts at midscale (about 13.7 V) until its one-time memory is programmed. Program a low default before the board goes into a PSU.\n4. 12 V output current is still TBD. R21, L1, Q1/Q2, F1 and the capacitors are sized for 15 A continuous.\n5. No footprints chosen yet for J1-J5, F1, L1, C9, C25, PS1. Connector types depend on how the board mounts in the PSU.\n6. Part choices to confirm: U6 ISO7741 (any 3-forward-channel isolator with default-high outputs works), Q1/Q2, L1.\n7. I2C address, register map and the regulation loop are firmware and are not defined here.\n8. No ESD protection on the J3 host connector yet (100 R series resistors only)."
+		(exclude_from_sim no)
+		(at 15.24 238.76 0)
+		(size 251.46 22.86)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width -0.0001)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "35aec0e5-a176-47d1-a7ad-744166927b8d")
+	)
+	(text_box "Measured on an APW3: pot pads 1+2 joined at the output rail (12.21 V), pad 3 at 12.08 V, 260 R in circuit -> 0.5 mA.\nThe pot is the top of the feedback divider: VOUT = 12.08 V + 0.5 mV per ohm. The stock 1 k pot only reaches 12.6 V.\nJ5.1 (POT_HI) goes to pads 1+2, J5.2 (POT_LO) to pad 3. The pads sit at 12-14 V, so the isolation is required.\nU7 (20 k, 1024 steps) in parallel with R25: R = 4.7 k || (code x 19.5 R + 50 R) = 50 R to 3.8 k,\nwhich gives 12.1 V to 14.0 V in steps of 10 mV or less.\nR25 is the ceiling: with U7 unpowered, failed or at any code, R <= 4.7 k and VOUT <= about 14.4 V.\nU7 powers up at midscale (about 13.7 V) until its 50-TP memory is programmed: program a low default code once.\nFirmware: 16-bit SPI frames, data latched on the falling SCLK edge; set control bit C1 before writing the wiper.\nR23/R24 hold POT_LO at 1/4 of +5V_ISO; POT_HI sits up to 2.4 V above it. Digipot current <= 0.5 mA (limit 3 mA).\nR22 + D2 clamp the DC/DC output inside U7's 5.5 V limit. R26: SDO pull-up required by the datasheet.\nU6 EN1/EN2 float high, IND tied to GND_ISO. J5 wires short and twisted. No copper under the PS1/U6 gap."
+		(exclude_from_sim no)
+		(at 273.05 224.79 0)
+		(size 130.81 22.86)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width -0.0001)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "589e9052-530e-414e-9127-e5b03ea9c5c3")
+	)
 	(text_box "VOUT fixed 12 V: FB to VDDA through 49.9k selects the internal 12 V divider (1 %). fsw = 400 kHz (RT 54.9k).\nDropout: duty extends to about 99 %, so +12V follows VPSU minus I x R once VPSU is below about 12.4 V.\nCurrent limit: 60 mV / 2.5 mR = 24 A typ (19.6 A min), hiccup on sustained overload.\nEN: on above 10.1 V, off below 9.1 V (R14/R15 and the 10 uA hysteresis). MCU pulls BUCK_EN low to disable.\nPFM/SYNC = VDDA: diode emulation, no reverse current into VPSU. CNFG 29.4k: single phase, no spread spectrum.\nVCCX = GND: VOUT is above 5 V and cannot be used as the bias supply.\nC10-C13: 10 uF 25 V X7R 1210.  C21-C24: 22 uF 25 V X7R 1210.  C9, C25: 220 uF 25 V polymer.\nL1: 2.2 uH, Isat >= 30 A, DCR <= 3 mR.  Q1/Q2: 30 V logic-level FETs, <= 3 mR at 4.5 V.  R21: 2 W, Kelvin sensed.\nR17/C17/C18 are starting values: confirm with TI's LM5148 calculator and on the bench."
 		(exclude_from_sim no)
 		(at 140.97 201.93 0)
@@ -14276,26 +14316,6 @@
 			(justify left top)
 		)
 		(uuid "770b3d0d-9c9a-47db-9054-68d9cec3e566")
-	)
-	(text_box "1. OPEN DECISION, over-voltage: the pot is the top of the feedback divider, so a digipot that is unpowered (start-up, F2 open) or not yet written (random wiper, up to 1.3 k) raises the PSU output, possibly above 14 V. Options: keep as drawn; or fit R25 = 1.1 k and change U7 to a 10 k part, so the resistance can never exceed the stock pot's maximum by more than 10 %. The second option gives coarse steps near 12 V unless a 1024-step part is used.\n2. Pot current is estimated, not measured. With the PSU off, measure the stock pot's resistance between pad 3 and pads 1+2: current = 130 mV / R.\n3. 12 V output current is still TBD. R21, L1, Q1/Q2, F1 and the capacitors are sized for 15 A continuous.\n4. No footprints chosen yet for J1-J5, F1, L1, C9, C25, PS1. Connector types depend on how the board mounts in the PSU.\n5. Part choices to confirm: U6 ISO7741 (any 3-forward-channel isolator with default-high outputs works), Q1/Q2, L1.\n6. I2C address, register map and the regulation loop are firmware and are not defined here.\n7. No ESD protection on the J3 host connector yet (100 R series resistors only)."
-		(exclude_from_sim no)
-		(at 15.24 238.76 0)
-		(size 251.46 22.86)
-		(margins 0.9525 0.9525 0.9525 0.9525)
-		(stroke
-			(width -0.0001)
-			(type solid)
-		)
-		(fill
-			(type none)
-		)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left top)
-		)
-		(uuid "7ab670a4-34dd-4846-85ed-18ceb54c16ed")
 	)
 	(text_box "J1: APW3 output (12-14 V) and return, wired to the PSU output bus. Connector type TBD.\nF1 (25 A, type TBD) protects the buck stage only.\nF2 feeds the logic separately, so the MCU and digipot stay powered (and keep the PSU setpoint) if F1 opens.\n78M05: 14 V in, about 60 mA load -> about 0.55 W. Give the TO-252 tab copper.\n+5V: isolated DC/DC (PS1) and the 3.3 V LDO.\n+3V3: MCU, 2.5 V reference, isolator logic side, I2C pull-ups."
 		(exclude_from_sim no)
@@ -14317,26 +14337,6 @@
 			(justify left top)
 		)
 		(uuid "b9362ae6-0397-41ea-aae3-8f5895080507")
-	)
-	(text_box "Measured on an APW3 (2026-12-03): pot pads 1+2 are joined at the output rail (12.21 V), pad 3 is at 12.08 V.\nThe pot is the top of the feedback divider: more resistance = higher output, and an open pot drives the output up.\nJ5.1 (POT_W) goes to pads 1+2, J5.2 (POT_B) to pad 3. The pads sit at 12-14 V, so the isolation is required.\nU7 is a floating 2-terminal rheostat: R = code/256 x 1 k plus about 50 R wiper. A is tied to W.\nR23/R24 hold B at 1/4 of +5V_ISO: W can sit up to 3.5 V above B (2.5 V needed at 1.3 k) or 1.2 V below it.\nPot current about 1.9 mA (estimate: 12-14 V over 1 k). AD8400 W-B limit is 5 mA continuous.\nAD8400 has NO power-on preset: the wiper is random until firmware writes it, and high impedance when unpowered.\nR25 (not fitted): parallel resistor that caps the resistance in both cases, see open item 1.\nR22 + D2 clamp the unregulated DC/DC output inside U7's 5.5 V limit. AD8400 tolerance is +/-30 %: close the loop on\nVSENSE_PSU. U6 EN1/EN2 float high, IND tied to GND_ISO. J5 wires short and twisted. No copper under PS1/U6 gap."
-		(exclude_from_sim no)
-		(at 273.05 224.79 0)
-		(size 130.81 22.86)
-		(margins 0.9525 0.9525 0.9525 0.9525)
-		(stroke
-			(width -0.0001)
-			(type solid)
-		)
-		(fill
-			(type none)
-		)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left top)
-		)
-		(uuid "e74a6e16-7cf5-4891-9ec2-ae34db7783cd")
 	)
 	(junction
 		(at 226.06 175.26)
