@@ -11361,7 +11361,7 @@
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "U"
-				(at -7.62 6.985 0)
+				(at -7.62 9.525 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -11372,7 +11372,7 @@
 				)
 			)
 			(property "Value" "AD5270BRMZ-20"
-				(at 1.27 6.985 0)
+				(at 1.27 9.525 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -11439,8 +11439,8 @@
 			)
 			(symbol "AD5270BRMZ-20_0_1"
 				(rectangle
-					(start -7.62 5.08)
-					(end 7.62 -7.62)
+					(start -7.62 7.62)
+					(end 7.62 -10.16)
 					(stroke
 						(width 0.254)
 						(type default)
@@ -11452,7 +11452,7 @@
 			)
 			(symbol "AD5270BRMZ-20_1_1"
 				(pin power_in line
-					(at 0 7.62 270)
+					(at 0 10.16 270)
 					(length 2.54)
 					(name "VDD"
 						(effects
@@ -11506,7 +11506,7 @@
 					)
 				)
 				(pin power_in line
-					(at 2.54 -10.16 90)
+					(at 2.54 -12.7 90)
 					(length 2.54)
 					(name "VSS"
 						(effects
@@ -11542,7 +11542,7 @@
 					)
 				)
 				(pin power_in line
-					(at 0 -10.16 90)
+					(at 0 -12.7 90)
 					(length 2.54)
 					(name "GND"
 						(effects
@@ -11560,7 +11560,7 @@
 					)
 				)
 				(pin open_collector line
-					(at 5.08 7.62 270)
+					(at 5.08 10.16 270)
 					(length 2.54)
 					(name "SDO"
 						(effects
@@ -14717,12 +14717,6 @@
 		(uuid "ba543fe8-37cd-4fa0-af34-f7dc25a0daeb")
 	)
 	(junction
-		(at 358.14 200.66)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "bf7635f8-403b-4598-938f-9185ce4db51f")
-	)
-	(junction
 		(at 50.8 213.36)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -14829,12 +14823,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ea4655ba-9b17-4943-a890-9d2a425f7754")
-	)
-	(junction
-		(at 358.14 162.56)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "ed2e81b0-42b6-4e73-8a1e-24af90fa4fd6")
 	)
 	(junction
 		(at 383.54 190.5)
@@ -15193,16 +15181,6 @@
 			(color 0 140 140 1)
 		)
 		(uuid "2737b8a4-09bb-4eff-993a-155eb17318e0")
-	)
-	(wire
-		(pts
-			(xy 358.14 198.12) (xy 358.14 203.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2824387c-c49f-45a9-9a06-d9f0726eab79")
 	)
 	(wire
 		(pts
@@ -15957,16 +15935,6 @@
 	)
 	(wire
 		(pts
-			(xy 360.68 198.12) (xy 360.68 200.66)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "81541b4e-9795-479c-85be-0332db13528b")
-	)
-	(wire
-		(pts
 			(xy 353.06 142.24) (xy 353.06 144.78)
 		)
 		(stroke
@@ -16136,16 +16104,6 @@
 			(type default)
 		)
 		(uuid "8cd7539c-2144-41f3-982a-ad2eb52a7885")
-	)
-	(wire
-		(pts
-			(xy 363.22 172.72) (xy 363.22 180.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8e96a6b0-b8b7-4e1c-83e6-743c51e08def")
 	)
 	(wire
 		(pts
@@ -16424,16 +16382,6 @@
 	)
 	(wire
 		(pts
-			(xy 360.68 200.66) (xy 358.14 200.66)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ad9281fe-7ab9-4195-99e1-03fee61a2465")
-	)
-	(wire
-		(pts
 			(xy 68.58 127) (xy 68.58 129.54)
 		)
 		(stroke
@@ -16502,16 +16450,6 @@
 			(type default)
 		)
 		(uuid "b16467d4-febf-433e-b9f5-9341da79de97")
-	)
-	(wire
-		(pts
-			(xy 358.14 180.34) (xy 358.14 160.02)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b2d3010a-a1e4-4fd1-be2f-a42a2f52545a")
 	)
 	(wire
 		(pts
@@ -24746,6 +24684,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 363.22 170.18 0)
@@ -25099,6 +25042,124 @@
 			(project "adjapw"
 				(path "/f17b32de-191a-4886-ba58-0b95e9d28fe4"
 					(reference "#PWR16")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_name "adjapw:AD5270BRMZ-20")
+		(lib_id "adjapw:AD5270BRMZ-20")
+		(at 358.14 187.96 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c06d98c9-480d-49b8-9c8c-d8843f528c0f")
+		(property "Reference" "U7"
+			(at 350.52 178.435 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "AD5270BRMZ-20"
+			(at 359.41 178.435 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_SO:MSOP-10_3x3mm_P0.5mm"
+			(at 358.14 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.analog.com/media/en/technical-documentation/data-sheets/AD5270_5271.pdf"
+			(at 358.14 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "1024-position digital rheostat, 20 kOhm, SPI, 50-TP wiper memory, 2.7-5.5 V, MSOP-10"
+			(at 358.14 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "AD5270BRMZ-20-RL7"
+			(at 358.14 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+		)
+		(property "LCSC" "C578161"
+			(at 358.14 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+		)
+		(pin "1"
+			(uuid "cbbfe156-a217-45d3-b256-11f2278e077b")
+		)
+		(pin "2"
+			(uuid "944c9434-cebd-4061-b0d5-00ad21d6cb36")
+		)
+		(pin "3"
+			(uuid "7685e084-3702-41a8-a720-162f44667a28")
+		)
+		(pin "4"
+			(uuid "64726a81-d1a5-4707-80d4-e45acf92e9f8")
+		)
+		(pin "5"
+			(uuid "4e6648e9-c44b-4644-b7d8-1ae3dcc04df2")
+		)
+		(pin "6"
+			(uuid "9dd5228a-ade2-4fd5-8911-01387bf6b1be")
+		)
+		(pin "7"
+			(uuid "7faf9822-d3b7-44db-a640-651a042f11dd")
+		)
+		(pin "8"
+			(uuid "cc3c47b5-2403-4018-a0f3-e024485080c9")
+		)
+		(pin "9"
+			(uuid "bc263e6e-aac8-4ec3-a4e0-0951e7cd67bf")
+		)
+		(pin "10"
+			(uuid "db147547-3014-474d-86d4-7c0d9e5cfb2e")
+		)
+		(instances
+			(project "adjapw"
+				(path "/f17b32de-191a-4886-ba58-0b95e9d28fe4"
+					(reference "U7")
 					(unit 1)
 				)
 			)
@@ -27308,6 +27369,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 342.9 198.12 0)
@@ -27336,6 +27402,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "6d9cd279-9daf-4a6c-8a71-5f56097a2b66")
@@ -27920,124 +27991,6 @@
 			(project "adjapw"
 				(path "/f17b32de-191a-4886-ba58-0b95e9d28fe4"
 					(reference "R23")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_name "adjapw:AD5270BRMZ-20")
-		(lib_id "adjapw:AD5270BRMZ-20")
-		(at 358.14 187.96 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "f76fd922-52cc-4363-8344-7c69d624ad55")
-		(property "Reference" "U7"
-			(at 350.52 180.975 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "AD5270BRMZ-20"
-			(at 362.458 197.104 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Package_SO:MSOP-10_3x3mm_P0.5mm"
-			(at 358.14 187.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.analog.com/media/en/technical-documentation/data-sheets/AD5270_5271.pdf"
-			(at 358.14 187.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "1024-position digital rheostat, 20 kOhm, SPI, 50-TP wiper memory, 2.7-5.5 V, MSOP-10"
-			(at 358.14 187.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "AD5270BRMZ-20-RL7"
-			(at 358.14 187.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-		)
-		(property "LCSC" "C578161"
-			(at 358.14 187.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-		)
-		(pin "1"
-			(uuid "4835f7ef-3690-4093-ab21-67b698f36db3")
-		)
-		(pin "2"
-			(uuid "56829390-0899-4476-b964-4f2516fbaba0")
-		)
-		(pin "3"
-			(uuid "ea922e4d-62ad-4694-9eb9-05c054586191")
-		)
-		(pin "4"
-			(uuid "0cbc08b5-8aad-42b6-95c5-989475e5d677")
-		)
-		(pin "5"
-			(uuid "9198846a-647c-4348-97b6-e183236f9b0c")
-		)
-		(pin "6"
-			(uuid "845a4618-ab3c-4b4f-9fc9-d7b66e14b318")
-		)
-		(pin "7"
-			(uuid "b4f7e0f8-ee7d-40dd-8616-5c501b392765")
-		)
-		(pin "8"
-			(uuid "f4fc0e3b-badf-4cb6-afd7-1ce5ed4bf6db")
-		)
-		(pin "9"
-			(uuid "a6ca5617-efbe-46d3-8891-6acf69bd18c0")
-		)
-		(pin "10"
-			(uuid "3d60f245-8d7d-4ba4-8048-c38ac1f29a65")
-		)
-		(instances
-			(project "adjapw"
-				(path "/f17b32de-191a-4886-ba58-0b95e9d28fe4"
-					(reference "U7")
 					(unit 1)
 				)
 			)
