@@ -13774,17 +13774,6 @@
 		)
 		(uuid "a95d66c1-cc81-4ef0-8b8d-4aee9e63187d")
 	)
-	(text "J1: APW3 output (12-14 V) and return, wired to the PSU output bus. Connector type TBD.\nF1 (25 A, type TBD) protects the buck stage only.\nF2 feeds the logic separately, so the MCU and digipot stay powered (and keep the\nPSU setpoint) if F1 opens.\n78M05: 14 V in, about 60 mA load -> about 0.55 W. Give the TO-252 tab copper.\n+5V: isolated DC/DC (PS1) and the 3.3 V LDO.\n+3V3: MCU, 2.5 V reference, isolator logic side, I2C pull-ups."
-		(exclude_from_sim no)
-		(at 16.51 68.58 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left top)
-		)
-		(uuid "ad7102a9-e3be-4482-8963-e04472627569")
-	)
 	(text "MCU: I2C TARGET, VOLTAGE SENSE, DEBUG"
 		(exclude_from_sim no)
 		(at 205.74 22.86 0)
@@ -13830,6 +13819,27 @@
 			(justify left bottom)
 		)
 		(uuid "fd34a882-e308-41a4-be62-03bb5428e314")
+	)
+	(text_box "J1: APW3 output (12-14 V) and return, wired to the PSU output bus. Connector type TBD.\nF1 (25 A, type TBD) protects the buck stage only.\nF2 feeds the logic separately, so the MCU and digipot stay powered (and keep the PSU setpoint) if F1 opens.\n78M05: 14 V in, about 60 mA load -> about 0.55 W. Give the TO-252 tab copper.\n+5V: isolated DC/DC (PS1) and the 3.3 V LDO.\n+3V3: MCU, 2.5 V reference, isolator logic side, I2C pull-ups."
+		(exclude_from_sim no)
+		(at 16.51 67.31 0)
+		(size 146.05 30.48)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width -0.0001)
+			(type solid)
+			(color 26 77 191 0)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "b9362ae6-0397-41ea-aae3-8f5895080507")
 	)
 	(junction
 		(at 226.06 175.26)
