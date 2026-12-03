@@ -541,7 +541,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "AD8400ARZ1"
+	(symbol "AD5270BRMZ-20"
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -558,7 +558,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "AD8400ARZ1"
+		(property "Value" "AD5270BRMZ-20"
 			(at 1.27 6.985 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -569,7 +569,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+		(property "Footprint" "Package_SO:MSOP-10_3x3mm_P0.5mm"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -580,7 +580,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.analog.com/media/en/technical-documentation/data-sheets/AD8400_8402_8403.pdf"
+		(property "Datasheet" "https://www.analog.com/media/en/technical-documentation/data-sheets/AD5270_5271.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -591,7 +591,7 @@
 				)
 			)
 		)
-		(property "Description" "Single 256-position digital potentiometer, 1 kOhm, SPI, 2.7-5.5 V, powers up at midscale, SOIC-8"
+		(property "Description" "1024-position digital rheostat, 20 kOhm, SPI, 50-TP wiper memory, 2.7-5.5 V, MSOP-10"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -602,7 +602,7 @@
 				)
 			)
 		)
-		(property "ki_keywords" "digital potentiometer digipot SPI 1k"
+		(property "ki_keywords" "digital rheostat potentiometer digipot SPI 20k"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -613,7 +613,7 @@
 				)
 			)
 		)
-		(property "ki_fp_filters" "SOIC*3.9x4.9mm*P1.27mm*"
+		(property "ki_fp_filters" "MSOP*3x3mm*P0.5mm*"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -624,10 +624,10 @@
 				)
 			)
 		)
-		(symbol "AD8400ARZ1_0_1"
+		(symbol "AD5270BRMZ-20_0_1"
 			(rectangle
 				(start -7.62 5.08)
-				(end 7.62 -5.08)
+				(end 7.62 -7.62)
 				(stroke
 					(width 0.254)
 					(type default)
@@ -637,18 +637,18 @@
 				)
 			)
 		)
-		(symbol "AD8400ARZ1_1_1"
+		(symbol "AD5270BRMZ-20_1_1"
 			(pin input line
 				(at -10.16 2.54 0)
 				(length 2.54)
-				(name "~{CS}"
+				(name "~{SYNC}"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "3"
+				(number "10"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -659,14 +659,14 @@
 			(pin input line
 				(at -10.16 0.0 0)
 				(length 2.54)
-				(name "CLK"
+				(name "SCLK"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "5"
+				(number "9"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -677,14 +677,32 @@
 			(pin input line
 				(at -10.16 -2.54 0)
 				(length 2.54)
-				(name "SDI"
+				(name "DIN"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "4"
+				(number "8"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -10.16 -5.08 0)
+				(length 2.54)
+				(name "EXT_CAP"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "5"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -702,25 +720,7 @@
 						)
 					)
 				)
-				(number "8"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 10.16 0.0 180)
-				(length 2.54)
-				(name "W"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "7"
+				(number "2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -731,14 +731,14 @@
 			(pin passive line
 				(at 10.16 -2.54 180)
 				(length 2.54)
-				(name "B"
+				(name "W"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "1"
+				(number "3"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -756,6 +756,42 @@
 						)
 					)
 				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin open_collector line
+				(at 5.08 7.62 270)
+				(length 2.54)
+				(name "SDO"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "7"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 0 -10.16 90)
+				(length 2.54)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
 				(number "6"
 					(effects
 						(font
@@ -765,16 +801,16 @@
 				)
 			)
 			(pin power_in line
-				(at 0 -7.62 90)
+				(at 2.54 -10.16 90)
 				(length 2.54)
-				(name "GND"
+				(name "VSS"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "2"
+				(number "4"
 					(effects
 						(font
 							(size 1.27 1.27)
