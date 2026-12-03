@@ -15880,6 +15880,7 @@
 		(stroke
 			(width 0)
 			(type default)
+			(color 230 115 0 1)
 		)
 		(uuid "1735db2d-a1ab-437b-ba67-39c6abfaefcf")
 	)
@@ -17790,6 +17791,7 @@
 		(stroke
 			(width 0)
 			(type default)
+			(color 140 38 166 1)
 		)
 		(uuid "d63057bd-968f-4344-ad43-73382e21a70d")
 	)
