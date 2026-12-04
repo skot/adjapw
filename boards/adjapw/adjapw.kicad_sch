@@ -15364,7 +15364,7 @@
 		)
 		(uuid "fd34a882-e308-41a4-be62-03bb5428e314")
 	)
-	(text_box "1. RANGE: the measured 0.5 mA means the stock 1 k pot only spans about 12.1-12.6 V. Reaching 14 V takes 3.8 k, which runs the APW3 above what its own pot allowed. The reference project does the same, and the APW3 output capacitors are 16 V parts. Lower R25 to lower the ceiling: VOUT max = 12.08 V + 0.5 mV x R25.\n2. The 0.5 mA figure comes from an in-circuit resistance reading. Confirm it on the first unit by stepping the code and reading VSENSE_PSU before trusting the voltages on this sheet.\n3. START-UP: K1 holds the PSU at about 12.1 V until firmware raises POT_EN. Use the MCU watchdog so a firmware hang resets the MCU and drops POT_EN. K1 switches in 2 ms or less.\n4. 12 V output current is still TBD. R21, L1, Q1/Q2, F1 and the capacitors are sized for 15 A continuous.\n5. J2 is the Molex Mini-Fit Jr 2x3 header copied from bitcrane-v3.1 J1, same pinout: pins 1-3 = +12 V, pins 4-6 = GND. No footprints chosen yet for J1, J3, J4, J5, F1, L1, C9, C25, PS1.\n6. J3 mates with the host cable's JST PA plug (PAP-04V-S, 2 mm pitch, locking): 1 SDA, 2 SCL, 3 EN, 4 GND. Pin 1 is on the left when looking at the plug's window side (opposite the lock) with the wires pointing up. Top-entry B04B-PASK assumed; S04B-PASK-2 is the side-entry equivalent. No ESD protection yet (100 R series resistors only).\n7. Part choices to confirm: U6 ISO7741 (any 3-forward-channel isolator with default-high outputs works), Q1/Q2, L1.\n8. I2C address, register map, the meaning of HOST_EN and the regulation loop are firmware and are not defined here."
+	(text_box "1. RANGE: the measured 0.5 mA means the stock 1 k pot only spans about 12.1-12.6 V. Reaching 14 V takes 3.8 k, which runs the APW3 above what its own pot allowed. The reference project does the same, and the APW3 output capacitors are 16 V parts. Lower R25 to lower the ceiling: VOUT max = 12.08 V + 0.5 mV x R25.\n2. The 0.5 mA figure comes from an in-circuit resistance reading. Confirm it on the first unit by stepping the code and reading VSENSE_PSU before trusting the voltages on this sheet.\n3. START-UP: K1 holds the PSU at about 12.1 V until firmware raises POT_EN. Use the MCU watchdog so a firmware hang resets the MCU and drops POT_EN. K1 switches in 2 ms or less.\n4. 12 V output current is still TBD. R21, L1, Q1/Q2, F1 and the capacitors are sized for 15 A continuous.\n5. J2 is the Molex Mini-Fit Jr 2x3 header copied from bitcrane-v3.1 J1, same pinout: pins 1-3 = +12 V, pins 4-6 = GND. No footprints chosen yet for J1, J3, J4, J5, F1, L1, C9, C25, PS1.\n6. J3 mates with the host cable's JST PA plug (PAP-04V-S, 2 mm pitch, locking): 1 SDA, 2 SCL, 3 EN, 4 GND. Pin 1 is on the left when looking at the plug's window side (opposite the lock) with the wires pointing up. Side-entry S04B-PASK-2 for now; B04B-PASK is the top-entry equivalent if layout needs it. No ESD protection yet (100 R series resistors only).\n7. Part choices to confirm: U6 ISO7741 (any 3-forward-channel isolator with default-high outputs works), Q1/Q2, L1.\n8. I2C address, register map, the meaning of HOST_EN and the regulation loop are firmware and are not defined here."
 		(exclude_from_sim no)
 		(at 15.24 238.76 0)
 		(size 251.46 22.86)
@@ -15382,7 +15382,7 @@
 			)
 			(justify left top)
 		)
-		(uuid "017faa97-d77d-4ac8-9ec8-c31f5af549b9")
+		(uuid "72d734f3-c58a-436e-af93-328354deb414")
 	)
 	(text_box "PA0 = PSU output, 47k/10k (5.7:1, 18.8 V full scale)\nPA1 = 2.500 V reference (internal VREFINT is only +/-3 %)\nPA2 = 12 V aux output, same divider\nPA4/PA5/PA7 = SPI1 to the digipot through U6\nPA6 = POT_EN: high opens K1, digipot then sets VOUT\nPC16/PC17 = I2C1 SDA/SCL, AFIO remap 4, 3.3 V target\nPC18/PC19 = SWDIO/SWCLK (WCH-LinkE), PB3 = UART TX\nPB0 = BUCK_EN (open-drain low = 12 V off), PA3 = BUCK_PG\nPB11 = HOST_EN from the host cable, polarity to confirm\nSourcing: no I2C on lots with 0 as 5th-last lot digit."
 		(exclude_from_sim no)
@@ -26805,7 +26805,7 @@
 				)
 			)
 		)
-		(property "Value" "B04B-PASK"
+		(property "Value" "S04B-PASK-2"
 			(at 370.84 72.39 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26848,7 +26848,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C265078"
+		(property "LCSC" "C265096"
 			(at 370.84 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -26859,7 +26859,7 @@
 				)
 			)
 		)
-		(property "MPN" "B04B-PASK(LF)(SN)"
+		(property "MPN" "S04B-PASK-2(LF)(SN)"
 			(at 370.84 63.5 0)
 			(hide yes)
 			(show_name no)
