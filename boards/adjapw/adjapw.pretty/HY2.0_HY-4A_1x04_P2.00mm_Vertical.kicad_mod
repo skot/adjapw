@@ -1,0 +1,142 @@
+(footprint "HY2.0_HY-4A_1x04_P2.00mm_Vertical"
+	(version 20241229)
+	(generator "adjapw_gen_fps")
+	(generator_version "1.0")
+	(layer "F.Cu")
+	(descr "HY2.0 series HY-4A vertical through-hole header, 4 pins, 2.0 mm pitch, locking; silkscreen notch marks the locking wall, bar marks pin 1")
+	(tags "connector HY2.0 HY-4A 2mm locking")
+	(property "Reference" "REF**"
+		(at 0 -3.7 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "HY2.0_HY-4A_1x04_P2.00mm_Vertical"
+		(at 0 4.3 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "HY2.0 series HY-4A vertical through-hole header, 4 pins, 2.0 mm pitch, locking; silkscreen notch marks the locking wall, bar marks pin 1"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(pad "1" thru_hole rect
+		(at 3.0 0)
+		(size 1.6 1.6)
+		(drill 1.0)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "2" thru_hole circle
+		(at 1.0 0)
+		(size 1.6 1.6)
+		(drill 1.0)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "3" thru_hole circle
+		(at -1.0 0)
+		(size 1.6 1.6)
+		(drill 1.0)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "4" thru_hole circle
+		(at -3.0 0)
+		(size 1.6 1.6)
+		(drill 1.0)
+		(layers "*.Cu" "*.Mask")
+	)
+	(fp_rect
+		(start -5.0 -2.25)
+		(end 5.0 2.85)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_rect
+		(start -5.11 -2.36)
+		(end 5.11 2.96)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -2.2 2.96)
+		(end -2.2 2.2)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -2.2 2.2)
+		(end 2.2 2.2)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 2.2 2.2)
+		(end 2.2 2.96)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 5.4 -1.0)
+		(end 5.4 1.0)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_rect
+		(start -5.5 -2.75)
+		(end 5.5 3.35)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
+	(embedded_fonts no)
+)
