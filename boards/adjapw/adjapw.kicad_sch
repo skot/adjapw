@@ -15126,6 +15126,18 @@
 		)
 		(uuid "cadbc9b5-3cc4-4cb6-bdfa-7af779dbde61")
 	)
+	(text "12 V OUT"
+		(exclude_from_sim no)
+		(at 248.92 151.13 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+				(bold yes)
+			)
+			(justify bottom)
+		)
+		(uuid "102521a4-a6e4-4950-97e9-04caef5b7c6b")
+	)
 	(text "ISOLATED DIGITAL POT (REPLACES APW3 1 k TRIM POT)"
 		(exclude_from_sim no)
 		(at 274.32 110.49 0)
@@ -15185,6 +15197,26 @@
 			(justify left bottom)
 		)
 		(uuid "fd34a882-e308-41a4-be62-03bb5428e314")
+	)
+	(text_box "1. RANGE: the measured 0.5 mA means the stock 1 k pot only spans about 12.1-12.6 V. Reaching 14 V takes 3.8 k, which runs the APW3 above what its own pot allowed. The reference project does the same, and the APW3 output capacitors are 16 V parts. Lower R25 to lower the ceiling: VOUT max = 12.08 V + 0.5 mV x R25.\n2. The 0.5 mA figure comes from an in-circuit resistance reading. Confirm it on the first unit by stepping the code and reading VSENSE_PSU before trusting the voltages on this sheet.\n3. START-UP: K1 holds the PSU at about 12.1 V until firmware raises POT_EN. Use the MCU watchdog so a firmware hang resets the MCU and drops POT_EN. K1 switches in 2 ms or less.\n4. 12 V output current is still TBD. R21, L1, Q1/Q2, F1 and the capacitors are sized for 15 A continuous.\n5. J2 is the Molex Mini-Fit Jr 2x3 header copied from bitcrane-v3.1 J1, same pinout: pins 1-3 = +12 V, pins 4-6 = GND. No footprints chosen yet for J1, J3-J5, F1, L1, C9, C25, PS1.\n6. Part choices to confirm: U6 ISO7741 (any 3-forward-channel isolator with default-high outputs works), Q1/Q2, L1.\n7. I2C address, register map and the regulation loop are firmware and are not defined here.\n8. No ESD protection on the J3 host connector yet (100 R series resistors only)."
+		(exclude_from_sim no)
+		(at 15.24 238.76 0)
+		(size 251.46 22.86)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width -0.0001)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "1a4f7a0d-2e56-4657-8686-b1da5c89de37")
 	)
 	(text_box "VOUT fixed 12 V: FB to VDDA through 49.9k selects the internal 12 V divider (1 %). fsw = 400 kHz (RT 54.9k).\nDropout: duty extends to about 99 %, so +12V follows VPSU minus I x R once VPSU is below about 12.4 V.\nCurrent limit: 60 mV / 2.5 mR = 24 A typ (19.6 A min), hiccup on sustained overload.\nEN: on above 10.1 V, off below 9.1 V (R14/R15 and the 10 uA hysteresis). MCU pulls BUCK_EN low to disable.\nPFM/SYNC = VDDA: diode emulation, no reverse current into VPSU. CNFG 29.4k: single phase, no spread spectrum.\nVCCX = GND: VOUT is above 5 V and cannot be used as the bias supply.\nC10-C13: 10 uF 25 V X7R 1210.  C21-C24: 22 uF 25 V X7R 1210.  C9, C25: 220 uF 25 V polymer.\nL1: 2.2 uH, Isat >= 30 A, DCR <= 3 mR.  Q1/Q2: 30 V logic-level FETs, <= 3 mR at 4.5 V.  R21: 2 W, Kelvin sensed.\nR17/C17/C18 are starting values: confirm with TI's LM5148 calculator and on the bench."
 		(exclude_from_sim no)
@@ -15246,26 +15278,6 @@
 			(justify left top)
 		)
 		(uuid "b9362ae6-0397-41ea-aae3-8f5895080507")
-	)
-	(text_box "1. RANGE: the measured 0.5 mA means the stock 1 k pot only spans about 12.1-12.6 V. Reaching 14 V takes 3.8 k, which runs the APW3 above what its own pot allowed. The reference project does the same, and the APW3 output capacitors are 16 V parts. Lower R25 to lower the ceiling: VOUT max = 12.08 V + 0.5 mV x R25.\n2. The 0.5 mA figure comes from an in-circuit resistance reading. Confirm it on the first unit by stepping the code and reading VSENSE_PSU before trusting the voltages on this sheet.\n3. START-UP: K1 holds the PSU at about 12.1 V until firmware raises POT_EN. Use the MCU watchdog so a firmware hang resets the MCU and drops POT_EN. K1 switches in 2 ms or less.\n4. 12 V output current is still TBD. R21, L1, Q1/Q2, F1 and the capacitors are sized for 15 A continuous.\n5. No footprints chosen yet for J1-J5, F1, L1, C9, C25, PS1. Connector types depend on how the board mounts in the PSU.\n6. Part choices to confirm: U6 ISO7741 (any 3-forward-channel isolator with default-high outputs works), Q1/Q2, L1.\n7. I2C address, register map and the regulation loop are firmware and are not defined here.\n8. No ESD protection on the J3 host connector yet (100 R series resistors only)."
-		(exclude_from_sim no)
-		(at 15.24 238.76 0)
-		(size 251.46 22.86)
-		(margins 0.9525 0.9525 0.9525 0.9525)
-		(stroke
-			(width -0.0001)
-			(type solid)
-		)
-		(fill
-			(type none)
-		)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left top)
-		)
-		(uuid "bc8a8ff8-7589-4289-8714-e627fc795048")
 	)
 	(text_box "PA0 = PSU output, 47k/10k (5.7:1, 18.8 V full scale)\nPA1 = 2.500 V reference (internal VREFINT is only +/-3 %)\nPA2 = 12 V aux output, same divider\nPA4/PA5/PA7 = SPI1 to the digipot through U6\nPA6 = POT_EN: high opens K1, digipot then sets VOUT\nPC16/PC17 = I2C1 SCL/SDA, AFIO remap 2, 3.3 V target\nPC18/PC19 = SWDIO/SWCLK (WCH-LinkE), PB3 = UART TX\nPB0 = BUCK_EN: open-drain low disables the 12 V rail\nPA3 = BUCK_PG, high when 12 V is in regulation\nJ3.1 = 3V3 out for reference only, do not back-feed\nSourcing: no I2C on lots with 0 as 5th-last lot digit."
 		(exclude_from_sim no)
@@ -15358,6 +15370,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "2c6be8e3-959b-400f-9426-401d001159ef")
+	)
+	(junction
+		(at 243.84 175.26)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2d6e7e2b-b69e-469a-a87b-ac7d5e77d28a")
 	)
 	(junction
 		(at 43.18 58.42)
@@ -15750,6 +15768,12 @@
 		(uuid "e2bdeed5-a373-4aef-b7e0-dd5d83f1c4ea")
 	)
 	(junction
+		(at 254 165.1)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e513d938-fe3a-40f6-980d-43c344653d6e")
+	)
+	(junction
 		(at 358.14 200.66)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -15786,6 +15810,12 @@
 		(uuid "ea4655ba-9b17-4943-a890-9d2a425f7754")
 	)
 	(junction
+		(at 243.84 162.56)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ec9262c2-721f-4173-b9b1-a981cceb4458")
+	)
+	(junction
 		(at 383.54 190.5)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -15804,10 +15834,22 @@
 		(uuid "f4cd9024-36bf-44ff-ac42-0b4b2286be0a")
 	)
 	(junction
+		(at 243.84 165.1)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f64025b6-cb47-49bb-9a3c-8d13e4b609b4")
+	)
+	(junction
 		(at 88.9 180.34)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f6e4c5e4-4e41-47d1-a986-761abffd488c")
+	)
+	(junction
+		(at 254 162.56)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f7671604-14a3-4f17-82f4-672ab0d5521b")
 	)
 	(junction
 		(at 68.58 137.16)
@@ -17815,6 +17857,16 @@
 	)
 	(wire
 		(pts
+			(xy 254 160.02) (xy 254 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cbb75c42-66e5-455a-9645-f73506cb09b6")
+	)
+	(wire
+		(pts
 			(xy 294.64 58.42) (xy 309.88 58.42)
 		)
 		(stroke
@@ -18088,6 +18140,16 @@
 			(type default)
 		)
 		(uuid "ef0b6982-9247-4064-ba4e-49b40154f29b")
+	)
+	(wire
+		(pts
+			(xy 243.84 175.26) (xy 243.84 160.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ef93159c-9d1b-4ee6-a171-3a382f787756")
 	)
 	(wire
 		(pts
@@ -23104,25 +23166,23 @@
 		(dnp no)
 		(uuid "69d3224b-edc5-4c05-bf7a-2e86deaf1ddd")
 		(property "Reference" "J2"
-			(at 246.38 155.575 0)
+			(at 248.92 153.67 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Value" "0455580003"
-			(at 250.19 155.575 0)
+			(at 248.92 155.956 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "adjapw:CONN-TH_50362462"
