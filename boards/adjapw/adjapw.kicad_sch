@@ -15368,7 +15368,7 @@
 	)
 	(text "PSU IN"
 		(exclude_from_sim no)
-		(at 19.304 42.672 0)
+		(at 20.828 42.672 0)
 		(effects
 			(font
 				(size 1.5 1.5)
@@ -15376,7 +15376,7 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "7590fab3-1b8d-4a23-b802-9d4ac444f891")
+		(uuid "4393685b-3c93-4aaa-9a40-a81b6d9e70c9")
 	)
 	(text "NOTES / OPEN ITEMS"
 		(exclude_from_sim no)
@@ -15506,7 +15506,7 @@
 		)
 		(uuid "b657d5ee-9035-437f-a627-ae4f08a22fc7")
 	)
-	(text_box "J1: APW3 output (12-14 V) and return, wired to the PSU output bus. Connector type TBD.\nF1 (25 A, type TBD) protects the buck stage only.\nF2 feeds the logic separately, so the MCU and digipot stay powered (and keep the PSU setpoint) if F1 opens.\n78M05: 14 V in, about 60 mA load -> about 0.55 W. Give the TO-252 tab copper.\n+5V: isolated DC/DC (PS1) and the 3.3 V LDO.\n+3V3: MCU, 2.5 V reference, isolator logic side, I2C pull-ups."
+	(text_box "J1: APW3 output (12-14 V) and return on a Molex Mini-Fit Jr 2x3 header (pins 1-3 = +, pins 4-6 = GND).\nF1 (25 A, Littelfuse 456 series) protects the buck stage only.\nF2 feeds the logic separately, so the MCU and digipot stay powered (and keep the PSU setpoint) if F1 opens.\n78M05: 14 V in, about 60 mA load -> about 0.55 W. Give the TO-252 tab copper.\n+5V: isolated DC/DC (PS1) and the 3.3 V LDO.\n+3V3: MCU, 2.5 V reference, isolator logic side, I2C pull-ups."
 		(exclude_from_sim no)
 		(at 16.51 67.31 0)
 		(size 146.05 30.48)
@@ -15514,7 +15514,6 @@
 		(stroke
 			(width -0.0001)
 			(type solid)
-			(color 26 77 191 0)
 		)
 		(fill
 			(type none)
@@ -15525,7 +15524,7 @@
 			)
 			(justify left top)
 		)
-		(uuid "b9362ae6-0397-41ea-aae3-8f5895080507")
+		(uuid "e99b004f-1c27-4165-8be3-030e6d13907f")
 	)
 	(junction
 		(at 226.06 175.26)
@@ -27224,7 +27223,7 @@
 		(dnp no)
 		(uuid "ac8942de-56ca-4834-8fbb-b981d903e8af")
 		(property "Reference" "J1"
-			(at 19.304 36.83 0)
+			(at 20.828 36.83 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -27235,7 +27234,7 @@
 			)
 		)
 		(property "Value" "0455580003"
-			(at 19.304 38.862 0)
+			(at 20.828 38.862 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
