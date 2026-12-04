@@ -15364,7 +15364,7 @@
 		)
 		(uuid "fd34a882-e308-41a4-be62-03bb5428e314")
 	)
-	(text_box "1. RANGE: the measured 0.5 mA means the stock 1 k pot only spans about 12.1-12.6 V. Reaching 14 V takes 3.8 k, which runs the APW3 above what its own pot allowed. The reference project does the same, and the APW3 output capacitors are 16 V parts. Lower R25 to lower the ceiling: VOUT max = 12.08 V + 0.5 mV x R25.\n2. The 0.5 mA figure comes from an in-circuit resistance reading. Confirm it on the first unit by stepping the code and reading VSENSE_PSU before trusting the voltages on this sheet.\n3. START-UP: K1 holds the PSU at about 12.1 V until firmware raises POT_EN. Use the MCU watchdog so a firmware hang resets the MCU and drops POT_EN. K1 switches in 2 ms or less.\n4. 12 V output current is still TBD. R21, L1, Q1/Q2, F1 and the capacitors are sized for 15 A continuous.\n5. J2 is the Molex Mini-Fit Jr 2x3 header copied from bitcrane-v3.1 J1, same pinout: pins 1-3 = +12 V, pins 4-6 = GND. No footprints chosen yet for J1, J3-J5, F1, L1, C9, C25, PS1.\n6. Part choices to confirm: U6 ISO7741 (any 3-forward-channel isolator with default-high outputs works), Q1/Q2, L1.\n7. I2C address, register map and the regulation loop are firmware and are not defined here.\n8. No ESD protection on the J3 host connector yet (100 R series resistors only)."
+	(text_box "1. RANGE: the measured 0.5 mA means the stock 1 k pot only spans about 12.1-12.6 V. Reaching 14 V takes 3.8 k, which runs the APW3 above what its own pot allowed. The reference project does the same, and the APW3 output capacitors are 16 V parts. Lower R25 to lower the ceiling: VOUT max = 12.08 V + 0.5 mV x R25.\n2. The 0.5 mA figure comes from an in-circuit resistance reading. Confirm it on the first unit by stepping the code and reading VSENSE_PSU before trusting the voltages on this sheet.\n3. START-UP: K1 holds the PSU at about 12.1 V until firmware raises POT_EN. Use the MCU watchdog so a firmware hang resets the MCU and drops POT_EN. K1 switches in 2 ms or less.\n4. 12 V output current is still TBD. R21, L1, Q1/Q2, F1 and the capacitors are sized for 15 A continuous.\n5. J2 is the Molex Mini-Fit Jr 2x3 header copied from bitcrane-v3.1 J1, same pinout: pins 1-3 = +12 V, pins 4-6 = GND. No footprints chosen yet for J1, J4, J5, F1, L1, C9, C25, PS1.\n6. J3 assumes the host plug is a JST PH (PHR-4): 1 SDA, 2 SCL, 3 EN, 4 GND. Pin 1 is on the left when looking at the plug's window side with the wires pointing up. Top-entry header assumed; S4B-PH-K-S is the side-entry equivalent. No ESD protection yet (100 R series resistors only).\n7. Part choices to confirm: U6 ISO7741 (any 3-forward-channel isolator with default-high outputs works), Q1/Q2, L1.\n8. I2C address, register map, the meaning of HOST_EN and the regulation loop are firmware and are not defined here."
 		(exclude_from_sim no)
 		(at 15.24 238.76 0)
 		(size 251.46 22.86)
@@ -15382,7 +15382,27 @@
 			)
 			(justify left top)
 		)
-		(uuid "1a4f7a0d-2e56-4657-8686-b1da5c89de37")
+		(uuid "50f20a42-03f1-41e4-bebd-7f99e2a623a4")
+	)
+	(text_box "PA0 = PSU output, 47k/10k (5.7:1, 18.8 V full scale)\nPA1 = 2.500 V reference (internal VREFINT is only +/-3 %)\nPA2 = 12 V aux output, same divider\nPA4/PA5/PA7 = SPI1 to the digipot through U6\nPA6 = POT_EN: high opens K1, digipot then sets VOUT\nPC16/PC17 = I2C1 SDA/SCL, AFIO remap 4, 3.3 V target\nPC18/PC19 = SWDIO/SWCLK (WCH-LinkE), PB3 = UART TX\nPB0 = BUCK_EN (open-drain low = 12 V off), PA3 = BUCK_PG\nPB11 = HOST_EN from the host cable, polarity to confirm\nSourcing: no I2C on lots with 0 as 5th-last lot digit."
+		(exclude_from_sim no)
+		(at 336.55 76.2 0)
+		(size 67.31 21.59)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width -0.0001)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "7392e630-0cd9-40c1-82a7-903210eb06b5")
 	)
 	(text_box "VOUT fixed 12 V: FB to VDDA through 49.9k selects the internal 12 V divider (1 %). fsw = 400 kHz (RT 54.9k).\nDropout: duty extends to about 99 %, so +12V follows VPSU minus I x R once VPSU is below about 12.4 V.\nCurrent limit: 60 mV / 2.5 mR = 24 A typ (19.6 A min), hiccup on sustained overload.\nEN: on above 10.1 V, off below 9.1 V (R14/R15 and the 10 uA hysteresis). MCU pulls BUCK_EN low to disable.\nPFM/SYNC = VDDA: diode emulation, no reverse current into VPSU. CNFG 29.4k: single phase, no spread spectrum.\nVCCX = GND: VOUT is above 5 V and cannot be used as the bias supply.\nC10-C13: 10 uF 25 V X7R 1210.  C21-C24: 22 uF 25 V X7R 1210.  C9, C25: 220 uF 25 V polymer.\nL1: 2.2 uH, Isat >= 30 A, DCR <= 3 mR.  Q1/Q2: 30 V logic-level FETs, <= 3 mR at 4.5 V.  R21: 2 W, Kelvin sensed.\nR17/C17/C18 are starting values: confirm with TI's LM5148 calculator and on the bench."
 		(exclude_from_sim no)
@@ -15444,26 +15464,6 @@
 			(justify left top)
 		)
 		(uuid "b9362ae6-0397-41ea-aae3-8f5895080507")
-	)
-	(text_box "PA0 = PSU output, 47k/10k (5.7:1, 18.8 V full scale)\nPA1 = 2.500 V reference (internal VREFINT is only +/-3 %)\nPA2 = 12 V aux output, same divider\nPA4/PA5/PA7 = SPI1 to the digipot through U6\nPA6 = POT_EN: high opens K1, digipot then sets VOUT\nPC16/PC17 = I2C1 SCL/SDA, AFIO remap 2, 3.3 V target\nPC18/PC19 = SWDIO/SWCLK (WCH-LinkE), PB3 = UART TX\nPB0 = BUCK_EN: open-drain low disables the 12 V rail\nPA3 = BUCK_PG, high when 12 V is in regulation\nJ3.1 = 3V3 out for reference only, do not back-feed\nSourcing: no I2C on lots with 0 as 5th-last lot digit."
-		(exclude_from_sim no)
-		(at 336.55 73.66 0)
-		(size 67.31 24.13)
-		(margins 0.9525 0.9525 0.9525 0.9525)
-		(stroke
-			(width -0.0001)
-			(type solid)
-		)
-		(fill
-			(type none)
-		)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left top)
-		)
-		(uuid "d3aa35d3-e9e0-4f47-a1ba-6cf4c2c2278e")
 	)
 	(junction
 		(at 226.06 175.26)
@@ -17427,6 +17427,7 @@
 		(stroke
 			(width 0)
 			(type default)
+			(color 26 77 217 1)
 		)
 		(uuid "9c70acd9-0a92-4ed2-85d7-450a21616e3c")
 	)
@@ -18219,6 +18220,7 @@
 		(stroke
 			(width 0)
 			(type default)
+			(color 26 77 217 1)
 		)
 		(uuid "e0dfce7a-58ed-4e39-9da5-972723c8cd11")
 	)
@@ -18371,6 +18373,7 @@
 		(stroke
 			(width 0)
 			(type default)
+			(color 26 77 217 1)
 		)
 		(uuid "f726b574-3a2f-425f-8511-b51d6aee0cc1")
 	)
@@ -18628,12 +18631,12 @@
 		(uuid "9504b47e-5c6f-4583-bce1-7bf554bfdf14")
 	)
 	(label "HOST_EN"
-		(at 261.62 68.58 180)
+		(at 261.62 68.58 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "964cd161-c4f2-4c9d-9492-b0d55dd8f677")
 	)
@@ -18668,12 +18671,12 @@
 		(uuid "bf554c43-ecbf-4795-8dfa-ee7652327ed3")
 	)
 	(label "HOST_EN"
-		(at 358.14 66.04 180)
+		(at 350.52 66.04 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "c73b9b49-3df7-4459-8258-5d458f0e02d8")
 	)
@@ -23171,25 +23174,23 @@
 		(dnp no)
 		(uuid "63ba26ab-423f-4e28-af94-cc662b014ae4")
 		(property "Reference" "R28"
-			(at 361.442 65.532 0)
+			(at 358.902 68.072 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Value" "100R"
-			(at 361.442 67.056 0)
+			(at 358.902 70.104 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
