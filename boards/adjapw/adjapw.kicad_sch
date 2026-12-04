@@ -15292,6 +15292,18 @@
 		)
 		(uuid "102521a4-a6e4-4950-97e9-04caef5b7c6b")
 	)
+	(text "I2C HOST"
+		(exclude_from_sim no)
+		(at 370.84 55.626 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+				(bold yes)
+			)
+			(justify bottom)
+		)
+		(uuid "1e986a1a-f712-49df-a24b-91590327d241")
+	)
 	(text "ISOLATED DIGITAL POT (REPLACES APW3 1 k TRIM POT)"
 		(exclude_from_sim no)
 		(at 274.32 110.49 0)
@@ -16210,6 +16222,16 @@
 	)
 	(wire
 		(pts
+			(xy 365.76 68.58) (xy 363.22 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "13adc944-681b-45c4-8200-0cc0d878a29c")
+	)
+	(wire
+		(pts
 			(xy 111.76 210.82) (xy 111.76 213.36)
 		)
 		(stroke
@@ -16432,6 +16454,16 @@
 			(type default)
 		)
 		(uuid "31a45dfa-3e43-476a-a813-f746e5740e6a")
+	)
+	(wire
+		(pts
+			(xy 363.22 68.58) (xy 363.22 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "31a70654-f2c4-4e38-a14a-f8bab7a75574")
 	)
 	(wire
 		(pts
@@ -17390,6 +17422,16 @@
 	)
 	(wire
 		(pts
+			(xy 358.14 66.04) (xy 350.52 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9c70acd9-0a92-4ed2-85d7-450a21616e3c")
+	)
+	(wire
+		(pts
 			(xy 52.07 45.72) (xy 68.58 45.72)
 		)
 		(stroke
@@ -18172,6 +18214,16 @@
 	)
 	(wire
 		(pts
+			(xy 363.22 66.04) (xy 365.76 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e0dfce7a-58ed-4e39-9da5-972723c8cd11")
+	)
+	(wire
+		(pts
 			(xy 386.08 208.28) (xy 396.24 208.28)
 		)
 		(stroke
@@ -18314,6 +18366,16 @@
 	)
 	(wire
 		(pts
+			(xy 269.24 68.58) (xy 261.62 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f726b574-3a2f-425f-8511-b51d6aee0cc1")
+	)
+	(wire
+		(pts
 			(xy 294.64 63.5) (xy 342.9 63.5)
 		)
 		(stroke
@@ -18414,6 +18476,16 @@
 			(type default)
 		)
 		(uuid "fe776ec0-762a-40b0-a675-5a02b35d07ed")
+	)
+	(label "I2C_SDA"
+		(at 309.88 60.96 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "030067e8-444d-43e3-9c03-7e17dfbb4ab5")
 	)
 	(label "POT_MOSI"
 		(at 289.56 190.5 0)
@@ -18545,6 +18617,26 @@
 		)
 		(uuid "933aa5a2-f6a4-4821-b4e0-98130238107c")
 	)
+	(label "I2C_SCL"
+		(at 309.88 63.5 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "9504b47e-5c6f-4583-bce1-7bf554bfdf14")
+	)
+	(label "HOST_EN"
+		(at 261.62 68.58 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "964cd161-c4f2-4c9d-9492-b0d55dd8f677")
+	)
 	(label "POT_HI"
 		(at 382.27 185.42 180)
 		(effects
@@ -18574,6 +18666,16 @@
 			(justify left bottom)
 		)
 		(uuid "bf554c43-ecbf-4795-8dfa-ee7652327ed3")
+	)
+	(label "HOST_EN"
+		(at 358.14 66.04 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "c73b9b49-3df7-4459-8258-5d458f0e02d8")
 	)
 	(label "BUCK_EN"
 		(at 256.54 60.96 0)
@@ -23059,7 +23161,7 @@
 	(symbol
 		(lib_name "R_Small_US_15")
 		(lib_id "Device:R_Small_US")
-		(at 358.14 66.04 90)
+		(at 360.68 66.04 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -23069,7 +23171,7 @@
 		(dnp no)
 		(uuid "63ba26ab-423f-4e28-af94-cc662b014ae4")
 		(property "Reference" "R28"
-			(at 358.902 65.532 0)
+			(at 361.442 65.532 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -23080,7 +23182,7 @@
 			)
 		)
 		(property "Value" "100R"
-			(at 358.902 67.056 0)
+			(at 361.442 67.056 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -23091,13 +23193,13 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 358.14 66.04 0)
+			(at 360.68 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
 		)
 		(property "Datasheet" ""
-			(at 358.14 66.04 0)
+			(at 360.68 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23108,7 +23210,7 @@
 			)
 		)
 		(property "Description" "Resistor, small US symbol"
-			(at 358.14 66.04 0)
+			(at 360.68 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
