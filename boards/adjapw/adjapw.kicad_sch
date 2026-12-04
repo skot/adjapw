@@ -15262,6 +15262,19 @@
 		)
 	)
 	(rectangle
+		(start 13.97 231.14)
+		(end 267.97 273.05)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 102 102 102 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "28119597-1b1f-404b-9d0f-860e6bb81dac")
+	)
+	(rectangle
 		(start 269.24 104.14)
 		(end 406.4 248.92)
 		(stroke
@@ -15288,19 +15301,6 @@
 			(color 204 77 13 0.04)
 		)
 		(uuid "868a2f17-03de-4cdd-8a87-79fe542e3111")
-	)
-	(rectangle
-		(start 13.97 231.14)
-		(end 267.97 262.89)
-		(stroke
-			(width 0.2)
-			(type solid)
-			(color 102 102 102 1)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "ba57fa07-8803-4c6e-88b5-79d4ff2ec7f4")
 	)
 	(rectangle
 		(start 170.18 16.51)
@@ -15426,6 +15426,26 @@
 		)
 		(uuid "fd34a882-e308-41a4-be62-03bb5428e314")
 	)
+	(text_box "1. RANGE: the measured 0.5 mA means the stock 1 k pot only spans about 12.1-12.6 V. Reaching 14 V takes 3.8 k, which runs the APW3 above what its own pot allowed. The reference project does the same, and the APW3 output capacitors are 16 V parts. Lower R25 to lower the ceiling: VOUT max = 12.08 V + 0.5 mV x R25.\n2. The 0.5 mA figure comes from an in-circuit resistance reading. Confirm it on the first unit by stepping the code and reading VSENSE_PSU before trusting the voltages on this sheet.\n3. START-UP: K1 holds the PSU at about 12.1 V until firmware raises POT_EN. Use the MCU watchdog so a firmware hang resets the MCU and drops POT_EN. K1 switches in 2 ms or less.\n4. 12 V output current is still TBD. R21, L1, Q1/Q2, F1 and the capacitors are sized for 15 A continuous.\n5. J1 and J2 are both the Molex Mini-Fit Jr 2x3 header copied from bitcrane-v3.1 J1: pins 1-3 = +, pins 4-6 = GND. They are identical parts, so the PSU input and 12 V output cables can be swapped by mistake. Label them, or change J1.\n6. Every part has an LCSC number and a footprint. Three footprints were drawn for this project and need checking against the real parts before boards are ordered: J3 (HY-4A), F1 (Littelfuse 456), L1 (Coilank APS1010). PS1 uses the stock Murata CRE1 SIP-4 footprint, which has 0.7 mm holes: check them against the B0505S pins.\n7. J3 is an HY-4A header (HY2.0 series, 2 mm pitch, locking, vertical; LCSC C2829594) for the host cable: 1 SDA, 2 SCL, 3 EN, 4 GND. Its drawing does not mark pin 1. Intended orientation: with the header's locking wall facing you and the pins down, SDA is on the right. Check the footprint against a real cable. No ESD protection yet (100 R series resistors only).\n8. Low-stock parts at JLC when chosen: L1 (333), K1 (139), U7 (139). J5 (JST XH, pot wires) and J4 (pin header) are my picks and easy to change.\n9. I2C address, register map, the meaning of HOST_EN and the regulation loop are firmware and are not defined here."
+		(exclude_from_sim no)
+		(at 15.24 238.76 0)
+		(size 251.46 33.02)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width -0.0001)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "4b26d38b-db6e-413c-956e-68040da78d51")
+	)
 	(text_box "PA0 = PSU output, 47k/10k (5.7:1, 18.8 V full scale)\nPA1 = 2.500 V reference (internal VREFINT is only +/-3 %)\nPA2 = 12 V aux output, same divider\nPA4/PA5/PA7 = SPI1 to the digipot through U6\nPA6 = POT_EN: high opens K1, digipot then sets VOUT\nPC16/PC17 = I2C1 SDA/SCL, AFIO remap 4, 3.3 V target\nPC18/PC19 = SWDIO/SWCLK (WCH-LinkE), PB3 = UART TX\nPB0 = BUCK_EN (open-drain low = 12 V off), PA3 = BUCK_PG\nPB11 = HOST_EN from the host cable, polarity to confirm\nSourcing: no I2C on lots with 0 as 5th-last lot digit."
 		(exclude_from_sim no)
 		(at 336.55 76.2 0)
@@ -15465,26 +15485,6 @@
 			(justify left top)
 		)
 		(uuid "770b3d0d-9c9a-47db-9054-68d9cec3e566")
-	)
-	(text_box "1. RANGE: the measured 0.5 mA means the stock 1 k pot only spans about 12.1-12.6 V. Reaching 14 V takes 3.8 k, which runs the APW3 above what its own pot allowed. The reference project does the same, and the APW3 output capacitors are 16 V parts. Lower R25 to lower the ceiling: VOUT max = 12.08 V + 0.5 mV x R25.\n2. The 0.5 mA figure comes from an in-circuit resistance reading. Confirm it on the first unit by stepping the code and reading VSENSE_PSU before trusting the voltages on this sheet.\n3. START-UP: K1 holds the PSU at about 12.1 V until firmware raises POT_EN. Use the MCU watchdog so a firmware hang resets the MCU and drops POT_EN. K1 switches in 2 ms or less.\n4. 12 V output current is still TBD. R21, L1, Q1/Q2, F1 and the capacitors are sized for 15 A continuous.\n5. J2 is the Molex Mini-Fit Jr 2x3 header copied from bitcrane-v3.1 J1, same pinout: pins 1-3 = +12 V, pins 4-6 = GND. No footprints chosen yet for J1, J3, J4, J5, F1, L1, C9, C25, PS1.\n6. J3 is an HY-4A header (HY2.0 series, 2 mm pitch, locking, vertical; LCSC C2829594) for the host cable: 1 SDA, 2 SCL, 3 EN, 4 GND. Its drawing does not mark pin 1. Intended orientation: with the header's locking wall facing you and the pins down, SDA is on the right. Check the footprint against a real cable before ordering boards. No ESD protection yet (100 R series resistors only).\n7. Part choices to confirm: U6 ISO7741 (any 3-forward-channel isolator with default-high outputs works), Q1/Q2, L1.\n8. I2C address, register map, the meaning of HOST_EN and the regulation loop are firmware and are not defined here."
-		(exclude_from_sim no)
-		(at 15.24 238.76 0)
-		(size 251.46 22.86)
-		(margins 0.9525 0.9525 0.9525 0.9525)
-		(stroke
-			(width -0.0001)
-			(type solid)
-		)
-		(fill
-			(type none)
-		)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left top)
-		)
-		(uuid "9d679956-dc99-417f-857b-de945a35c4f1")
 	)
 	(text_box "Measured on an APW3: pot pads 1+2 joined at the output rail (12.21 V), pad 3 at 12.08 V, 260 R in circuit -> 0.5 mA.\nThe pot is the top of the feedback divider: VOUT = 12.08 V + 0.5 mV per ohm. The stock 1 k pot only reaches 12.6 V.\nJ5.1 (POT_HI) goes to pads 1+2, J5.2 (POT_LO) to pad 3. The pads sit at 12-14 V, so the isolation is required.\nK1 is normally closed: with the board unpowered, the MCU in reset or POT_EN low it shorts the pot (<= 30 R),\nso the PSU starts up and falls back at about 12.1 V. Firmware sets U7 to code 0, then drives POT_EN high to open K1.\nU7 (20 k, 1024 steps) || R25: R = 4.7 k || (code x 19.5 R + 50 R) = 50 R to 3.8 k: 12.1 V to 14.0 V, steps <= 10 mV.\nR25 is the ceiling with K1 open: at any code or with U7 failed, R <= 4.7 k and VOUT <= about 14.4 V.\nU7 wakes at midscale, harmless while K1 is closed. SPI: 16-bit frames, falling-edge SCLK, set control bit C1 first.\nR23/R24 hold POT_LO at 1/4 of +5V_ISO; POT_HI sits up to 2.4 V above it. Digipot current <= 0.5 mA (limit 3 mA).\nR22 + D2 clamp the DC/DC output inside U7's 5.5 V limit. R26: SDO pull-up required by the datasheet.\nU6 EN1/EN2 float high, IND tied to GND_ISO. J5 wires short and twisted. No copper under the PS1/U6/K1 gaps."
 		(exclude_from_sim no)
@@ -17983,6 +17983,7 @@
 		(stroke
 			(width 0)
 			(type default)
+			(color 204 26 26 1)
 		)
 		(uuid "c695b92b-36dc-44e7-a2cd-8c2b54994b49")
 	)
