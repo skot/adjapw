@@ -15368,7 +15368,7 @@
 	)
 	(text "PSU IN"
 		(exclude_from_sim no)
-		(at 20.828 42.672 0)
+		(at 24.13 42.672 0)
 		(effects
 			(font
 				(size 1.5 1.5)
@@ -15376,7 +15376,7 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "4393685b-3c93-4aaa-9a40-a81b6d9e70c9")
+		(uuid "8dbb9905-d464-4330-bbfa-0ad17b15858c")
 	)
 	(text "NOTES / OPEN ITEMS"
 		(exclude_from_sim no)
@@ -27223,7 +27223,7 @@
 		(dnp no)
 		(uuid "ac8942de-56ca-4834-8fbb-b981d903e8af")
 		(property "Reference" "J1"
-			(at 20.828 36.83 0)
+			(at 24.13 36.83 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -27234,7 +27234,7 @@
 			)
 		)
 		(property "Value" "0455580003"
-			(at 20.828 38.862 0)
+			(at 24.13 38.862 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
