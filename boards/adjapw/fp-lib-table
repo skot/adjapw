@@ -12,4 +12,5 @@
   (lib (name "Converter_DCDC") (type "KiCad") (uri "${KICAD10_FOOTPRINT_DIR}/Converter_DCDC.pretty") (options "") (descr ""))
   (lib (name "Connector_PinHeader_2.54mm") (type "KiCad") (uri "${KICAD10_FOOTPRINT_DIR}/Connector_PinHeader_2.54mm.pretty") (options "") (descr ""))
   (lib (name "Connector_JST") (type "KiCad") (uri "${KICAD10_FOOTPRINT_DIR}/Connector_JST.pretty") (options "") (descr ""))
+  (lib (name "adjapw") (type "KiCad") (uri "${KIPRJMOD}/adjapw.pretty") (options "") (descr "adjapw project footprints"))
 )
