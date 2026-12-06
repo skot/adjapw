@@ -17341,6 +17341,7 @@
 		(stroke
 			(width 0)
 			(type default)
+			(color 230 115 0 1)
 		)
 		(uuid "16001069-6478-4d84-b896-eaae2ac40052")
 	)
@@ -17371,6 +17372,7 @@
 		(stroke
 			(width 0)
 			(type default)
+			(color 230 115 0 1)
 		)
 		(uuid "17a7b5ec-febd-4288-adca-19740d1c1e99")
 	)
@@ -17463,6 +17465,7 @@
 		(stroke
 			(width 0)
 			(type default)
+			(color 230 115 0 1)
 		)
 		(uuid "236bfa82-2331-47c0-b91b-f62bb2ed6143")
 	)
@@ -19456,6 +19459,7 @@
 		(stroke
 			(width 0)
 			(type default)
+			(color 230 115 0 1)
 		)
 		(uuid "ecd2c8ad-f6f7-482e-aff6-c526ecf850bc")
 	)
@@ -19671,6 +19675,7 @@
 		(stroke
 			(width 0)
 			(type default)
+			(color 230 115 0 1)
 		)
 		(uuid "feea1ea6-1dfe-48ba-9fdc-1456a1ed589c")
 	)
@@ -19715,7 +19720,7 @@
 		(uuid "2c6de945-9c84-43ad-a533-1131a2d0d49f")
 	)
 	(label "POT_HI"
-		(at 375.285 185.42 180)
+		(at 392.43 185.42 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -19805,7 +19810,7 @@
 		(uuid "8b1f28ef-3163-42c4-9417-b8e2a791e9ef")
 	)
 	(label "POT_LO"
-		(at 375.285 190.5 180)
+		(at 391.16 190.5 180)
 		(effects
 			(font
 				(size 1.27 1.27)
