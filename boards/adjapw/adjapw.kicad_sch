@@ -19715,7 +19715,7 @@
 		(uuid "2c6de945-9c84-43ad-a533-1131a2d0d49f")
 	)
 	(label "POT_HI"
-		(at 374.65 185.42 180)
+		(at 375.285 185.42 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -19805,7 +19805,7 @@
 		(uuid "8b1f28ef-3163-42c4-9417-b8e2a791e9ef")
 	)
 	(label "POT_LO"
-		(at 374.65 190.5 180)
+		(at 375.285 190.5 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20291,23 +20291,25 @@
 		(dnp no)
 		(uuid "06446515-22b1-4ed6-9f89-88dc4d2d2b14")
 		(property "Reference" "D3"
-			(at 388.62 111.76 0)
+			(at 391.16 113.284 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Value" "1N4148W"
-			(at 388.62 116.84 0)
+			(at 391.16 115.57 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SOD-123"
@@ -23928,25 +23930,23 @@
 		(dnp no)
 		(uuid "4a34fb5e-2dc5-45d8-a6f3-018b5ec82df0")
 		(property "Reference" "R27"
-			(at 376.682 123.952 0)
+			(at 375.92 120.65 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Value" "1k"
-			(at 376.682 125.476 0)
+			(at 375.92 122.555 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
@@ -31996,25 +31996,25 @@
 		(dnp no)
 		(uuid "dba26980-8a0c-4cb3-8daf-97d0538e82b4")
 		(property "Reference" "K1"
-			(at 400.05 161.29 0)
+			(at 374.65 158.75 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(property "Value" "G6K-2F-Y"
-			(at 400.05 163.83 0)
+			(at 374.65 160.782 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(property "Footprint" "Relay_SMD:Relay_DPDT_Omron_G6K-2F-Y"
