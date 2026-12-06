@@ -3939,14 +3939,14 @@
 		(layer "F.Cu")
 		(uuid "42ecdeb9-7606-49f0-bd46-9b3c2d62a5cf")
 		(transform
-			(translate 155.2 122.6)
+			(translate 154.9 122.6)
 			(rotate 0)
 			(scale 1 1)
 		)
 		(descr "SMD capacitor, aluminum electrolytic, Nichicon, 6.3x7.7mm")
 		(tags "capacitor electrolytic")
 		(property "Reference" "C25"
-			(at -108.975 -115.225 0)
+			(at -108.675 -115.225 0)
 			(layer "F.SilkS")
 			(uuid "6b0188ee-d0f3-4a65-a730-bf7ab94c5efd")
 			(effects
@@ -3957,7 +3957,7 @@
 			)
 		)
 		(property "Value" "220uF"
-			(at -108.975 -106.525 0)
+			(at -108.675 -106.525 0)
 			(layer "F.Fab")
 			(uuid "502d29e2-82ae-483d-ab91-0a47bdeb84d5")
 			(effects
@@ -3968,7 +3968,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at -108.975 -110.875 0)
+			(at -108.675 -110.875 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "76eda581-f735-4abc-9839-01bd88d7dee4")
@@ -3979,7 +3979,7 @@
 			)
 		)
 		(property "Description" "Polarized capacitor, small US symbol"
-			(at -108.975 -110.875 0)
+			(at -108.675 -110.875 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "d9bb0ae8-4aa3-4262-bd14-52272ecc4ee3")
@@ -3993,7 +3993,7 @@
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "503bd8a7-4f10-4ae2-850c-74fa92fa9e3e")
+			(uuid "dc7ef4e6-8f2a-414a-a5c6-b602021efe13")
 			(effects
 				(font
 					(size 1 1)
@@ -4006,7 +4006,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "d2d6515e-a5d1-4423-acfd-4fbb57f6c5f7")
+			(uuid "83f2ac33-3b58-4f5e-9c37-fec854ee6f4c")
 			(effects
 				(font
 					(size 1 1)
@@ -4019,7 +4019,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "f3f29184-0e67-49f8-9dec-5ec4346f2485")
+			(uuid "9d6dbe8c-413c-4f24-8e36-7d50af7eb59a")
 			(effects
 				(font
 					(size 1 1)
@@ -4032,7 +4032,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "ca0822e5-1beb-4e77-a9d0-9f0cfa948791")
+			(uuid "9e15c0b2-e2ce-4f15-8180-cffdca1fe837")
 			(effects
 				(font
 					(size 1 1)
@@ -4045,7 +4045,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "d73021a3-cc09-4846-9d83-964dd4253f92")
+			(uuid "0dd8ee30-1ac8-4ceb-987c-6104cb6f20be")
 			(effects
 				(font
 					(size 1 1)
@@ -14433,14 +14433,14 @@
 		(layer "B.Cu")
 		(uuid "035fc8bd-eac0-4f48-8038-78aeed73413e")
 		(transform
-			(translate 115.9 115.9)
+			(translate 124.6 115.3)
 			(rotate 0)
 			(scale 1 1)
 		)
 		(descr "Capacitor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C1"
-			(at -100.035 -59.675 180)
+			(at -108.735 -59.075 180)
 			(layer "B.SilkS")
 			(uuid "51e92aec-e2de-4f27-b2d2-415f969b109e")
 			(effects
@@ -14452,7 +14452,7 @@
 			)
 		)
 		(property "Value" "10uF"
-			(at -100.035 -63.375 180)
+			(at -108.735 -62.775 180)
 			(layer "B.Fab")
 			(uuid "7d0a116f-d8da-42ce-b90b-eb3f118156f1")
 			(effects
@@ -14464,7 +14464,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at -100.035 -61.525 180)
+			(at -108.735 -60.925 180)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "5bbfa8b7-7ce6-438d-9f21-465bfe50ba16")
@@ -14476,7 +14476,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at -100.035 -61.525 180)
+			(at -108.735 -60.925 180)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "513db9b0-6703-48c6-a7c7-2eff65668924")
@@ -14491,7 +14491,7 @@
 			(at 0 0 180)
 			(layer "B.SilkS")
 			(hide yes)
-			(uuid "a20a06a7-37fd-4b95-8503-f9498dc0aa28")
+			(uuid "816df531-b5e3-49a6-9377-897a62a328c7")
 			(effects
 				(font
 					(size 1 1)
@@ -14505,7 +14505,7 @@
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "1587b974-c166-43bd-9139-ecd210cb90eb")
+			(uuid "639a7407-9062-489e-8534-0db60a70747d")
 			(effects
 				(font
 					(size 1 1)
@@ -14519,7 +14519,7 @@
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "395d7aba-28ff-4aa9-93cf-fd3fa632e440")
+			(uuid "de24f9a6-c03f-4c55-9043-c596b9fdf05b")
 			(effects
 				(font
 					(size 1 1)
@@ -14533,7 +14533,7 @@
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "88ad5816-416b-47e4-8a98-1e3670288da7")
+			(uuid "0f004c68-691e-4d9b-9008-1dbe029ed32b")
 			(effects
 				(font
 					(size 1 1)
@@ -14547,7 +14547,7 @@
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "c9211ddd-da95-43fe-a4e4-f0f1cee26048")
+			(uuid "1826c2c3-803b-43d6-82fb-4b58d10feed7")
 			(effects
 				(font
 					(size 1 1)
@@ -19100,14 +19100,14 @@
 		(layer "B.Cu")
 		(uuid "8c7c3679-ba72-40d0-a331-d1ee8d3ea0c1")
 		(transform
-			(translate 127 107.5)
-			(rotate 90)
+			(translate 118.6 115.2)
+			(rotate 180)
 			(scale 1 1)
 		)
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
 		(tags "capacitor")
 		(property "Reference" "C2"
-			(at 82.395 -79.085 270)
+			(at 70.685 90.095 0)
 			(layer "B.SilkS")
 			(uuid "f8d2527a-bd14-4d29-85a9-dcb7b1bc6e0e")
 			(effects
@@ -19119,7 +19119,7 @@
 			)
 		)
 		(property "Value" "10uF"
-			(at 85.755 -79.085 270)
+			(at 70.685 93.455 0)
 			(layer "B.Fab")
 			(uuid "d54ed777-b5c9-476e-b429-eb950a43c016")
 			(effects
@@ -19131,7 +19131,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 84.075 -79.085 270)
+			(at 70.685 91.775 0)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "c8fd6f06-edf2-4a57-8be5-6ab93100b917")
@@ -19143,7 +19143,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 84.075 -79.085 270)
+			(at 70.685 91.775 0)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "57be910c-8781-4191-8da9-f682bdee3904")
@@ -19155,10 +19155,10 @@
 			)
 		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 270)
+			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
-			(uuid "c122b872-c72a-43d2-9b41-a2c419f0f6d3")
+			(uuid "86372e0a-57de-4398-aaf2-10ced9d14733")
 			(effects
 				(font
 					(size 1 1)
@@ -19168,11 +19168,11 @@
 			)
 		)
 		(property "Rating" "25V X5R"
-			(at 0 0 270)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "78f43d73-ed87-40ba-9630-e1a3d0d93770")
+			(uuid "f526ec71-c456-49cc-8560-ac35ad650886")
 			(effects
 				(font
 					(size 1 1)
@@ -19182,11 +19182,11 @@
 			)
 		)
 		(property "LCSC" "C15850"
-			(at 0 0 270)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "79defe7c-3ba3-4c31-b030-ffbf0790b5a4")
+			(uuid "6c85122c-d32c-4b36-8128-de1582d6729d")
 			(effects
 				(font
 					(size 1 1)
@@ -19196,11 +19196,11 @@
 			)
 		)
 		(property "MPN" "CL21A106KAYNNNE"
-			(at 0 0 270)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "13226896-2943-4138-9827-31d95cb3ba8d")
+			(uuid "c31f5f40-7bb6-4b87-80d6-23e7ca478f4f")
 			(effects
 				(font
 					(size 1 1)
@@ -19210,11 +19210,11 @@
 			)
 		)
 		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 0 0 270)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "89bcfc3b-7967-44ce-b3c4-acbedcf4a7e6")
+			(uuid "6155f494-e543-4adb-a284-b8838ae853f7")
 			(effects
 				(font
 					(size 1 1)
@@ -19278,7 +19278,7 @@
 			(uuid "496b4d00-3162-4b0e-a60a-c80024d5e7c1")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 270)
+			(at 0 0 0)
 			(layer "B.Fab")
 			(uuid "1db66c7e-ab3c-41a0-b5fc-954ccfda589c")
 			(effects
@@ -19290,7 +19290,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.95 0 90)
+			(at -0.95 0 180)
 			(size 1 1.45)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
@@ -19299,7 +19299,7 @@
 			(uuid "e98dfb35-3836-46dc-857a-314a235bb8e4")
 		)
 		(pad "2" smd roundrect
-			(at 0.95 0 90)
+			(at 0.95 0 180)
 			(size 1 1.45)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
