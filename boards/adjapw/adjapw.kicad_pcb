@@ -15287,14 +15287,14 @@
 		(layer "B.Cu")
 		(uuid "1e5ab116-3976-4eea-b931-de38ee6b9f68")
 		(transform
-			(translate 109.9 123.35)
+			(translate 109.7 123.35)
 			(rotate 90)
 			(scale 1 1)
 		)
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
 		(tags "capacitor")
 		(property "Reference" "C27"
-			(at 92.225 -61.985 270)
+			(at 92.225 -61.785 270)
 			(layer "B.SilkS")
 			(uuid "42ee7abd-63fe-49d9-a4ce-c6f8f058745a")
 			(effects
@@ -15306,7 +15306,7 @@
 			)
 		)
 		(property "Value" "4.7uF"
-			(at 95.585 -61.985 270)
+			(at 95.585 -61.785 270)
 			(layer "B.Fab")
 			(uuid "39fe52c1-5687-42db-b650-4c4045ae01ab")
 			(effects
@@ -15318,7 +15318,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 93.905 -61.985 270)
+			(at 93.905 -61.785 270)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "52eeb94b-15d7-421a-bd85-a92932bb1c17")
@@ -15330,7 +15330,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 93.905 -61.985 270)
+			(at 93.905 -61.785 270)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "95cf70a9-600b-4cb8-95ca-e547342c1b65")
@@ -15345,7 +15345,7 @@
 			(at 0 0 270)
 			(layer "B.SilkS")
 			(hide yes)
-			(uuid "660fa84f-a01c-4062-bc90-1a83af90649f")
+			(uuid "1aaa24e5-624e-4f54-9582-d2986c9842e2")
 			(effects
 				(font
 					(size 1 1)
@@ -15359,7 +15359,7 @@
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "765e9377-f24d-4dc1-a8f9-6851f9c6ef95")
+			(uuid "088da4ca-d847-4394-b0ac-a108373df777")
 			(effects
 				(font
 					(size 1 1)
@@ -15373,7 +15373,7 @@
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "ad8c53a2-d3c1-47b7-9d55-6e9e0d264428")
+			(uuid "324a79c8-a23b-46fe-a2e8-409072f1e4ae")
 			(effects
 				(font
 					(size 1 1)
@@ -15387,7 +15387,7 @@
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "de728967-e677-4a8c-b2b6-ca7c8b771a12")
+			(uuid "1696ba4f-f8f0-4a3b-954e-68126ed74ba5")
 			(effects
 				(font
 					(size 1 1)
@@ -15401,7 +15401,7 @@
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "0b0d6db7-a643-4342-9f6a-a894b5031293")
+			(uuid "5858b27f-db4e-4c53-a948-05243c7aa7c7")
 			(effects
 				(font
 					(size 1 1)
