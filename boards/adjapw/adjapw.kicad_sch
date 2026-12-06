@@ -16399,7 +16399,7 @@
 		)
 		(uuid "fd34a882-e308-41a4-be62-03bb5428e314")
 	)
-	(text_box "1. RANGE: the measured 0.5 mA means the stock 1 k pot only spans about 12.1-12.6 V. Reaching 14 V takes 3.8 k, which runs the APW3 above what its own pot allowed. The reference project does the same, and the APW3 output capacitors are 16 V parts. Lower R25 to lower the ceiling: VOUT max = 12.08 V + 0.5 mV x R25.\n2. The 0.5 mA figure comes from an in-circuit resistance reading. Confirm it on the first unit by stepping the code and reading VSENSE_PSU before trusting the voltages on this sheet.\n3. START-UP: K1 holds the PSU at about 12.1 V until firmware raises POT_EN. Use the MCU watchdog so a firmware hang resets the MCU and drops POT_EN. K1 switches in 2 ms or less.\n4. 12 V output current is still TBD. R21, L1, Q1/Q2, F1 and the capacitors are sized for 15 A continuous.\n5. J1 and J2 are both the Molex Mini-Fit Jr 2x3 header copied from bitcrane-v3.1 J1: pins 1-3 = +, pins 4-6 = GND. They are identical parts, so the PSU input and 12 V output cables can be swapped by mistake. Label them, or change J1.\n6. Every fitted part has an LCSC number and a footprint. Three footprints were drawn for this project and need checking against the real parts before boards are ordered: J3 (HY-4A), F1 (Littelfuse 456), L1 (Coilank APS1010). PS1 uses the stock Murata CRE1 SIP-4 footprint, which has 0.7 mm holes: check them against the B0505S pins.\n7. J3 is an HY-4A header (HY2.0 series, 2 mm pitch, locking, vertical; LCSC C2829594) for the host cable: 1 SDA, 2 SCL, 3 EN, 4 GND. Its drawing does not mark pin 1. Intended orientation: with the header's locking wall facing you and the pins down, SDA is on the right. Pin 1 orientation to be confirmed during PCB layout. No ESD protection yet (100 R series resistors only).\n8. J5 is two plated holes at 2.54 mm pitch for the pot wires, no part fitted. Low-stock parts at JLC when chosen: L1 (333), K1 (139), U7 (139).\n9. I2C address, register map, the meaning of HOST_EN and the regulation loop are firmware and are not defined here."
+	(text_box "1. RANGE: the measured 0.5 mA means the stock 1 k pot only spans about 12.1-12.6 V. Reaching 14 V takes 3.8 k, which runs the APW3 above what its own pot allowed. The reference project does the same, and the APW3 output capacitors are 16 V parts. Lower R25 to lower the ceiling: VOUT max = 12.08 V + 0.5 mV x R25.\n2. The 0.5 mA figure comes from an in-circuit resistance reading. Confirm it on the first unit by stepping the code and reading VSENSE_PSU before trusting the voltages on this sheet.\n3. START-UP: K1 (Omron G6K-2F-Y) holds the PSU at about 12.1 V until firmware raises POT_EN. Use the MCU watchdog so a firmware hang resets the MCU and drops POT_EN. K1 is the 4.5 V coil version (LCSC C397193), run from +5V (111 %, limit 150 %) for pull-in margin when hot; it is rated to 70 C ambient, so keep it away from L1, Q1/Q2 and R21.\n4. 12 V output current is still TBD. R21, L1, Q1/Q2, F1 and the capacitors are sized for 15 A continuous.\n5. J1 and J2 are both the Molex Mini-Fit Jr 2x3 header copied from bitcrane-v3.1 J1: pins 1-3 = +, pins 4-6 = GND. They are identical parts, so the PSU input and 12 V output cables can be swapped by mistake. Label them, or change J1.\n6. Every fitted part has an LCSC number and a footprint. Three footprints were drawn for this project and need checking against the real parts before boards are ordered: J3 (HY-4A), F1 (Littelfuse 456), L1 (Coilank APS1770). PS1 uses the stock Murata CRE1 SIP-4 footprint, which has 0.7 mm holes: check them against the B0505S pins.\n7. J3 is an HY-4A header (HY2.0 series, 2 mm pitch, locking, vertical; LCSC C2829594) for the host cable: 1 SDA, 2 SCL, 3 EN, 4 GND. Its drawing does not mark pin 1. Intended orientation: with the header's locking wall facing you and the pins down, SDA is on the right. Pin 1 orientation to be confirmed during PCB layout. No ESD protection yet (100 R series resistors only).\n8. J5 is two plated holes at 2.54 mm pitch for the pot wires, no part fitted; keep the wires short and twisted. LAYOUT: no copper under the PS1, U6 and K1 isolation gaps.\n9. FIRST RUN: 5 boards from JLCPCB. JLC stock on 2026-12-05: L1 1354, K1 947, U7 129 (lowest on the BOM, order early).\n10. I2C address, register map, the meaning of HOST_EN and the regulation loop are firmware and are not defined here."
 		(exclude_from_sim no)
 		(at 15.24 238.76 0)
 		(size 251.46 33.02)
@@ -16417,49 +16417,9 @@
 			)
 			(justify left top)
 		)
-		(uuid "5de761c7-cbe4-416f-a516-70966152daf1")
+		(uuid "5e2219f0-a22b-4f7e-be99-56e1de4a5c1a")
 	)
-	(text_box "PA0 = PSU output, 47k/10k (5.7:1, 18.8 V full scale)\nPA1 = 2.500 V reference (internal VREFINT is only +/-3 %)\nPA2 = 12 V aux output, same divider\nPA4/PA5/PA7 = SPI1 to the digipot through U6\nPA6 = POT_EN: high opens K1, digipot then sets VOUT\nPC16/PC17 = I2C1 SDA/SCL, AFIO remap 4, 3.3 V target\nPC18/PC19 = SWDIO/SWCLK (WCH-LinkE), PB3 = UART TX\nPB0 = BUCK_EN (open-drain low = 12 V off), PA3 = BUCK_PG\nPB11 = HOST_EN from the host cable, polarity to confirm\nSourcing: no I2C on lots with 0 as 5th-last lot digit."
-		(exclude_from_sim no)
-		(at 336.55 76.2 0)
-		(size 67.31 21.59)
-		(margins 0.9525 0.9525 0.9525 0.9525)
-		(stroke
-			(width -0.0001)
-			(type solid)
-		)
-		(fill
-			(type none)
-		)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left top)
-		)
-		(uuid "7392e630-0cd9-40c1-82a7-903210eb06b5")
-	)
-	(text_box "VOUT fixed 12 V: FB to VDDA through 49.9k selects the internal 12 V divider (1 %). fsw = 400 kHz (RT 54.9k).\nDropout: duty extends to about 99 %, so +12V follows VPSU minus I x R once VPSU is below about 12.4 V.\nCurrent limit: 60 mV / 2.5 mR = 24 A typ (19.6 A min), hiccup on sustained overload.\nEN: on above 10.1 V, off below 9.1 V (R14/R15 and the 10 uA hysteresis). MCU pulls BUCK_EN low to disable.\nPFM/SYNC = VDDA: diode emulation, no reverse current into VPSU. CNFG 29.4k: single phase, no spread spectrum.\nVCCX = GND: VOUT is above 5 V and cannot be used as the bias supply.\nC10-C13: 10 uF 25 V X7R 1210.  C21-C24: 22 uF 25 V X7R 1210.  C9, C25: 220 uF 25 V polymer.\nL1: 2.2 uH, Isat >= 30 A, DCR <= 3 mR.  Q1/Q2: 30 V logic-level FETs, <= 3 mR at 4.5 V.  R21: 2 W, Kelvin sensed.\nR17/C17/C18 are starting values: confirm with TI's LM5148 calculator and on the bench."
-		(exclude_from_sim no)
-		(at 140.97 201.93 0)
-		(size 124.46 22.86)
-		(margins 0.9525 0.9525 0.9525 0.9525)
-		(stroke
-			(width -0.0001)
-			(type solid)
-		)
-		(fill
-			(type none)
-		)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left top)
-		)
-		(uuid "770b3d0d-9c9a-47db-9054-68d9cec3e566")
-	)
-	(text_box "Measured on an APW3: pot pads 1+2 joined at the output rail (12.21 V), pad 3 at 12.08 V, 260 R in circuit -> 0.5 mA.\nThe pot is the top of the feedback divider: VOUT = 12.08 V + 0.5 mV per ohm. The stock 1 k pot only reaches 12.6 V.\nJ5.1 (POT_HI) goes to pads 1+2, J5.2 (POT_LO) to pad 3. The pads sit at 12-14 V, so the isolation is required.\nK1 is normally closed: with the board unpowered, the MCU in reset or POT_EN low it shorts the pot (<= 30 R),\nso the PSU starts up and falls back at about 12.1 V. Firmware sets U7 to code 0, then drives POT_EN high to open K1.\nU7 (20 k, 1024 steps) || R25: R = 4.7 k || (code x 19.5 R + 50 R) = 50 R to 3.8 k: 12.1 V to 14.0 V, steps <= 10 mV.\nR25 is the ceiling with K1 open: at any code or with U7 failed, R <= 4.7 k and VOUT <= about 14.4 V.\nU7 wakes at midscale, harmless while K1 is closed. SPI: 16-bit frames, falling-edge SCLK, set control bit C1 first.\nR23/R24 hold POT_LO at 1/4 of +5V_ISO; POT_HI sits up to 2.4 V above it. Digipot current <= 0.5 mA (limit 3 mA).\nR22 + D2 clamp the DC/DC output inside U7's 5.5 V limit. R26: SDO pull-up required by the datasheet.\nU6 EN1/EN2 float high, IND tied to GND_ISO. J5 wires short and twisted. No copper under the PS1/U6/K1 gaps."
+	(text_box "Measured on an APW3: pot pads 1+2 joined at the output rail (12.21 V), pad 3 at 12.08 V, 260 R in circuit -> 0.5 mA.\nThe pot is the top of the feedback divider: VOUT = 12.08 V + 0.5 mV per ohm. The stock 1 k pot only reaches 12.6 V.\nJ5.1 (POT_HI) goes to pads 1+2, J5.2 (POT_LO) to pad 3. The pads sit at 12-14 V, so the isolation is required.\nK1 (both poles in parallel) shorts the pot through its normally-closed contacts while the coil is off: board unpowered,\nMCU in reset (R29 holds Q3 off) or POT_EN low. The PSU then starts up and falls back at about 12.1 V.\nFirmware sets U7 to code 0, then drives POT_EN high: Q3 powers the coil and K1 opens in about 3 ms. D3: coil flyback.\nU7 (20 k, 1024 steps) || R25: R = 4.7 k || (code x 19.5 R + 50 R) = 50 R to 3.8 k: 12.1 V to 14.0 V, steps <= 10 mV.\nR25 is the ceiling with K1 open: at any code or with U7 failed, R <= 4.7 k and VOUT <= about 14.4 V.\nU7 wakes at midscale, harmless while K1 is closed. SPI: 16-bit frames, falling-edge SCLK, set control bit C1 first.\nR23/R24 hold POT_LO at 1/4 of +5V_ISO; POT_HI sits up to 2.4 V above it. Digipot current <= 0.5 mA (limit 3 mA).\nR22 + D2 clamp +5V_ISO inside U7's 5.5 V limit. R26: SDO pull-up (datasheet). U6 EN1/EN2 float high, IND to GND_ISO."
 		(exclude_from_sim no)
 		(at 273.05 224.79 0)
 		(size 130.81 22.86)
@@ -16477,9 +16437,9 @@
 			)
 			(justify left top)
 		)
-		(uuid "b657d5ee-9035-437f-a627-ae4f08a22fc7")
+		(uuid "7640631d-907b-4aca-a889-6038e20b096d")
 	)
-	(text_box "J1: APW3 output (12-14 V) and return on a Molex Mini-Fit Jr 2x3 header (pins 1-3 = +, pins 4-6 = GND).\nF1 (25 A, Littelfuse 456 series) protects the buck stage only.\nF2 feeds the logic separately, so the MCU and digipot stay powered (and keep the PSU setpoint) if F1 opens.\n78M05: 14 V in, about 60 mA load -> about 0.55 W. Give the TO-252 tab copper.\n+5V: isolated DC/DC (PS1) and the 3.3 V LDO.\n+3V3: MCU, 2.5 V reference, isolator logic side, I2C pull-ups."
+	(text_box "J1: APW3 output (12-14 V) and return on a Molex Mini-Fit Jr 2x3 header (pins 1-3 = +, pins 4-6 = GND).\nF1 (25 A, Littelfuse 456 series) protects the buck stage only.\nF2 feeds the logic separately, so the MCU and digipot stay powered (and keep the PSU setpoint) if F1 opens.\n78M05: 14 V in, about 85 mA load with K1 energised -> about 0.8 W. Give the TO-252 tab copper.\n+5V: isolated DC/DC (PS1), the K1 relay coil (26 mA) and the 3.3 V LDO.\n+3V3: MCU, 2.5 V reference, isolator logic side, I2C pull-ups."
 		(exclude_from_sim no)
 		(at 16.51 67.31 0)
 		(size 146.05 30.48)
@@ -16497,7 +16457,47 @@
 			)
 			(justify left top)
 		)
-		(uuid "e99b004f-1c27-4165-8be3-030e6d13907f")
+		(uuid "94fab485-9775-4f50-84db-5b1298924504")
+	)
+	(text_box "PA0 = PSU output, 47k/10k (5.7:1, 18.8 V full scale)\nPA1 = 2.500 V reference (internal VREFINT is only +/-3 %)\nPA2 = 12 V aux output, same divider\nPA4/PA5/PA7 = SPI1 to the digipot through U6\nPA6 = POT_EN: high energises K1 (pot bypass opens)\nPC16/PC17 = I2C1 SDA/SCL, AFIO remap 4, 3.3 V target\nPC18/PC19 = SWDIO/SWCLK (WCH-LinkE), PB3 = UART TX\nPB0 = BUCK_EN (open-drain low = 12 V off), PA3 = BUCK_PG\nPB11 = HOST_EN from the host cable, polarity to confirm\nSourcing: no I2C on lots with 0 as 5th-last lot digit."
+		(exclude_from_sim no)
+		(at 336.55 76.2 0)
+		(size 67.31 21.59)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width -0.0001)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "df7e7046-d9ac-4237-8e51-4ea4bd248943")
+	)
+	(text_box "VOUT fixed 12 V: FB to VDDA through 49.9k selects the internal 12 V divider (1 %). fsw = 400 kHz (RT 54.9k).\nDropout: duty extends to about 99 %, so +12V follows VPSU minus I x R once VPSU is below about 12.4 V.\nCurrent limit: 60 mV / 2.5 mR = 24 A typ (19.6 A min), hiccup on sustained overload.\nEN: on above 10.1 V, off below 9.1 V (R14/R15 and the 10 uA hysteresis). MCU pulls BUCK_EN low to disable.\nPFM/SYNC = VDDA: diode emulation, no reverse current into VPSU. CNFG 29.4k: single phase, no spread spectrum.\nVCCX = GND: VOUT is above 5 V and cannot be used as the bias supply.\nC10-C13: 10 uF 25 V X7R 1210.  C21-C24: 22 uF 25 V X7R 1210.  C9, C25: 220 uF 25 V polymer.\nL1: Coilank APS1770M2R2A, 2.2 uH, 2.5 mR max, Irms 29.3 A, Isat 34 A, 17.5 x 16.9 x 7 mm.\nQ1/Q2: 30 V logic-level FETs, <= 3 mR at 4.5 V.  R21: 2 W, Kelvin sensed.\nR17/C17/C18 are starting values: confirm with TI's LM5148 calculator and on the bench."
+		(exclude_from_sim no)
+		(at 140.97 201.93 0)
+		(size 124.46 22.86)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width -0.0001)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "f67df15b-68c3-4087-b49e-43f95ccd82da")
 	)
 	(junction
 		(at 226.06 175.26)
