@@ -16326,6 +16326,19 @@
 		(uuid "868a2f17-03de-4cdd-8a87-79fe542e3111")
 	)
 	(rectangle
+		(start 270.51 250.19)
+		(end 297.18 270.51)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 102 102 102 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "aab5232a-578f-4328-bc3c-9d5cd86c2ee9")
+	)
+	(rectangle
 		(start 170.18 16.51)
 		(end 406.4 99.06)
 		(stroke
@@ -16377,6 +16390,18 @@
 		)
 		(uuid "1e986a1a-f712-49df-a24b-91590327d241")
 	)
+	(text "MOUNTING (M3)"
+		(exclude_from_sim no)
+		(at 271.78 255.27 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "280c9aa2-1e39-4224-a103-c671fac19fbc")
+	)
 	(text "ISOLATED DIGITAL POT (REPLACES APW3 1 k TRIM POT)"
 		(exclude_from_sim no)
 		(at 274.32 110.49 0)
@@ -16424,18 +16449,6 @@
 			(justify left bottom)
 		)
 		(uuid "a95d66c1-cc81-4ef0-8b8d-4aee9e63187d")
-	)
-	(text "MOUNTING (M3)"
-		(exclude_from_sim no)
-		(at 271.78 254 0)
-		(effects
-			(font
-				(size 1.5 1.5)
-				(bold yes)
-			)
-			(justify left bottom)
-		)
-		(uuid "ba802491-8779-4476-bc2c-e70c72b9c62d")
 	)
 	(text "MCU: I2C TARGET, VOLTAGE SENSE, DEBUG"
 		(exclude_from_sim no)
@@ -24105,7 +24118,7 @@
 	(symbol
 		(lib_name "Mechanical:MountingHole")
 		(lib_id "Mechanical:MountingHole")
-		(at 276.86 266.7 0)
+		(at 287.02 265.43 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -24115,7 +24128,7 @@
 		(dnp no)
 		(uuid "4dec1b30-487d-4ce5-a445-2332079816d6")
 		(property "Reference" "H3"
-			(at 276.86 261.62 0)
+			(at 287.02 260.35 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -24125,7 +24138,7 @@
 			)
 		)
 		(property "Value" "M3"
-			(at 276.86 263.525 0)
+			(at 287.02 262.255 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -24135,13 +24148,13 @@
 			)
 		)
 		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_ISO7380"
-			(at 276.86 266.7 0)
+			(at 287.02 265.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
 		)
 		(property "Datasheet" ""
-			(at 276.86 266.7 0)
+			(at 287.02 265.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24152,7 +24165,7 @@
 			)
 		)
 		(property "Description" "Mounting Hole without connection"
-			(at 276.86 266.7 0)
+			(at 287.02 265.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28522,7 +28535,7 @@
 	(symbol
 		(lib_name "Mechanical:MountingHole")
 		(lib_id "Mechanical:MountingHole")
-		(at 276.86 259.08 0)
+		(at 274.32 265.43 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -28532,7 +28545,7 @@
 		(dnp no)
 		(uuid "941af417-db76-4787-acf2-49d8e7ccfa12")
 		(property "Reference" "H1"
-			(at 276.86 254 0)
+			(at 274.32 260.35 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -28542,7 +28555,7 @@
 			)
 		)
 		(property "Value" "M3"
-			(at 276.86 255.905 0)
+			(at 274.32 262.255 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -28552,13 +28565,13 @@
 			)
 		)
 		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_ISO7380"
-			(at 276.86 259.08 0)
+			(at 274.32 265.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
 		)
 		(property "Datasheet" ""
-			(at 276.86 259.08 0)
+			(at 274.32 265.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28569,7 +28582,7 @@
 			)
 		)
 		(property "Description" "Mounting Hole without connection"
-			(at 276.86 259.08 0)
+			(at 274.32 265.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -30370,7 +30383,7 @@
 	(symbol
 		(lib_name "Mechanical:MountingHole")
 		(lib_id "Mechanical:MountingHole")
-		(at 287.02 259.08 0)
+		(at 280.67 265.43 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -30380,7 +30393,7 @@
 		(dnp no)
 		(uuid "bcefe449-3c4e-4965-af2a-29e3d72b49dc")
 		(property "Reference" "H2"
-			(at 287.02 254 0)
+			(at 280.67 260.35 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -30390,7 +30403,7 @@
 			)
 		)
 		(property "Value" "M3"
-			(at 287.02 255.905 0)
+			(at 280.67 262.255 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -30400,13 +30413,13 @@
 			)
 		)
 		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_ISO7380"
-			(at 287.02 259.08 0)
+			(at 280.67 265.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
 		)
 		(property "Datasheet" ""
-			(at 287.02 259.08 0)
+			(at 280.67 265.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -30417,7 +30430,7 @@
 			)
 		)
 		(property "Description" "Mounting Hole without connection"
-			(at 287.02 259.08 0)
+			(at 280.67 265.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33854,7 +33867,7 @@
 	(symbol
 		(lib_name "Mechanical:MountingHole")
 		(lib_id "Mechanical:MountingHole")
-		(at 287.02 266.7 0)
+		(at 293.37 265.43 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -33864,7 +33877,7 @@
 		(dnp no)
 		(uuid "ed973b95-72d4-43a5-9057-3c6a5123a593")
 		(property "Reference" "H4"
-			(at 287.02 261.62 0)
+			(at 293.37 260.35 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -33874,7 +33887,7 @@
 			)
 		)
 		(property "Value" "M3"
-			(at 287.02 263.525 0)
+			(at 293.37 262.255 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -33884,13 +33897,13 @@
 			)
 		)
 		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_ISO7380"
-			(at 287.02 266.7 0)
+			(at 293.37 265.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
 		)
 		(property "Datasheet" ""
-			(at 287.02 266.7 0)
+			(at 293.37 265.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33901,7 +33914,7 @@
 			)
 		)
 		(property "Description" "Mounting Hole without connection"
-			(at 287.02 266.7 0)
+			(at 293.37 265.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
