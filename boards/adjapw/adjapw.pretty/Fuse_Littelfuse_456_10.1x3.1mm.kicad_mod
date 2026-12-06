@@ -97,4 +97,15 @@
 		(layer "F.CrtYd")
 	)
 	(embedded_fonts no)
+	(model "${KIPRJMOD}/3d/Fuse_Littelfuse_456.step"
+		(offset
+			(xyz 0 0 1.525)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
 )
