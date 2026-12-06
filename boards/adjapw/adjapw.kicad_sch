@@ -16390,18 +16390,6 @@
 		)
 		(uuid "1e986a1a-f712-49df-a24b-91590327d241")
 	)
-	(text "MOUNTING (M3)"
-		(exclude_from_sim no)
-		(at 271.78 255.27 0)
-		(effects
-			(font
-				(size 1.5 1.5)
-				(bold yes)
-			)
-			(justify left bottom)
-		)
-		(uuid "280c9aa2-1e39-4224-a103-c671fac19fbc")
-	)
 	(text "ISOLATED DIGITAL POT (REPLACES APW3 1 k TRIM POT)"
 		(exclude_from_sim no)
 		(at 274.32 110.49 0)
@@ -16449,6 +16437,18 @@
 			(justify left bottom)
 		)
 		(uuid "a95d66c1-cc81-4ef0-8b8d-4aee9e63187d")
+	)
+	(text "MOUNTING (M3)"
+		(exclude_from_sim no)
+		(at 271.78 253.365 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "bac2fa61-baea-413c-8450-b573e6e8c993")
 	)
 	(text "MCU: I2C TARGET, VOLTAGE SENSE, DEBUG"
 		(exclude_from_sim no)
