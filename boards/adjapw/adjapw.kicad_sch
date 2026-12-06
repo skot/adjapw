@@ -16425,6 +16425,18 @@
 		)
 		(uuid "a95d66c1-cc81-4ef0-8b8d-4aee9e63187d")
 	)
+	(text "MOUNTING (M3)"
+		(exclude_from_sim no)
+		(at 271.78 254 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "ba802491-8779-4476-bc2c-e70c72b9c62d")
+	)
 	(text "MCU: I2C TARGET, VOLTAGE SENSE, DEBUG"
 		(exclude_from_sim no)
 		(at 205.74 22.86 0)
@@ -16449,7 +16461,27 @@
 		)
 		(uuid "fd34a882-e308-41a4-be62-03bb5428e314")
 	)
-	(text_box "1. RANGE: the measured 0.5 mA means the stock 1 k pot only spans about 12.1-12.6 V. Reaching 14 V takes 3.8 k, which runs the APW3 above what its own pot allowed. The reference project does the same, and the APW3 output capacitors are 16 V parts. Lower R25 to lower the ceiling: VOUT max = 12.08 V + 0.5 mV x R25.\n2. The 0.5 mA figure comes from an in-circuit resistance reading. Confirm it on the first unit by stepping the code and reading VSENSE_PSU before trusting the voltages on this sheet.\n3. START-UP: K1 (Omron G6K-2F-Y) holds the PSU at about 12.1 V until firmware raises POT_EN. Use the MCU watchdog so a firmware hang resets the MCU and drops POT_EN. K1 is the 4.5 V coil version (LCSC C397193), run from +5V (111 %, limit 150 %) for pull-in margin when hot; it is rated to 70 C ambient, so keep it away from L1, Q1/Q2 and R21.\n4. 12 V output current is still TBD. R21, L1, Q1/Q2, F1 and the capacitors are sized for 15 A continuous.\n5. J1 and J2 are both the Molex Mini-Fit Jr 2x3 header copied from bitcrane-v3.1 J1: pins 1-3 = +, pins 4-6 = GND. They are identical parts, so the PSU input and 12 V output cables can be swapped by mistake. Label them, or change J1.\n6. Every fitted part has an LCSC number and a footprint. Three footprints were drawn for this project and need checking against the real parts before boards are ordered: J3 (HY-4A), F1 (Littelfuse 456), L1 (Coilank APS1770). PS1 uses the stock Murata CRE1 SIP-4 footprint, which has 0.7 mm holes: check them against the B0505S pins.\n7. J3 is an HY-4A header (HY2.0 series, 2 mm pitch, locking, vertical; LCSC C2829594) for the host cable: 1 SDA, 2 SCL, 3 EN, 4 GND. Its drawing does not mark pin 1. Intended orientation: with the header's locking wall facing you and the pins down, SDA is on the right. Pin 1 orientation to be confirmed during PCB layout. No ESD protection yet (100 R series resistors only).\n8. J5 is two plated holes at 2.54 mm pitch for the pot wires, no part fitted; keep the wires short and twisted. LAYOUT: no copper under the PS1, U6 and K1 isolation gaps.\n9. FIRST RUN: 5 boards from JLCPCB. JLC stock on 2026-12-05: L1 1354, K1 947, U7 129 (lowest on the BOM, order early).\n10. I2C address, register map, the meaning of HOST_EN and the regulation loop are firmware and are not defined here."
+	(text_box "J1: two plated 3.0 mm holes for the APW3 output wires (2.5 mm2 / 14 AWG, 12 AWG also fits). Pin 1 (square pad) = GND, pin 2 = +.\nF1 (25 A, Littelfuse 456 series) protects the buck stage only.\nF2 feeds the logic separately, so the MCU and digipot stay powered (and keep the PSU setpoint) if F1 opens.\n78M05: 14 V in, about 85 mA load with K1 energised -> about 0.8 W. Give the TO-252 tab copper.\n+5V: isolated DC/DC (PS1), the K1 relay coil (26 mA) and the 3.3 V LDO.\n+3V3: MCU, 2.5 V reference, isolator logic side, I2C pull-ups."
+		(exclude_from_sim no)
+		(at 16.51 67.31 0)
+		(size 146.05 30.48)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width -0.0001)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "2beb75be-c9ed-46fb-a427-848e337e42c6")
+	)
+	(text_box "1. RANGE: the measured 0.5 mA means the stock 1 k pot only spans about 12.1-12.6 V. Reaching 14 V takes 3.8 k, which runs the APW3 above what its own pot allowed. The reference project does the same, and the APW3 output capacitors are 16 V parts. Lower R25 to lower the ceiling: VOUT max = 12.08 V + 0.5 mV x R25.\n2. The 0.5 mA figure comes from an in-circuit resistance reading. Confirm it on the first unit by stepping the code and reading VSENSE_PSU before trusting the voltages on this sheet.\n3. START-UP: K1 (Omron G6K-2F-Y) holds the PSU at about 12.1 V until firmware raises POT_EN. Use the MCU watchdog so a firmware hang resets the MCU and drops POT_EN. K1 is the 4.5 V coil version (LCSC C397193), run from +5V (111 %, limit 150 %) for pull-in margin when hot; it is rated to 70 C ambient, so keep it away from L1, Q1/Q2 and R21.\n4. 12 V output current is still TBD. R21, L1, Q1/Q2, F1 and the capacitors are sized for 15 A continuous.\n5. J2 is the Molex Mini-Fit Jr 2x3 right-angle header copied from bitcrane-v3.1 J1: pins 1-3 = +12 V, pins 4-6 = GND. J1 (PSU input) and J5 (pot) are plated wire holes with no part fitted; keep the pot wires short and twisted.\n6. Every fitted part has an LCSC number and a footprint. Three footprints were drawn for this project and need checking against the real parts before boards are ordered: J3 (HY2.0 right-angle), F1 (Littelfuse 456), L1 (Coilank APS1770). PS1 uses the stock Murata CRE1 SIP-4 footprint, which has 0.7 mm holes: check them against the B0505S pins.\n7. J3 is a right-angle HY2.0 header (Megastar ZX-HY2.0-4PWZ, LCSC C7429589; 2 mm pitch, locking) for the host cable: 1 SDA, 2 SCL, 3 EN, 4 GND. Circuit 1 is on the left when looking into the mating face with the board below. Check this against the cable before ordering. No ESD protection yet (100 R series resistors only).\n8. BOARD: 60 x 40 mm, 4 copper layers, parts on both sides (low-profile SMD only on the back). H1-H4 are non-plated M3 mounting holes. LAYOUT: no copper under the PS1, U6 and K1 isolation gaps.\n9. FIRST RUN: 5 boards from JLCPCB. JLC stock on 2026-12-05: L1 1354, K1 947, U7 129 (lowest on the BOM, order early).\n10. I2C address, register map, the meaning of HOST_EN and the regulation loop are firmware and are not defined here."
 		(exclude_from_sim no)
 		(at 15.24 238.76 0)
 		(size 251.46 33.02)
@@ -16467,7 +16499,7 @@
 			)
 			(justify left top)
 		)
-		(uuid "5e2219f0-a22b-4f7e-be99-56e1de4a5c1a")
+		(uuid "6b4d8ead-3c9f-4d88-b1a4-ecd01a9aa4f2")
 	)
 	(text_box "Measured on an APW3: pot pads 1+2 joined at the output rail (12.21 V), pad 3 at 12.08 V, 260 R in circuit -> 0.5 mA.\nThe pot is the top of the feedback divider: VOUT = 12.08 V + 0.5 mV per ohm. The stock 1 k pot only reaches 12.6 V.\nJ5.1 (POT_HI) goes to pads 1+2, J5.2 (POT_LO) to pad 3. The pads sit at 12-14 V, so the isolation is required.\nK1 (both poles in parallel) shorts the pot through its normally-closed contacts while the coil is off: board unpowered,\nMCU in reset (R29 holds Q3 off) or POT_EN low. The PSU then starts up and falls back at about 12.1 V.\nFirmware sets U7 to code 0, then drives POT_EN high: Q3 powers the coil and K1 opens in about 3 ms. D3: coil flyback.\nU7 (20 k, 1024 steps) || R25: R = 4.7 k || (code x 19.5 R + 50 R) = 50 R to 3.8 k: 12.1 V to 14.0 V, steps <= 10 mV.\nR25 is the ceiling with K1 open: at any code or with U7 failed, R <= 4.7 k and VOUT <= about 14.4 V.\nU7 wakes at midscale, harmless while K1 is closed. SPI: 16-bit frames, falling-edge SCLK, set control bit C1 first.\nR23/R24 hold POT_LO at 1/4 of +5V_ISO; POT_HI sits up to 2.4 V above it. Digipot current <= 0.5 mA (limit 3 mA).\nR22 + D2 clamp +5V_ISO inside U7's 5.5 V limit. R26: SDO pull-up (datasheet). U6 EN1/EN2 float high, IND to GND_ISO."
 		(exclude_from_sim no)
@@ -16488,26 +16520,6 @@
 			(justify left top)
 		)
 		(uuid "7640631d-907b-4aca-a889-6038e20b096d")
-	)
-	(text_box "J1: APW3 output (12-14 V) and return on a Molex Mini-Fit Jr 2x3 header (pins 1-3 = +, pins 4-6 = GND).\nF1 (25 A, Littelfuse 456 series) protects the buck stage only.\nF2 feeds the logic separately, so the MCU and digipot stay powered (and keep the PSU setpoint) if F1 opens.\n78M05: 14 V in, about 85 mA load with K1 energised -> about 0.8 W. Give the TO-252 tab copper.\n+5V: isolated DC/DC (PS1), the K1 relay coil (26 mA) and the 3.3 V LDO.\n+3V3: MCU, 2.5 V reference, isolator logic side, I2C pull-ups."
-		(exclude_from_sim no)
-		(at 16.51 67.31 0)
-		(size 146.05 30.48)
-		(margins 0.9525 0.9525 0.9525 0.9525)
-		(stroke
-			(width -0.0001)
-			(type solid)
-		)
-		(fill
-			(type none)
-		)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left top)
-		)
-		(uuid "94fab485-9775-4f50-84db-5b1298924504")
 	)
 	(text_box "PA0 = PSU output, 47k/10k (5.7:1, 18.8 V full scale)\nPA1 = 2.500 V reference (internal VREFINT is only +/-3 %)\nPA2 = 12 V aux output, same divider\nPA4/PA5/PA7 = SPI1 to the digipot through U6\nPA6 = POT_EN: high energises K1 (pot bypass opens)\nPC16/PC17 = I2C1 SDA/SCL, AFIO remap 4, 3.3 V target\nPC18/PC19 = SWDIO/SWCLK (WCH-LinkE), PB3 = UART TX\nPB0 = BUCK_EN (open-drain low = 12 V off), PA3 = BUCK_PG\nPB11 = HOST_EN from the host cable, polarity to confirm\nSourcing: no I2C on lots with 0 as 5th-last lot digit."
 		(exclude_from_sim no)
@@ -17234,6 +17246,16 @@
 			(type default)
 		)
 		(uuid "019a3a06-c673-4061-b041-08f6b9476316")
+	)
+	(wire
+		(pts
+			(xy 25.4 33.02) (xy 25.4 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "01defa96-a56d-47a5-b0da-05c35d8891e2")
 	)
 	(wire
 		(pts
@@ -18074,7 +18096,7 @@
 	)
 	(wire
 		(pts
-			(xy 27.94 30.48) (xy 44.45 30.48)
+			(xy 25.4 30.48) (xy 44.45 30.48)
 		)
 		(stroke
 			(width 0)
@@ -18942,6 +18964,16 @@
 			(type default)
 		)
 		(uuid "b917100e-c82c-4944-b133-00b9c85c84b8")
+	)
+	(wire
+		(pts
+			(xy 25.4 35.56) (xy 17.78 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "babdb6eb-afee-4593-8f42-0985e4757713")
 	)
 	(wire
 		(pts
@@ -24077,9 +24109,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "4dec1b30-487d-4ce5-a445-2332079816d6")
 		(property "Reference" "H3"
@@ -28494,9 +28526,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "941af417-db76-4787-acf2-49d8e7ccfa12")
 		(property "Reference" "H1"
@@ -28928,13 +28960,13 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "a50428de-de9f-45be-9836-c01fb225c3a6")
 		(property "Reference" "J1"
-			(at 20.32 30.48 0)
+			(at 20.32 25.4 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -28944,7 +28976,7 @@
 			)
 		)
 		(property "Value" "PSU WIRES"
-			(at 20.32 38.1 0)
+			(at 20.32 27.432 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -30342,9 +30374,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "bcefe449-3c4e-4965-af2a-29e3d72b49dc")
 		(property "Reference" "H2"
@@ -33826,9 +33858,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "ed973b95-72d4-43a5-9057-3c6a5123a593")
 		(property "Reference" "H4"
