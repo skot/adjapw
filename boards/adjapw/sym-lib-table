@@ -7,5 +7,7 @@
   (lib (name "Reference_Voltage") (type "KiCad") (uri "${KICAD10_SYMBOL_DIR}/Reference_Voltage.kicad_symdir") (options "") (descr ""))
   (lib (name "Transistor_FET") (type "KiCad") (uri "${KICAD10_SYMBOL_DIR}/Transistor_FET.kicad_symdir") (options "") (descr ""))
   (lib (name "Relay_SolidState") (type "KiCad") (uri "${KICAD10_SYMBOL_DIR}/Relay_SolidState.kicad_symdir") (options "") (descr ""))
+  (lib (name "Relay") (type "KiCad") (uri "${KICAD10_SYMBOL_DIR}/Relay.kicad_symdir") (options "") (descr ""))
+  (lib (name "Diode") (type "KiCad") (uri "${KICAD10_SYMBOL_DIR}/Diode.kicad_symdir") (options "") (descr ""))
   (lib (name "adjapw") (type "KiCad") (uri "${KIPRJMOD}/adjapw.kicad_sym") (options "") (descr "adjapw project symbols"))
 )

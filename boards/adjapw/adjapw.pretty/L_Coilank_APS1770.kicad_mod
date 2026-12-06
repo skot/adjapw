@@ -1,0 +1,100 @@
+(footprint "L_Coilank_APS1770"
+	(version 20241229)
+	(generator "adjapw_gen_fps")
+	(generator_version "1.0")
+	(layer "F.Cu")
+	(descr "Coilank APS1770 molded power inductor, 17.5x16.9x7.0 mm, land pattern per APS datasheet (F=20.0, G=12.3, H=12.4)")
+	(tags "inductor molded APS1770")
+	(property "Reference" "REF**"
+		(at 0 -9.9 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "L_Coilank_APS1770"
+		(at 0 9.9 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Coilank APS1770 molded power inductor, 17.5x16.9x7.0 mm, land pattern per APS datasheet (F=20.0, G=12.3, H=12.4)"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(pad "1" smd rect
+		(at -8.1 0)
+		(size 3.8 12.3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(pad "2" smd rect
+		(at 8.1 0)
+		(size 3.8 12.3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+	)
+	(fp_rect
+		(start -8.75 -8.6)
+		(end 8.75 8.6)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_line
+		(start -8.85 -8.7)
+		(end 8.85 -8.7)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -8.85 8.7)
+		(end 8.85 8.7)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_rect
+		(start -10.25 -8.85)
+		(end 10.25 8.85)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
+	(embedded_fonts no)
+)
