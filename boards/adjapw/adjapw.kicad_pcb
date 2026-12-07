@@ -9478,6 +9478,7 @@
 		(tags "murata dc-dc transformer")
 		(property "Reference" "PS1"
 			(at -2.125 6.515 180)
+			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "c1b5782f-5a73-4cd1-a28b-871d94341a16")
 			(effects
@@ -9529,7 +9530,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "59271182-72ad-4579-baaa-55e82bc25a13")
+			(uuid "58c7ccd2-63b6-4de3-804e-dff00e828c0b")
 			(effects
 				(font
 					(size 1 1)
@@ -9542,7 +9543,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "e470d001-0437-47eb-b17f-2c6b545ee0c6")
+			(uuid "2f6df122-726d-4ee9-86d7-d3b072d04f2d")
 			(effects
 				(font
 					(size 1 1)
@@ -9555,7 +9556,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "c716b00d-b998-4889-8527-eb2a88e8ae91")
+			(uuid "7752a0ba-fd55-4d02-8689-30827a0fcaa6")
 			(effects
 				(font
 					(size 1 1)
@@ -10352,7 +10353,7 @@
 			(uuid "df872d79-11f8-42b5-9e08-b6a09ad02a4b")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -10397,7 +10398,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "3601b85f-2a8a-4d9d-8314-e6a6746e3ad5")
+			(uuid "099d015a-21fe-489f-a5ed-d46663495ba5")
 			(effects
 				(font
 					(size 1 1)
@@ -10410,7 +10411,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "a46e973b-a1c7-490c-a3c5-ad1122c979d3")
+			(uuid "21f3dc39-9e26-476f-a73f-1ed5e260f80f")
 			(effects
 				(font
 					(size 1 1)
@@ -10423,7 +10424,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "590ab157-f988-4115-a7ba-b73470b9e810")
+			(uuid "6341fc5f-34de-4206-8adb-b963bee1f14f")
 			(effects
 				(font
 					(size 1 1)
