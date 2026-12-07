@@ -30709,7 +30709,7 @@
 		(dnp no)
 		(uuid "c3f1fb94-9035-4108-902b-27223d70ebe3")
 		(property "Reference" "J3"
-			(at 370.84 59.944 0)
+			(at 370.84 57.658 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -30719,13 +30719,14 @@
 			)
 		)
 		(property "Value" "HY2.0-4P RA"
-			(at 370.84 74.93 0)
+			(at 368.3 72.39 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" "adjapw:HY2.0_4PWZ_1x04_P2.00mm_Horizontal"
