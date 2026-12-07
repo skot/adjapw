@@ -9530,7 +9530,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "58c7ccd2-63b6-4de3-804e-dff00e828c0b")
+			(uuid "cd597e82-1930-4eaa-acc4-6c10e7cfaa9d")
 			(effects
 				(font
 					(size 1 1)
@@ -9543,7 +9543,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "2f6df122-726d-4ee9-86d7-d3b072d04f2d")
+			(uuid "65116ae1-679f-4b06-8ee8-ba1438023621")
 			(effects
 				(font
 					(size 1 1)
@@ -9556,7 +9556,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "7752a0ba-fd55-4d02-8689-30827a0fcaa6")
+			(uuid "cdf638c3-1a98-488b-8c85-215eb78b1c6b")
 			(effects
 				(font
 					(size 1 1)
