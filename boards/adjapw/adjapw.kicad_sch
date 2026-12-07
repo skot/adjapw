@@ -16494,26 +16494,6 @@
 		)
 		(uuid "2beb75be-c9ed-46fb-a427-848e337e42c6")
 	)
-	(text_box "1. RANGE: the measured 0.5 mA means the stock 1 k pot only spans about 12.1-12.6 V. Reaching 14 V takes 3.8 k, which runs the APW3 above what its own pot allowed. The reference project does the same, and the APW3 output capacitors are 16 V parts. Lower R25 to lower the ceiling: VOUT max = 12.08 V + 0.5 mV x R25.\n2. The 0.5 mA figure comes from an in-circuit resistance reading. Confirm it on the first unit by stepping the code and reading VSENSE_PSU before trusting the voltages on this sheet.\n3. START-UP: K1 (Omron G6K-2F-Y) holds the PSU at about 12.1 V until firmware raises POT_EN. Use the MCU watchdog so a firmware hang resets the MCU and drops POT_EN. K1 is the 4.5 V coil version (LCSC C397193), run from +5V (111 %, limit 150 %) for pull-in margin when hot; it is rated to 70 C ambient, so keep it away from L1, Q1/Q2 and R21.\n4. 12 V output current is still TBD. R21, L1, Q1/Q2, F1 and the capacitors are sized for 15 A continuous.\n5. J2 is the Molex Mini-Fit Jr 2x3 right-angle header copied from bitcrane-v3.1 J1: pins 1-3 = +12 V, pins 4-6 = GND. J1 (PSU input) and J5 (pot) are plated wire holes with no part fitted; keep the pot wires short and twisted.\n6. Every fitted part has an LCSC number and a footprint. Three footprints were drawn for this project and need checking against the real parts before boards are ordered: J3 (HY2.0 right-angle), F1 (Littelfuse 456), L1 (Coilank APS1770). PS1 uses the stock Murata CRE1 SIP-4 footprint, which has 0.7 mm holes: check them against the B0505S pins.\n7. J3 is a right-angle HY2.0 header (Megastar ZX-HY2.0-4PWZ, LCSC C7429589; 2 mm pitch, locking) for the host cable: 1 SDA, 2 SCL, 3 EN, 4 GND. Circuit 1 is on the left when looking into the mating face with the board below. Check this against the cable before ordering. No ESD protection yet (100 R series resistors only).\n8. BOARD: 60 x 40 mm, 4 copper layers, parts on both sides (low-profile SMD only on the back). H1-H4 are non-plated M3 mounting holes. LAYOUT: no copper under the PS1, U6 and K1 isolation gaps.\n9. FIRST RUN: 5 boards from JLCPCB. JLC stock on 2026-12-05: L1 1354, K1 947, U7 129 (lowest on the BOM, order early).\n10. I2C address, register map, the meaning of HOST_EN and the regulation loop are firmware and are not defined here."
-		(exclude_from_sim no)
-		(at 15.24 238.76 0)
-		(size 251.46 33.02)
-		(margins 0.9525 0.9525 0.9525 0.9525)
-		(stroke
-			(width -0.0001)
-			(type solid)
-		)
-		(fill
-			(type none)
-		)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left top)
-		)
-		(uuid "6b4d8ead-3c9f-4d88-b1a4-ecd01a9aa4f2")
-	)
 	(text_box "Measured on an APW3: pot pads 1+2 joined at the output rail (12.21 V), pad 3 at 12.08 V, 260 R in circuit -> 0.5 mA.\nThe pot is the top of the feedback divider: VOUT = 12.08 V + 0.5 mV per ohm. The stock 1 k pot only reaches 12.6 V.\nJ5.1 (POT_HI) goes to pads 1+2, J5.2 (POT_LO) to pad 3. The pads sit at 12-14 V, so the isolation is required.\nK1 (both poles in parallel) shorts the pot through its normally-closed contacts while the coil is off: board unpowered,\nMCU in reset (R29 holds Q3 off) or POT_EN low. The PSU then starts up and falls back at about 12.1 V.\nFirmware sets U7 to code 0, then drives POT_EN high: Q3 powers the coil and K1 opens in about 3 ms. D3: coil flyback.\nU7 (20 k, 1024 steps) || R25: R = 4.7 k || (code x 19.5 R + 50 R) = 50 R to 3.8 k: 12.1 V to 14.0 V, steps <= 10 mV.\nR25 is the ceiling with K1 open: at any code or with U7 failed, R <= 4.7 k and VOUT <= about 14.4 V.\nU7 wakes at midscale, harmless while K1 is closed. SPI: 16-bit frames, falling-edge SCLK, set control bit C1 first.\nR23/R24 hold POT_LO at 1/4 of +5V_ISO; POT_HI sits up to 2.4 V above it. Digipot current <= 0.5 mA (limit 3 mA).\nR22 + D2 clamp +5V_ISO inside U7's 5.5 V limit. R26: SDO pull-up (datasheet). U6 EN1/EN2 float high, IND to GND_ISO."
 		(exclude_from_sim no)
 		(at 273.05 224.79 0)
@@ -16533,6 +16513,26 @@
 			(justify left top)
 		)
 		(uuid "7640631d-907b-4aca-a889-6038e20b096d")
+	)
+	(text_box "1. RANGE: the measured 0.5 mA means the stock 1 k pot only spans about 12.1-12.6 V. Reaching 14 V takes 3.8 k, which runs the APW3 above what its own pot allowed. The reference project does the same, and the APW3 output capacitors are 16 V parts. Lower R25 to lower the ceiling: VOUT max = 12.08 V + 0.5 mV x R25.\n2. The 0.5 mA figure comes from an in-circuit resistance reading. Confirm it on the first unit by stepping the code and reading VSENSE_PSU before trusting the voltages on this sheet.\n3. START-UP: K1 (Omron G6K-2F-Y) holds the PSU at about 12.1 V until firmware raises POT_EN. Use the MCU watchdog so a firmware hang resets the MCU and drops POT_EN. K1 is the 4.5 V coil version (LCSC C397193), run from +5V (111 %, limit 150 %) for pull-in margin when hot; it is rated to 70 C ambient, so keep it away from L1, Q1/Q2 and R21.\n4. 12 V output current is still TBD. R21, L1, Q1/Q2, F1 and the capacitors are sized for 15 A continuous.\n5. J2 is the Molex Mini-Fit Jr 2x3 right-angle header copied from bitcrane-v3.1 J1: pins 1-3 = +12 V, pins 4-6 = GND. J1 (PSU input) and J5 (pot) are plated wire holes with no part fitted; keep the pot wires short and twisted.\n6. Every fitted part has an LCSC number and a footprint. Three footprints were drawn for this project and need checking against the real parts before boards are ordered: J3 (HY2.0 right-angle), F1 (Littelfuse 456), L1 (Coilank APS1770). PS1 uses the stock Murata CRE1 SIP-4 footprint, which has 0.7 mm holes: check them against the B0505S pins.\n7. J3 is a right-angle HY2.0 header (Megastar ZX-HY2.0-4PWZ, LCSC C7429589; 2 mm pitch, locking tab on top) for the host cable: 1 GND, 2 EN, 3 SCL, 4 SDA. Looking into the mating face with the board below, GND is on the left. Order set from the cable on 2026-12-06 (GND is the pin nearest the 12 V input holes). No ESD protection yet (100 R series resistors only).\n8. BOARD: 60 x 40 mm, 4 copper layers, parts on both sides (low-profile SMD only on the back). H1-H4 are non-plated M3 mounting holes. LAYOUT: no copper under the PS1, U6 and K1 isolation gaps.\n9. FIRST RUN: 5 boards from JLCPCB. JLC stock on 2026-12-05: L1 1354, K1 947, U7 129 (lowest on the BOM, order early).\n10. I2C address, register map, the meaning of HOST_EN and the regulation loop are firmware and are not defined here."
+		(exclude_from_sim no)
+		(at 15.24 238.76 0)
+		(size 251.46 33.02)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width -0.0001)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "8bbef8d8-1f0b-436d-a417-e6d51e22229a")
 	)
 	(text_box "PA0 = PSU output, 47k/10k (5.7:1, 18.8 V full scale)\nPA1 = 2.500 V reference (internal VREFINT is only +/-3 %)\nPA2 = 12 V aux output, same divider\nPA4/PA5/PA7 = SPI1 to the digipot through U6\nPA6 = POT_EN: high energises K1 (pot bypass opens)\nPC16/PC17 = I2C1 SDA/SCL, AFIO remap 4, 3.3 V target\nPC18/PC19 = SWDIO/SWCLK (WCH-LinkE), PB3 = UART TX\nPB0 = BUCK_EN (open-drain low = 12 V off), PA3 = BUCK_PG\nPB11 = HOST_EN from the host cable, polarity to confirm\nSourcing: no I2C on lots with 0 as 5th-last lot digit."
 		(exclude_from_sim no)
