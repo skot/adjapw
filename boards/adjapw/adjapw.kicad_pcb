@@ -9448,8 +9448,9 @@
 		(tags "murata dc-dc transformer")
 		(property "Reference" "PS1"
 			(at -2.15 6.515 180)
+			(unlocked yes)
 			(layer "F.SilkS")
-			(uuid "e496b111-04c3-4991-9f4f-3da939cff2b0")
+			(uuid "f71efcef-5c14-457c-9dd4-6015974c0ed5")
 			(effects
 				(font
 					(size 0.8 0.7)
@@ -9499,7 +9500,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "298240c9-5539-491f-bf04-ec87872f5b61")
+			(uuid "3c4972f1-ee27-4ece-a8a4-b695100f5613")
 			(effects
 				(font
 					(size 1 1)
@@ -9512,7 +9513,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "065f0139-0539-4eee-aa50-9935dee7c4eb")
+			(uuid "6a2b42f9-7c8f-4ea1-a15d-94f6d0e776e6")
 			(effects
 				(font
 					(size 1 1)
@@ -9525,7 +9526,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "27b2ac48-da6f-4e83-bdeb-bbc5d7f54b52")
+			(uuid "5bb7c73a-b7f1-415d-80c1-5c36d76bd94d")
 			(effects
 				(font
 					(size 1 1)
