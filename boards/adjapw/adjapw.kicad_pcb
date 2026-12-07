@@ -8905,7 +8905,7 @@
 		(descr "HY2.0 series right-angle through-hole header, 4 pins, 2.0 mm pitch (Megastar ZX-HY2.0-4PWZ); plug enters from +y, silkscreen bar marks pin 1")
 		(tags "connector HY2.0 right angle 2mm")
 		(property "Reference" "J3"
-			(at -0.45 -52.9 90)
+			(at -6.15 2.1 90)
 			(layer "F.SilkS")
 			(uuid "7a1ebafd-fc18-4df4-ab19-8baffa9b087b")
 			(effects
@@ -8955,7 +8955,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "550f01b1-76df-4d5d-8f22-66c2958fc92a")
+			(uuid "71dd150c-770d-4f33-a01a-54a243ee0cf7")
 			(effects
 				(font
 					(size 1 1)
@@ -8968,7 +8968,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "3151b325-96dc-4039-97c7-c73dffe53ed8")
+			(uuid "41f745e6-759a-4969-aa65-f98350a05eea")
 			(effects
 				(font
 					(size 1 1)
@@ -8981,7 +8981,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "403a437a-8eec-47ef-866a-9254c75dc0e0")
+			(uuid "3644d404-c209-4e0b-a437-7806182b8197")
 			(effects
 				(font
 					(size 1 1)
