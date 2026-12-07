@@ -12752,14 +12752,14 @@
 		(layer "B.Cu")
 		(uuid "12039cb4-f69d-44c4-ab76-3b3d58c3e0ef")
 		(transform
-			(translate 147.1 107.7)
+			(translate 143.9 109.3)
 			(rotate 0)
 			(scale 1 1)
 		)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R10"
-			(at 1.925 0.4 180)
+			(at 5.125 -1.2 180)
 			(layer "B.SilkS")
 			(hide yes)
 			(uuid "cf3e9a16-1672-4420-badd-7e84df85dc99")
@@ -12772,7 +12772,7 @@
 			)
 		)
 		(property "Value" "4.7k"
-			(at -137.575 104.125 180)
+			(at -134.375 102.525 180)
 			(layer "B.Fab")
 			(uuid "e6400f6b-9a40-4669-838f-7bd8331aec63")
 			(effects
@@ -12784,7 +12784,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at -137.575 105.555 180)
+			(at -134.375 103.955 180)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "edec7f45-21d0-440a-808a-dea96888cf6a")
@@ -12796,7 +12796,7 @@
 			)
 		)
 		(property "Description" "Resistor, small US symbol"
-			(at -137.575 105.555 180)
+			(at -134.375 103.955 180)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "f85e8537-45bf-4c7c-94ad-5a95e56703c2")
@@ -12811,7 +12811,7 @@
 			(at 0 0 180)
 			(layer "B.SilkS")
 			(hide yes)
-			(uuid "e13dd9cd-7208-491b-bc56-106cdf32e62e")
+			(uuid "782882c5-b10d-48e4-a06d-c797bc4ba0d9")
 			(effects
 				(font
 					(size 1 1)
@@ -12825,7 +12825,7 @@
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "e6dfff7b-ce02-4b7f-89cd-04d6ed0b02f4")
+			(uuid "1f24aaf2-427c-4874-8830-4bfecf888230")
 			(effects
 				(font
 					(size 1 1)
@@ -12839,7 +12839,7 @@
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "7716a16e-40b9-41cf-be40-c6e12c640999")
+			(uuid "916560d8-3fbb-4d4c-ac8e-2497d0289bd3")
 			(effects
 				(font
 					(size 1 1)
@@ -12853,7 +12853,7 @@
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "514565bd-ba79-4444-9b30-6344f009e854")
+			(uuid "fd07b026-6562-4107-bc6d-ae3adc777413")
 			(effects
 				(font
 					(size 1 1)
@@ -21413,14 +21413,14 @@
 		(layer "B.Cu")
 		(uuid "da3a5a8c-93a8-4ae2-b7eb-9d6b41140f47")
 		(transform
-			(translate 143.9 109.3)
+			(translate 147.1 107.7)
 			(rotate 0)
 			(scale 1 1)
 		)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R9"
-			(at -1.2 1.222 180)
+			(at -4.4 2.822 180)
 			(layer "B.SilkS")
 			(uuid "b0a89ff7-5bce-4792-b7cf-b05d13600f26")
 			(effects
@@ -21432,7 +21432,7 @@
 			)
 		)
 		(property "Value" "1k"
-			(at -134.375 128.835 180)
+			(at -137.575 130.435 180)
 			(layer "B.Fab")
 			(uuid "a6cafcd0-76f5-4f9e-bd09-32ae4f27cc9b")
 			(effects
@@ -21444,7 +21444,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at -134.375 130.265 180)
+			(at -137.575 131.865 180)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "8c32d6f7-e974-4be9-b10b-d71c0148111e")
@@ -21456,7 +21456,7 @@
 			)
 		)
 		(property "Description" "Resistor, small US symbol"
-			(at -134.375 130.265 180)
+			(at -137.575 131.865 180)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "b18552d7-b960-4c70-80ad-cef82bcf656a")
@@ -21471,7 +21471,7 @@
 			(at 0 0 180)
 			(layer "B.SilkS")
 			(hide yes)
-			(uuid "9a2e448e-6879-4a73-898e-7eae80905c5b")
+			(uuid "155e9622-d68d-4dd5-a44d-3c4db55d19ee")
 			(effects
 				(font
 					(size 1 1)
@@ -21485,7 +21485,7 @@
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "a6b6db71-b93b-4dd6-9cde-c222a9674c4c")
+			(uuid "e160500b-7692-4972-88db-226ff43b2110")
 			(effects
 				(font
 					(size 1 1)
@@ -21499,7 +21499,7 @@
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "7edfa24f-0ce2-428e-bfc9-1ac1fd5528ac")
+			(uuid "3cbaa648-bd88-4fdd-b47b-4a074ebc8936")
 			(effects
 				(font
 					(size 1 1)
@@ -21513,7 +21513,7 @@
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "dd331e3a-dcb1-4681-a451-57631f8de8f9")
+			(uuid "ab431ecf-bc2a-4d8e-93df-153f60b1827f")
 			(effects
 				(font
 					(size 1 1)
@@ -22721,119 +22721,6 @@
 		(fill no)
 		(layer "Edge.Cuts")
 		(uuid "ea63ac69-d924-496c-968a-22f060de43b3")
-	)
-	(gr_text "C21"
-		(at 108.4 105.9 0)
-		(layer "F.SilkS")
-		(uuid "dcfe7a01-2603-4c60-bc3f-0300c5716c1b")
-		(effects
-			(font
-				(size 0.8 0.7)
-				(thickness 0.15)
-			)
-		)
-	)
-	(gr_text "C22"
-		(at 111.7 105.9 0)
-		(layer "F.SilkS")
-		(uuid "765502c8-85ea-45b9-9842-3d372f985c79")
-		(effects
-			(font
-				(size 0.8 0.7)
-				(thickness 0.15)
-			)
-		)
-	)
-	(gr_text "C23"
-		(at 115 105.9 0)
-		(layer "F.SilkS")
-		(uuid "f7777fda-f0a1-4691-8ed1-86374cdd3f96")
-		(effects
-			(font
-				(size 0.8 0.7)
-				(thickness 0.15)
-			)
-		)
-	)
-	(gr_text "C4"
-		(at 142.13 100.975 0)
-		(layer "F.SilkS")
-		(uuid "e531c4df-8a5f-45bb-b5a1-2c3b05a67ecb")
-		(effects
-			(font
-				(size 0.8 0.7)
-				(thickness 0.15)
-			)
-		)
-	)
-	(gr_text "J5"
-		(at 150.6 135.65 0)
-		(layer "F.SilkS")
-		(uuid "bc581809-999c-494c-9ec3-ce2a451cb916")
-		(effects
-			(font
-				(size 0.8 0.7)
-				(thickness 0.15)
-			)
-		)
-	)
-	(gr_text "U7"
-		(at 149.85 130.702 0)
-		(layer "F.SilkS")
-		(uuid "90bd7267-7e07-42b4-b7ce-cf4cca9e81b1")
-		(effects
-			(font
-				(size 0.8 0.7)
-				(thickness 0.15)
-			)
-		)
-	)
-	(gr_text "PS1"
-		(at 152.26 115.415 0)
-		(layer "F.SilkS")
-		(uuid "eadc6401-f382-40b7-a103-d2c226289075")
-		(effects
-			(font
-				(size 0.8 0.7)
-				(thickness 0.15)
-			)
-		)
-	)
-	(gr_text "C28"
-		(at 152.295 126.5 0)
-		(layer "B.SilkS")
-		(uuid "e9228cd5-1420-46c6-8934-cc94e1b22608")
-		(effects
-			(font
-				(size 0.8 0.7)
-				(thickness 0.15)
-			)
-			(justify mirror)
-		)
-	)
-	(gr_text "R10"
-		(at 149.025 108.1 0)
-		(layer "B.SilkS")
-		(uuid "4163698d-ad4a-4bd2-bb7e-c10343a12e03")
-		(effects
-			(font
-				(size 0.8 0.7)
-				(thickness 0.15)
-			)
-			(justify mirror)
-		)
-	)
-	(gr_text "R19"
-		(at 149.2 122.008 0)
-		(layer "B.SilkS")
-		(uuid "b6f4eea2-0547-40da-b227-d767aca91281")
-		(effects
-			(font
-				(size 0.8 0.7)
-				(thickness 0.15)
-			)
-			(justify mirror)
-		)
 	)
 	(embedded_fonts no)
 )
