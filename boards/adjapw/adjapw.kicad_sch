@@ -24116,7 +24116,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Mechanical:MountingHole")
 		(lib_id "Mechanical:MountingHole")
 		(at 287.02 265.43 0)
 		(unit 1)
@@ -24152,6 +24151,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 287.02 265.43 0)
@@ -28533,7 +28537,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Mechanical:MountingHole")
 		(lib_id "Mechanical:MountingHole")
 		(at 274.32 265.43 0)
 		(unit 1)
@@ -28569,6 +28572,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 274.32 265.43 0)
@@ -28967,7 +28975,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Connector_Generic:Conn_01x02")
 		(lib_id "Connector_Generic:Conn_01x02")
 		(at 20.32 33.02 180)
 		(unit 1)
@@ -29003,6 +29010,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 20.32 33.02 0)
@@ -29031,18 +29043,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" ""
 			(at 20.32 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" ""
 			(at 20.32 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "addaab17-9de8-4af8-98b3-fbf2c879214b")
@@ -30381,7 +30408,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Mechanical:MountingHole")
 		(lib_id "Mechanical:MountingHole")
 		(at 280.67 265.43 0)
 		(unit 1)
@@ -30417,6 +30443,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 280.67 265.43 0)
@@ -30667,7 +30698,8 @@
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x04")
-		(at 370.84 63.5 0)
+		(at 370.84 66.04 0)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -30677,7 +30709,7 @@
 		(dnp no)
 		(uuid "c3f1fb94-9035-4108-902b-27223d70ebe3")
 		(property "Reference" "J3"
-			(at 370.84 57.404 0)
+			(at 370.84 59.944 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -30687,7 +30719,7 @@
 			)
 		)
 		(property "Value" "HY2.0-4P RA"
-			(at 370.84 72.39 0)
+			(at 370.84 74.93 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -30697,7 +30729,7 @@
 			)
 		)
 		(property "Footprint" "adjapw:HY2.0_4PWZ_1x04_P2.00mm_Horizontal"
-			(at 370.84 63.5 0)
+			(at 370.84 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -30708,7 +30740,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 370.84 63.5 0)
+			(at 370.84 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -30719,7 +30751,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 370.84 63.5 0)
+			(at 370.84 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -30730,7 +30762,7 @@
 			)
 		)
 		(property "LCSC" "C7429589"
-			(at 370.84 63.5 0)
+			(at 370.84 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -30741,7 +30773,7 @@
 			)
 		)
 		(property "MPN" "ZX-HY2.0-4PWZ"
-			(at 370.84 63.5 0)
+			(at 370.84 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -30752,7 +30784,7 @@
 			)
 		)
 		(property "Manufacturer" "Megastar"
-			(at 370.84 63.5 0)
+			(at 370.84 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -33865,7 +33897,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Mechanical:MountingHole")
 		(lib_id "Mechanical:MountingHole")
 		(at 293.37 265.43 0)
 		(unit 1)
@@ -33901,6 +33932,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 293.37 265.43 0)
