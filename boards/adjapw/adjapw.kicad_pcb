@@ -4994,7 +4994,7 @@
 			(uuid "cbe401d9-fe75-4379-ba89-92d74d3c22c9")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -5036,7 +5036,7 @@
 			(at 0 0 90)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "d538fd74-431a-4f20-9476-fc6d368912a0")
+			(uuid "68fea6eb-e9ac-4e80-aba0-a436c5e61c30")
 			(effects
 				(font
 					(size 1 1)
@@ -5049,7 +5049,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "839f44b8-eb0d-47a0-82e8-b7c2a09cf6cd")
+			(uuid "dfa801ae-ede4-438b-829a-0c757210c1ad")
 			(effects
 				(font
 					(size 1 1)
@@ -5062,7 +5062,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "c071d21d-2038-4c76-8d21-534267cbe13c")
+			(uuid "6b1b6371-f3e9-4d2f-9766-ab11b40acb43")
 			(effects
 				(font
 					(size 1 1)
@@ -5075,7 +5075,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "1ef2f1c6-b4f2-422e-9eac-233e4bcdc0be")
+			(uuid "2d90bf32-8c60-4ba7-96a6-279d228aa6aa")
 			(effects
 				(font
 					(size 1 1)
@@ -5088,7 +5088,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "27ba11a4-cba1-4c2d-b342-e33332afb5b3")
+			(uuid "1b67b2c5-6cda-47d5-b0ac-d58bc7a04b34")
 			(effects
 				(font
 					(size 1 1)
@@ -9482,7 +9482,7 @@
 			(uuid "c1b5782f-5a73-4cd1-a28b-871d94341a16")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -9529,7 +9529,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "5c158515-52f2-4569-bff7-d97a55ed244d")
+			(uuid "59271182-72ad-4579-baaa-55e82bc25a13")
 			(effects
 				(font
 					(size 1 1)
@@ -9542,7 +9542,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "cdd125de-c4cd-4470-af58-80a2f0e4876c")
+			(uuid "e470d001-0437-47eb-b17f-2c6b545ee0c6")
 			(effects
 				(font
 					(size 1 1)
@@ -9555,7 +9555,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "11ff70db-f9bc-4f55-9881-82d01068b4e7")
+			(uuid "c716b00d-b998-4889-8527-eb2a88e8ae91")
 			(effects
 				(font
 					(size 1 1)
