@@ -2231,14 +2231,14 @@
 		(layer "F.Cu")
 		(uuid "363a956f-84ff-4b67-aed5-c69564e55e97")
 		(transform
-			(translate 133.3 135.5)
+			(translate 133.3 136.1)
 			(rotate 0)
 			(scale 1 1)
 		)
 		(descr "Capacitor SMD 1210 (3225 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C11"
-			(at 0 2.035 0)
+			(at 0 1.435 0)
 			(layer "F.SilkS")
 			(uuid "477d905e-166d-4dcd-9ede-52f5d67cdd49")
 			(effects
@@ -2249,7 +2249,7 @@
 			)
 		)
 		(property "Value" "10uF"
-			(at -100.775 -127.325 0)
+			(at -100.775 -127.925 0)
 			(layer "F.Fab")
 			(uuid "ea1f0d86-0d52-4608-90c0-34086bc71afd")
 			(effects
@@ -2260,7 +2260,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at -100.775 -129.625 0)
+			(at -100.775 -130.225 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "dfcd200e-5790-478e-8fa8-a3ee7e019f05")
@@ -2271,7 +2271,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at -100.775 -129.625 0)
+			(at -100.775 -130.225 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "880a256a-958b-43eb-b66f-a5fc065ea18a")
@@ -2285,7 +2285,7 @@
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "feab765d-0766-4912-a90d-ffa356c00377")
+			(uuid "21ad0028-db2d-4976-af72-cdf2a50b9cd4")
 			(effects
 				(font
 					(size 1 1)
@@ -2298,7 +2298,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "afa9f09f-6c5b-45b9-bf46-fa479289cc99")
+			(uuid "4572551c-24c4-4d66-b37d-71c824e53301")
 			(effects
 				(font
 					(size 1 1)
@@ -2311,7 +2311,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "28ba5339-d27c-4e12-8e5c-4ae47caf177f")
+			(uuid "c64ee47a-0204-4abd-81e9-5b51dad88284")
 			(effects
 				(font
 					(size 1 1)
@@ -2324,7 +2324,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "57582d40-0531-417f-aaed-c57ccbd5cd2f")
+			(uuid "286aa164-da4a-4509-838a-36cbdcfdd715")
 			(effects
 				(font
 					(size 1 1)
@@ -2337,7 +2337,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "1a1d9479-1cbc-4a7c-8513-87bf4a11a127")
+			(uuid "51fa9b91-4356-4f52-ae7a-836c79cc5a0d")
 			(effects
 				(font
 					(size 1 1)
@@ -2445,14 +2445,14 @@
 		(layer "F.Cu")
 		(uuid "39ea2e30-b3d6-44c4-be1d-cfc28b9dda7f")
 		(transform
-			(translate 146.2 122.4)
+			(translate 147.8 122.4)
 			(rotate 90)
 			(scale 1 1)
 		)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R18"
-			(at 0 1.198 90)
+			(at 0 -0.402 90)
 			(layer "F.SilkS")
 			(uuid "d66c0327-349d-4f6b-a97c-3c3b9c9c5913")
 			(effects
@@ -2463,7 +2463,7 @@
 			)
 		)
 		(property "Value" "54.9k"
-			(at 82.735 -132.665 90)
+			(at 82.735 -134.265 90)
 			(layer "F.Fab")
 			(uuid "2d75903d-5d92-4168-9b5d-509e764b4551")
 			(effects
@@ -2474,7 +2474,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 84.165 -132.665 90)
+			(at 84.165 -134.265 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "4b88ba55-c965-44c1-9971-462434e2ed8a")
@@ -2485,7 +2485,7 @@
 			)
 		)
 		(property "Description" "Resistor, small US symbol"
-			(at 84.165 -132.665 90)
+			(at 84.165 -134.265 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "6e11c83a-d6d3-41b9-97e3-d7f682e509db")
@@ -2499,7 +2499,7 @@
 			(at 0 0 90)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "f0d6984c-c78f-4946-b0bf-8868348a62d7")
+			(uuid "e0384681-757b-4125-9715-e7846f1f22af")
 			(effects
 				(font
 					(size 1 1)
@@ -2512,7 +2512,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "345ba203-faa9-4937-a042-af36017a8f8d")
+			(uuid "0b8b972e-fa33-4b4d-b2a9-058369cbf3eb")
 			(effects
 				(font
 					(size 1 1)
@@ -2525,7 +2525,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "4b7530f8-79ab-4343-8653-93a8ce6002e3")
+			(uuid "955fa3dd-1b79-4979-960e-4b1e28ffda25")
 			(effects
 				(font
 					(size 1 1)
@@ -2538,7 +2538,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "8de57198-31cf-4acf-b33d-b6cdb3abb1a0")
+			(uuid "d0f562a2-91c6-43b6-bec3-84ac7d7659f9")
 			(effects
 				(font
 					(size 1 1)
