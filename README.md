@@ -158,4 +158,10 @@ The APW3 is a mains power supply. It contains lethal voltages and capacitors tha
 
 ## License
 
-No licence has been chosen yet.
+Copyright (c) 2026 skot.
+
+The original design files and documentation in this repository are licensed under the [CERN Open Hardware Licence Version 2 — Strongly Reciprocal (CERN-OHL-S-2.0)](LICENSE). Third-party assets retain their applicable licenses and notices.
+
+Source location: <https://github.com/skot/adjapw>.
+
+This design is provided as is, without warranty; see [LICENSE](LICENSE) for the full terms.
