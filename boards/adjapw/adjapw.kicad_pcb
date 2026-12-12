@@ -9526,12 +9526,12 @@
 				)
 			)
 		)
-		(property "LCSC" "C5183119"
+		(property "MPN" "B0505S-1WR3"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "26a69ae1-6dde-4cc0-8254-24aed750ace5")
+			(uuid "a4382398-91b1-4c21-8a7c-f3557fe29794")
 			(effects
 				(font
 					(size 1 1)
