@@ -1,23 +1,23 @@
 # adjapw
 
-An adapter board that goes inside a Bitmain APW3 power supply. It replaces the APW3's output-voltage trim pot with a digitally controlled one, so the PSU output can be set and read back over I2C, and it adds a regulated 12 V auxiliary output.
+ADJAPW fits inside a Bitmain APW3 power supply. It replaces the output-voltage trim pot with a digital potentiometer so a host can set and read back the PSU voltage over I2C. A separate buck regulator provides a 12 V auxiliary output.
 
-![Board render, top side](docs/images/board-iso.png)
+![ADJAPW v1 assembled board render showing the power and I2C connectors on the left](docs/images/board-iso.png)
 
-**Status (2026-12-08): schematic complete, parts placed and labelled, not yet routed. Nothing has been built or tested.**
+**ADJAPW v1 · 2026-12-11** — The six-layer PCB is fully routed. Firmware and hardware testing are still ahead. The voltage range and current rating below are design targets.
 
-## What it does
+## Design targets
 
 - Sets the APW3 output voltage over I2C, from about 12.1 V to 14.0 V in steps of 10 mV or less.
 - Measures the APW3 output voltage and the 12 V auxiliary output, and reports them over I2C.
-- Provides a regulated 12 V output sized for 15 A (the final current target is still to be decided).
+- Provides a regulated 12 V output designed for 15 A continuous, subject to thermal testing.
 - Starts the PSU at its lowest setting (about 12.1 V) and falls back to it whenever the board is unpowered or the microcontroller is in reset.
 
 The controller is a WCH CH32X035F8U6, chosen because it is cheap and has the I2C, SPI and ADC this needs.
 
 ## How the voltage adjustment works
 
-The stock APW3 trim pot is a two-wire variable resistor at the top of the PSU's feedback divider. Measurements on a real APW3:
+The stock APW3 trim pot is a two-wire variable resistor at the top of the PSU's feedback divider. The following measurements come from a stock APW3.
 
 | Measurement | Value |
 |---|---|
@@ -26,14 +26,14 @@ The stock APW3 trim pot is a two-wire variable resistor at the top of the PSU's 
 | Pot resistance in circuit at that setting | 260 Ω |
 | Current through the pot | about 0.5 mA |
 
-From this, the output follows roughly `VOUT = 12.08 V + 0.5 mV per ohm`. The stock 1 kΩ pot therefore only reaches about 12.6 V; getting to 14 V needs about 3.8 kΩ.
+From this, the output follows roughly `VOUT = 12.08 V + 0.5 mV per ohm`. The stock 1 kΩ pot therefore only reaches about 12.6 V. Getting to 14 V needs about 3.8 kΩ.
 
-The board replaces the pot with:
+The replacement circuit has four main elements.
 
 - **A digital pot.** An AD5270BRMZ-20 (20 kΩ, 1024 steps, SPI) in parallel with a fixed 4.7 kΩ resistor gives 50 Ω to 3.8 kΩ, which is 12.1 V to 14.0 V.
 - **A hard ceiling.** The fixed 4.7 kΩ resistor limits the output to about 14.4 V at any digipot code, and also if the digipot fails open.
 - **Isolation.** The pot terminals sit at the PSU output potential, not at ground, so the digipot runs from an isolated 5 V supply (B0505S-1WR3) behind a digital isolator (ISO7741).
-- **A start-up bypass.** A small relay (Omron G6K-2F-Y) shorts the pot through its normally-closed contacts whenever its coil is off. The PSU therefore starts at about 12.1 V, and returns there if the firmware stops. Firmware sets the digipot to its lowest code, then energises the relay to hand over control.
+- **A start-up bypass.** A small relay (Omron G6K-2F-Y) shorts the pot through its normally-closed contacts whenever its coil is off. The PSU therefore starts at about 12.1 V and returns there when the relay drops out. The planned firmware will set the digipot to its lowest code before energising the relay.
 
 Running the APW3 at 14 V is above what its own pot allowed. The 0.5 mA figure comes from one in-circuit measurement and needs confirming on the first unit before the voltages above are trusted.
 
@@ -42,7 +42,7 @@ Running the APW3 at 14 V is above what its own pot allowed. The 0.5 mA figure co
 | Block | Main parts | Notes |
 |---|---|---|
 | Controller | CH32X035F8U6 (QFN-20) | I2C target to the host, SPI to the digipot, ADC for both voltages, SWD and UART for debug |
-| Voltage sensing | 47 k / 10 k 0.1 % dividers, LM4040 2.5 V reference | 18.8 V full scale; the reference is read on its own ADC channel to correct for the 3.3 V rail |
+| Voltage sensing | 47 k / 10 k 0.1 % dividers, LM4040 2.5 V reference | 18.8 V full scale. A separate ADC channel reads the reference to correct for variation in the 3.3 V rail |
 | Digital pot | AD5270BRMZ-20, 4.7 k parallel resistor | Described above |
 | Isolation | B0505S-1WR3 DC/DC, ISO7741 isolator, 5.1 V zener clamp | Keeps the digipot supply inside its 5.5 V limit |
 | Start-up bypass | Omron G6K-2F-Y (4.5 V coil), AO3400A driver, 1N4148W flyback | Both relay poles in parallel across the pot |
@@ -58,7 +58,7 @@ Positions are given looking at the top of the board.
 
 | Ref | Function | Type | Position | Pins |
 |---|---|---|---|---|
-| J1 | 12 V input from the PSU | Two plated 3.0 mm holes for 14 AWG or 12 AWG wire | Left of centre | Square pad (left) = GND, round pad (right) = + |
+| J1 | Adjustable input from the PSU | Two plated 3.0 mm holes for 14 AWG or 12 AWG wire | Left of centre | Square pad (left) = GND, round pad (right) = + |
 | J2 | Regulated 12 V output | Molex Mini-Fit Jr 2×3, right angle | Left edge, upper | 1–3 = +12 V, 4–6 = GND |
 | J3 | I2C host | HY2.0 4-pin, 2 mm pitch, right angle, locking tab up | Left edge, lower | 1 = GND, 2 = EN, 3 = SCL, 4 = SDA. GND is the pin nearest J1 |
 | J4 | Debug | 1×5 header, 2.54 mm | Top right | 1 = 3V3, 2 = SWDIO, 3 = SWCLK, 4 = UART TX, 5 = GND |
@@ -73,62 +73,57 @@ Positions are given looking at the top of the board.
 | PA2 | 12 V auxiliary output voltage (ADC) |
 | PA3 | Regulator power-good input |
 | PA4, PA5, PA7 | SPI chip select, clock and data to the digipot, through the isolator |
-| PA6 | Relay enable: high opens the pot bypass |
-| PB0 | Regulator enable, open drain: low turns the 12 V output off |
+| PA6 | Relay enable (high opens the pot bypass) |
+| PB0 | Regulator enable, open drain (low turns the 12 V output off) |
 | PB1 | Status LED |
 | PB3 | UART TX for debug |
 | PB11 | EN line from the host cable (meaning to be defined) |
 | PC16, PC17 | I2C SDA and SCL (AFIO remap 4) |
 | PC18, PC19 | SWDIO and SWCLK |
 
-Sourcing note: CH32X035 lots whose lot number has a 0 as the fifth digit from the end have no I2C. Check the lot code when buying.
+Check the CH32X035 lot code when buying. Lots with a 0 as the fifth digit from the end lack I2C.
 
 ## Board
 
-![Top](docs/images/board-top.png)
-![Bottom](docs/images/board-bottom.png)
+| Top | Bottom |
+|:---:|:---:|
+| [![Top of ADJAPW v1 with the power stage and connectors](docs/images/board-top.png)](docs/images/board-top.png) | [![Bottom of ADJAPW v1 with low-profile components](docs/images/board-bottom.png)](docs/images/board-bottom.png) |
 
-- 60 × 40 mm, 4 copper layers.
-- Tall parts are on the top. The back carries 48 small passives, diodes and SOT-23 parts, all under 2 mm tall.
-- Four non-plated M3 mounting holes: three at the corners and one at the bottom, 10.3 mm from the left edge, because the I2C header occupies that corner.
-- 81 fitted parts, plus the two pairs of wire holes (J1 and J5). Every fitted part has an LCSC part number in the schematic. The first run is planned as 5 boards from JLCPCB.
+The 60 × 40 mm board has gently rounded (G2) corners and four non-plated M3 mounting holes. The lower-left hole sits 10.3 mm from the left edge to clear J3. The top silkscreen marks **ADJAPW v1**, J1 polarity and the four J3 pins. Both sides omit reference designators.
 
-## Where the project stands
+All 81 fitted parts have LCSC numbers and 3D models. The 48 parts on the back are under 2 mm tall. J1 and J5 are pairs of plated holes for soldered wires.
 
-Done:
+### Routing and fabrication
 
-- Schematic, first pass. KiCad's electrical rules check reports no violations.
-- All parts chosen, with LCSC numbers and footprints.
-- Board outline, mounting holes and connector positions.
-- Placement of every part on both sides. The design rules check reports no courtyard or clearance errors.
-- 3D models for all fitted parts, and reference labels on the silkscreen.
+The first run is planned for five boards using JLCPCB's base-price six-layer process. The [KiCad project](boards/adjapw/adjapw.kicad_pro) and [custom rules](boards/adjapw/adjapw.kicad_dru) target the following specifications.
 
-Not done:
+| Feature | ADJAPW v1 |
+|---|---|
+| Board | 1.6 mm FR-4, green solder mask, ENIG finish |
+| Copper | 1 oz outer layers, 0.5 oz inner layers |
+| Minimum trace width / spacing | 0.09 mm / 0.09 mm |
+| Through vias (diameter / drill) | 0.45 / 0.20 mm and 0.60 / 0.30 mm |
 
-- Routing. There are no tracks, pours or vias yet.
-- Functional silkscreen: connector names, polarity marks, I2C pin names, board name and revision.
-- Firmware. There is none in this repository yet.
-- Any build or test.
+**Via-in-pad requirement.** Some vias land directly in surface-mount pads. Specify epoxy-filled, copper-capped vias (POFV) for both drill sizes when ordering.
 
-Known open items:
+The top layer carries the regulator's high-current pours. In1 and In4 are reference planes. They keep `GND` and `GND_ISO` separate, as do the outer-layer pours. In2 and In3 carry signals, including the paired Kelvin sense traces from the 2.5 mΩ shunt (R21) to the LM5148 (U5).
 
-- The 12 V output current target is still to be decided. The regulator is sized for 15 A continuous.
-- Three footprints were drawn for this project and have not been checked against real parts: the I2C header (J3), the 25 A fuse (F1) and the inductor (L1). The isolated DC/DC (PS1) uses a stock footprint with 0.7 mm holes that needs checking against the part's pins.
-- The regulator's loop compensation values are starting values and need checking with TI's LM5148 calculator and on the bench.
-- The relay is rated to 70 °C ambient, and the board is estimated to dissipate about 3.5 W at 15 A. Its temperature needs measuring on the first unit.
-- The I2C address, register map, the meaning of the host EN line and the regulation behaviour are not defined yet.
-- The host connector has no ESD protection, only 100 Ω series resistors.
-- The AD5270-20 has the lowest stock of any part on the bill of materials.
-- Five silkscreen labels (C21, C22, C23, C4, J5) are plain text rather than the parts' own reference text, so they will not follow if the designators are renumbered.
+## Verification and next steps
 
-## Plan
+KiCad's 2026-12-11 design rule check with zones refilled found **0 errors, 0 unconnected items and 0 schematic mismatches**. All 204 warnings concern silkscreen. Of these, 199 flag line width. The remaining five concern the board edge at J2 and J3, the solder mask at U1 and the spacing between L1 and U2 markings.
 
-1. Review the placement and add the functional silkscreen labels.
-2. Route the board: assign the inner layers, pour the 15 A power paths, keep the regulator's switching loop tight, and route the current-sense lines as a pair.
-3. Run the design rules check on the routed board and check the three project footprints against real parts.
-4. Generate fabrication and assembly files and order 5 boards from JLCPCB.
-5. Write the firmware: I2C target and register map, digipot driver, start-up sequence, watchdog, and voltage calibration.
-6. Bring up the first unit: confirm the 0.5 mA slope and the 14.4 V ceiling, check the relay fallback, load-test the 12 V output up to 15 A, and measure temperatures.
+### Before ordering
+
+- Review the silkscreen warnings and confirm the via fill on the fabrication quote.
+- Check the custom footprints for the I2C header (J3), 25 A fuse (F1) and inductor (L1) against real parts. Verify that the isolated DC/DC module (PS1) fits its footprint's 0.7 mm holes.
+- Check the regulator compensation with TI's LM5148 calculator. Review the host connector’s ESD protection. The signal lines have 100 Ω series resistors and no dedicated ESD protection.
+- Recheck AD5270-20 availability and generate the fabrication and assembly files.
+
+### Firmware and first build
+
+- Define the I2C address, register map, host EN behaviour and regulation strategy. Implement the digipot driver, relay start-up sequence, watchdog and ADC calibration.
+- Verify the measured 0.5 mA feedback current, the predicted 14.4 V ceiling and the relay fallback on the first unit.
+- Check loop stability and load-test the 12 V output up to 15 A before setting its continuous rating. Measure the relay temperature in particular. The estimated board dissipation is 3.5 W at 15 A and the relay's ambient limit is 70 °C.
 
 ## Repository layout
 
@@ -136,14 +131,15 @@ Known open items:
 boards/adjapw/
   adjapw.kicad_pro     KiCad project
   adjapw.kicad_sch     schematic (one A3 sheet, with design notes on the sheet)
-  adjapw.kicad_pcb     board
+  adjapw.kicad_pcb     routed six-layer board
+  adjapw.kicad_dru     custom fabrication rules
   adjapw.kicad_sym     project symbols
   adjapw.pretty/       project footprints
-  3d/                  3D models used by the project footprints
+  3d/                  project-local STEP models
 docs/images/           renders used in this README
 ```
 
-The files were saved with a KiCad 10 development build (10.99). Older KiCad releases may not open them. The schematic sheet carries the detailed design notes, including the calculations behind the values above.
+Open the [project](boards/adjapw/adjapw.kicad_pro) with KiCad 10.99 or a compatible build. Older releases may not open these files. Install KiCad's standard 3D model libraries to see the full assembly. The [schematic](boards/adjapw/adjapw.kicad_sch) includes design notes and calculations.
 
 ## Safety
 
@@ -154,7 +150,7 @@ The APW3 is a mains power supply. It contains lethal voltages and capacitors tha
 - [SynthexBTC/APW3-Module](https://github.com/SynthexBTC/APW3-Module), a similar project.
 - [CH32X035 datasheet](https://akizukidenshi.com/goodsaffix/CH32X035.pdf).
 - The Molex connector symbol, footprint and 3D model were copied from the bitcrane-v3.1 project.
-- The 3D models for the inductor, the 25 A fuse and the I2C header come from the LCSC/EasyEDA library.
+- The LCSC/EasyEDA library supplied the models for the inductor, 25 A fuse, I2C header, CH32X035F8U6 (U1, C42442062) and B0505S-1WR3 (PS1, C5183119).
 
 ## License
 
@@ -162,6 +158,6 @@ Copyright (c) 2026 skot.
 
 The original design files and documentation in this repository are licensed under the [CERN Open Hardware Licence Version 2 — Strongly Reciprocal (CERN-OHL-S-2.0)](LICENSE). Third-party assets retain their applicable licenses and notices.
 
-Source location: <https://github.com/skot/adjapw>.
+[Source repository](https://github.com/skot/adjapw)
 
-This design is provided as is, without warranty; see [LICENSE](LICENSE) for the full terms.
+This design is provided as is, without warranty. See [LICENSE](LICENSE) for the full terms.
