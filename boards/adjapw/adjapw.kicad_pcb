@@ -4167,19 +4167,6 @@
 				)
 			)
 		)
-		(property "LCSC" "C42442062"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "f84552da-78e8-47c0-8668-efecefd3c789")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "CH32X035F8U6"
 			(at 0 0 0)
 			(unlocked yes)
