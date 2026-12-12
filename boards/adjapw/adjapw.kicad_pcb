@@ -23183,5 +23183,119 @@
 		(net "Net-(U5-CBOOT)")
 		(uuid "f0c1b004-701f-4453-b422-b42bfa4ed7f4")
 	)
+	(zone
+		(net "Net-(U5-ISNS+)")
+		(layer "F.Cu")
+		(uuid "029fe56f-27c9-4117-a59d-7d496c35fd65")
+		(name "L1 to shunt")
+		(hatch edge 0.5)
+		(priority 1)
+		(connect_pads yes
+			(clearance 0.22)
+		)
+		(min_thickness 0.25)
+		(fill
+			(thermal_gap 0.3)
+			(thermal_bridge_width 0.4)
+			(island_removal_mode 0)
+		)
+		(polygon
+			(pts
+				(xy 122.75 100.55) (xy 139.5 100.55) (xy 139.5 104.55) (xy 122.75 104.55)
+			)
+		)
+	)
+	(zone
+		(net "+12V")
+		(layer "F.Cu")
+		(uuid "0e09a7a1-0a14-4b5f-bc61-5a35ad579cec")
+		(name "Shunt to 12 V output")
+		(hatch edge 0.5)
+		(priority 1)
+		(connect_pads yes
+			(clearance 0.22)
+		)
+		(min_thickness 0.25)
+		(fill
+			(thermal_gap 0.3)
+			(thermal_bridge_width 0.4)
+			(island_removal_mode 0)
+		)
+		(polygon
+			(pts
+				(xy 107 103) (xy 116 103) (xy 117 102) (xy 118.45 102) (xy 118.45 104.1) (xy 119.8 105.45) (xy 122.65 105.45)
+				(xy 122.65 109) (xy 119.4 109) (xy 118 110.4) (xy 118 114) (xy 119.95 114) (xy 119.95 116.3) (xy 113 116.3)
+				(xy 113 118) (xy 111.4 119.6) (xy 107 119.6) (xy 106 118.6) (xy 106 104)
+			)
+		)
+	)
+	(zone
+		(net "VPSU")
+		(layer "F.Cu")
+		(uuid "1dc9aba0-6aae-4900-b729-f289e368b859")
+		(name "PSU input to F1")
+		(hatch edge 0.5)
+		(priority 1)
+		(connect_pads yes
+			(clearance 0.22)
+		)
+		(min_thickness 0.25)
+		(fill
+			(thermal_gap 0.3)
+			(thermal_bridge_width 0.4)
+			(island_removal_mode 0)
+		)
+		(polygon
+			(pts
+				(xy 114 120.5) (xy 119 120.5) (xy 120 121.5) (xy 120 127.6) (xy 118 129.6) (xy 114 129.6)
+			)
+		)
+	)
+	(zone
+		(net "VBUCK_IN")
+		(layer "F.Cu")
+		(uuid "bd9dfc03-5311-476b-804b-510ad2c6d5f6")
+		(name "Fused input and bypass bank")
+		(hatch edge 0.5)
+		(priority 1)
+		(connect_pads yes
+			(clearance 0.22)
+		)
+		(min_thickness 0.25)
+		(fill
+			(thermal_gap 0.3)
+			(thermal_bridge_width 0.4)
+			(island_removal_mode 0)
+		)
+		(polygon
+			(pts
+				(xy 123.5 125.5) (xy 126 125.5) (xy 128.25 123.25) (xy 132.55 123.25) (xy 132.55 126.3) (xy 133.3 127.05)
+				(xy 133.3 138.25) (xy 127.5 138.25) (xy 122.2 132.95) (xy 122.2 126.8)
+			)
+		)
+	)
+	(zone
+		(net "/SW")
+		(layer "F.Cu")
+		(uuid "c5cffe33-00a7-4bbd-a167-5e4cf3e69763")
+		(name "Half bridge to L1")
+		(hatch edge 0.5)
+		(priority 1)
+		(connect_pads yes
+			(clearance 0.22)
+		)
+		(min_thickness 0.25)
+		(fill
+			(thermal_gap 0.3)
+			(thermal_bridge_width 0.4)
+			(island_removal_mode 0)
+		)
+		(polygon
+			(pts
+				(xy 127.1 116.75) (xy 139.5 116.75) (xy 139.5 120.5) (xy 138.6 121.4) (xy 138.6 125.95) (xy 133.9 125.95)
+				(xy 133.4 125.45) (xy 133.4 122.95) (xy 132.65 122.2) (xy 129.4 122.2) (xy 129.4 120.75) (xy 127.1 120.75)
+			)
+		)
+	)
 	(embedded_fonts no)
 )
