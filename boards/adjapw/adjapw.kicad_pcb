@@ -4142,6 +4142,19 @@
 				)
 			)
 		)
+		(property "LCSC" "C42442062"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f84552da-78e8-47c0-8668-efecefd3c789")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "KiLib_Generator" "package/no_lead"
 			(at 0 0 0)
 			(layer "F.SilkS")
@@ -4762,7 +4775,7 @@
 			(uuid "b8e46d39-cf2c-41e5-94b9-523c63d4bbef")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/QFN-20-1EP_3x3mm_P0.4mm_EP1.65x1.65mm.step"
+		(model "${KIPRJMOD}/3d/CH32X035F8U6.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -4770,7 +4783,7 @@
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz 0 0 90)
 			)
 		)
 	)
