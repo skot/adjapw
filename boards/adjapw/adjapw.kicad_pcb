@@ -24756,15 +24756,15 @@
 	)
 	(segment
 		(start 144.13 103.7)
-		(end 143.98 103.85)
+		(end 144.06 103.77)
 		(width 0.11)
 		(layer "F.Cu")
 		(net "/BUCK_PG")
 		(uuid "1583571b-0111-4133-8a2e-c53f467518be")
 	)
 	(segment
-		(start 143.98 103.85)
-		(end 143.98 105.3)
+		(start 144.06 103.77)
+		(end 144.06 105.22)
 		(width 0.11)
 		(layer "F.Cu")
 		(net "/BUCK_PG")
@@ -24793,6 +24793,14 @@
 		(layer "F.Cu")
 		(net "/BUCK_PG")
 		(uuid "79d6c7d9-ef5b-41c5-bd29-0e3674708e49")
+	)
+	(segment
+		(start 144.06 105.22)
+		(end 143.98 105.3)
+		(width 0.11)
+		(layer "F.Cu")
+		(net "/BUCK_PG")
+		(uuid "c40eedac-1904-4e60-aec4-4df29837353c")
 	)
 	(via
 		(at 143.98 105.3)
