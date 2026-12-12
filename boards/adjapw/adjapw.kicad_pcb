@@ -27973,6 +27973,51 @@
 	)
 	(zone
 		(net "GND_ISO")
+		(layers "F.Cu" "B.Cu")
+		(uuid "7c590d27-d768-4167-846b-05d94bbcf36b")
+		(name "Outer pot return")
+		(hatch edge 0.5)
+		(connect_pads yes
+			(clearance 0.16)
+		)
+		(min_thickness 0.15)
+		(fill
+			(thermal_gap 0.3)
+			(thermal_bridge_width 0.4)
+			(island_removal_mode 0)
+		)
+		(polygon
+			(pts
+				(xy 153.65 113.15) (xy 160 113.15) (xy 160 140) (xy 144.3 140) (xy 144.3 129.65) (xy 148.05 129.65)
+				(xy 150.85 126.85) (xy 157 126.85) (xy 158.65 125.2) (xy 158.65 119.1) (xy 154.05 119.1) (xy 153.65 118.7)
+			)
+		)
+	)
+	(zone
+		(net "GND")
+		(layers "F.Cu" "B.Cu")
+		(uuid "bb9d1091-6ed4-47eb-8a8f-321558402e0d")
+		(name "Outer ground")
+		(hatch edge 0.5)
+		(connect_pads yes
+			(clearance 0.16)
+		)
+		(min_thickness 0.15)
+		(fill
+			(thermal_gap 0.3)
+			(thermal_bridge_width 0.4)
+			(island_removal_mode 0)
+		)
+		(polygon
+			(pts
+				(xy 100 100) (xy 160 100) (xy 160 112.35) (xy 152.85 112.35) (xy 152.85 119.15) (xy 153.6 119.9)
+				(xy 157.85 119.9) (xy 157.85 124.85) (xy 156.65 126.05) (xy 150.5 126.05) (xy 147.7 128.85) (xy 143.5 128.85)
+				(xy 143.5 140) (xy 100 140)
+			)
+		)
+	)
+	(zone
+		(net "GND_ISO")
 		(layers "In1.Cu" "In4.Cu")
 		(uuid "a8643fc8-5b3e-4460-a10f-20eebf252125")
 		(name "Floating pot return")
