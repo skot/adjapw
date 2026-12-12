@@ -8093,6 +8093,19 @@
 				)
 			)
 		)
+		(property "LCSC" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "487400f4-c9cf-413b-bbfd-c7b068fd6795")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "KiLib_Generator" "connector/pin_header_socket"
 			(at 0 0 90)
 			(layer "F.SilkS")
@@ -8211,8 +8224,8 @@
 			(uuid "5e1e72b5-5bfc-4ecb-9830-012c9ea37664")
 		)
 		(fp_rect
-			(start -1.77 -1.77)
-			(end 1.77 4.32)
+			(start 1.77 -1.77)
+			(end -1.77 4.32)
 			(stroke
 				(width 0.05)
 				(type solid)
@@ -8272,7 +8285,7 @@
 			(uuid "f7c916b7-d2b8-45a7-aca8-da067d51db77")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 1.27 180)
+			(at 0 1.27 90)
 			(layer "F.Fab")
 			(uuid "a7e5f373-a41e-4dc5-b400-899fd0a004d8")
 			(effects
@@ -8305,17 +8318,6 @@
 			(uuid "177062fa-f24f-4634-a9c6-35db80f5c00d")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x02_P2.54mm_Vertical.step"
-			(offset
-				(xyz 0 0 0)
-			)
-			(scale
-				(xyz 1 1 1)
-			)
-			(rotate
-				(xyz 0 0 0)
-			)
-		)
 	)
 	(footprint "Capacitor_SMD:C_0603_1608Metric"
 		(layer "F.Cu")
@@ -9524,6 +9526,19 @@
 				)
 			)
 		)
+		(property "MPN" "B0505S-1WR3"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a4382398-91b1-4c21-8a7c-f3557fe29794")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "LCSC" "C5183119"
 			(at 0 0 0)
 			(unlocked yes)
@@ -9720,7 +9735,7 @@
 			(uuid "9462c547-06f2-46f2-bea0-399ae196c72a")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 2.794 3.556 270)
+			(at 2.794 3.556 0)
 			(layer "F.Fab")
 			(uuid "9b2509c7-4513-4ad2-add3-f37e637ba350")
 			(effects
@@ -9775,15 +9790,15 @@
 			(uuid "cd7c0bcb-fdbb-42e7-970b-0bedfc4c1f8d")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Converter_DCDC.3dshapes/Converter_DCDC_Murata_CRE1xxxxxxSC_THT.step"
+		(model "${KIPRJMOD}/3d/B0505S-1WR3.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 2.1 -3.81 0)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz 0 0 90)
 			)
 		)
 	)
@@ -10178,6 +10193,19 @@
 				)
 			)
 		)
+		(property "LCSC" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "96f3b178-e26a-4a86-8170-f129e0e4e100")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "KiLib_Generator" "connector/wire"
 			(at 0 0 0)
 			(layer "F.SilkS")
@@ -10286,7 +10314,7 @@
 			(uuid "2f1b5f8f-9616-4d06-b423-33ce94290a60")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 3.6 0 90)
+			(at 3.6 0 0)
 			(layer "F.Fab")
 			(uuid "8bf17d5a-4164-4c15-8a54-f691c4c0ae71")
 			(effects
@@ -10320,17 +10348,6 @@
 			(uuid "83b42a4c-5667-4dbd-a082-35b3f5a710b8")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_Wire.3dshapes/SolderWire-2.5sqmm_1x02_P7.2mm_D2.4mm_OD3.6mm.step"
-			(offset
-				(xyz 0 0 0)
-			)
-			(scale
-				(xyz 1 1 1)
-			)
-			(rotate
-				(xyz 0 0 0)
-			)
-		)
 	)
 	(footprint "adjapw:Fuse_Littelfuse_456_10.1x3.1mm"
 		(layer "F.Cu")
