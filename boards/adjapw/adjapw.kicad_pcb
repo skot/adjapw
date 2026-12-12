@@ -22706,16 +22706,133 @@
 			)
 		)
 	)
-	(gr_rect
-		(start 100 100)
-		(end 160 140)
+	(gr_line
+		(start 100 102.5)
+		(end 100 137.5)
 		(stroke
 			(width 0.1)
 			(type default)
 		)
-		(fill no)
 		(layer "Edge.Cuts")
-		(uuid "ea63ac69-d924-496c-968a-22f060de43b3")
+		(uuid "bbe704c2-31d0-48ca-8615-2d2040b20de7")
+	)
+	(gr_curve
+		(pts
+			(xy 100.5 100.5) (xy 100 101) (xy 100 101.67) (xy 100 102.5)
+		)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "ba34a455-3bf2-4342-8046-473eef5d25ed")
+	)
+	(gr_curve
+		(pts
+			(xy 100.5 139.5) (xy 100 139) (xy 100 138.33) (xy 100 137.5)
+		)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "b91d0f5d-0595-4f8c-adda-15c184829545")
+	)
+	(gr_curve
+		(pts
+			(xy 102.5 100) (xy 101.67 100) (xy 101 100) (xy 100.5 100.5)
+		)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "2d309558-5dcd-4a40-be3e-23e763609c0f")
+	)
+	(gr_line
+		(start 102.5 100)
+		(end 157.5 100)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "87576f57-69f8-45da-9594-e7b34544122c")
+	)
+	(gr_curve
+		(pts
+			(xy 102.5 140) (xy 101.67 140) (xy 101 140) (xy 100.5 139.5)
+		)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "1eee0d7d-0399-4f4d-b8dd-dd474f210351")
+	)
+	(gr_line
+		(start 102.5 140)
+		(end 157.5 140)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "0b3ba3be-680d-4a79-b13c-16906348db06")
+	)
+	(gr_curve
+		(pts
+			(xy 157.5 100) (xy 158.33 100) (xy 159 100) (xy 159.5 100.5)
+		)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "517dd93d-209f-48af-96a7-7158e71c00d4")
+	)
+	(gr_curve
+		(pts
+			(xy 157.5 140) (xy 158.33 140) (xy 159 140) (xy 159.5 139.5)
+		)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "6e585e81-dcf3-489c-a87f-bd760e1675c4")
+	)
+	(gr_curve
+		(pts
+			(xy 159.5 100.5) (xy 160 101) (xy 160 101.67) (xy 160 102.5)
+		)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "95201c2c-767d-4999-9e15-172955c54ee9")
+	)
+	(gr_curve
+		(pts
+			(xy 159.5 139.5) (xy 160 139) (xy 160 138.33) (xy 160 137.5)
+		)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "797c7f7f-4afc-436c-88df-31870ece34e5")
+	)
+	(gr_line
+		(start 160 102.5)
+		(end 160 137.5)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "f90a983f-3cfa-45ba-93ed-90e51c9e28ca")
 	)
 	(gr_text "C21"
 		(at 108.4 105.9 0)
